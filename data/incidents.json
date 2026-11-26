@@ -1,11 +1,11 @@
 {
- "generated": "2026-11-26T22:46:59+00:00",
+ "generated": "2026-11-26T22:54:56+00:00",
  "period": {
   "from": "2022-02-24",
   "to": "2026-11-27"
  },
- "incident_count": 966,
- "unassigned_count": 2,
+ "incident_count": 1005,
+ "unassigned_count": 0,
  "incidents": [
   {
    "id": "2022-02-24-434e4d",
@@ -1432,23 +1432,6 @@
    "notes": "Атака «Кинджалами», «Калібрами», «Іскандерами»"
   },
   {
-   "id": "2023-05-16-1aef04",
-   "date": "2023-05-16",
-   "weapon": "missile",
-   "outcome": "hit",
-   "district": "Шевченківський",
-   "place": "TEST: вул. Тестова, 1",
-   "geo_precision": "address",
-   "sources": [
-    "https://example.org/test-sample/1"
-   ],
-   "lat": 50.4501,
-   "lon": 30.493,
-   "killed": 0,
-   "injured": 2,
-   "notes": "TEST SAMPLE"
-  },
-  {
    "id": "2023-05-16-8d29c2",
    "date": "2023-05-16",
    "weapon": "missile",
@@ -2497,23 +2480,6 @@
    "killed": null,
    "injured": null,
    "notes": "Близько 03:40, уламки Shahed"
-  },
-  {
-   "id": "2024-01-02-3cfea8",
-   "date": "2024-01-02",
-   "weapon": "drone",
-   "outcome": "debris",
-   "district": "Оболонський",
-   "place": "TEST: просп. Пробний, 5 (район не вказано, лише координати)",
-   "geo_precision": "address",
-   "sources": [
-    "https://example.org/test-sample/2"
-   ],
-   "lat": 50.51,
-   "lon": 30.498,
-   "killed": null,
-   "injured": null,
-   "notes": "TEST SAMPLE"
   },
   {
    "id": "2024-01-02-c87f67",
@@ -5410,25 +5376,6 @@
    "killed": null,
    "injured": null,
    "notes": "За повідомленням КМВА"
-  },
-  {
-   "id": "2025-04-24-9c905f",
-   "date": "2025-04-24",
-   "weapon": "drone",
-   "outcome": "hit",
-   "district": "Дарницький",
-   "place": "TEST: вул. Дублікатна, 10",
-   "geo_precision": "address",
-   "sources": [
-    "https://example.org/test-sample/3a",
-    "https://example.org/test-sample/3b"
-   ],
-   "lat": 50.425,
-   "lon": 30.65,
-   "killed": 2,
-   "injured": 3,
-   "notes": "TEST SAMPLE; TEST SAMPLE (duplicate of previous)",
-   "merged_from": 2
   },
   {
    "id": "2025-04-24-f5611c",
@@ -10538,23 +10485,6 @@
    "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 156"
   },
   {
-   "id": "2025-11-25-81236f",
-   "date": "2025-11-25",
-   "weapon": "drone",
-   "outcome": "unknown",
-   "district": "Дарницький",
-   "place": "вул. Привокзальна, 1 — пошкоджено рухомий склад на залізничній станції «Дарниця»",
-   "geo_precision": "address",
-   "sources": [
-    "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29"
-   ],
-   "lat": 50.43308,
-   "lon": 30.64839,
-   "killed": 0,
-   "injured": null,
-   "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 157"
-  },
-  {
    "id": "2025-11-25-08ebf5",
    "date": "2025-11-25",
    "weapon": "drone",
@@ -10625,6 +10555,23 @@
    "killed": 1,
    "injured": null,
    "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 158"
+  },
+  {
+   "id": "2025-11-25-8c9861",
+   "date": "2025-11-25",
+   "weapon": "drone",
+   "outcome": "unknown",
+   "district": "Дніпровський",
+   "place": "вул. Привокзальна, 1 — пошкоджено рухомий склад на залізничній станції «Дарниця»",
+   "geo_precision": "address",
+   "sources": [
+    "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29"
+   ],
+   "lat": 50.43308,
+   "lon": 30.64839,
+   "killed": 0,
+   "injured": null,
+   "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 157"
   },
   {
    "id": "2025-11-25-76050f",
@@ -10700,24 +10647,6 @@
    "notes": "За повідомленням КМВА"
   },
   {
-   "id": "2025-11-29-1e660c",
-   "date": "2025-11-29",
-   "weapon": "drone",
-   "outcome": "unknown",
-   "district": "Дарницький",
-   "place": "вул. Регенераторна, 4 — пошкоджено ЖК «Комфорт Таун»",
-   "geo_precision": "address",
-   "sources": [
-    "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
-    "https://epravda.com.ua/biznes/u-kiyevi-vid-rosiyskogo-obstrilu-postrazhdav-zhk-komfort-taun-814813/"
-   ],
-   "lat": 50.43414,
-   "lon": 30.62311,
-   "killed": 0,
-   "injured": null,
-   "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 163"
-  },
-  {
    "id": "2025-11-29-4451ec",
    "date": "2025-11-29",
    "weapon": "drone",
@@ -10771,6 +10700,24 @@
    "killed": null,
    "injured": null,
    "notes": "За повідомленням КМВА"
+  },
+  {
+   "id": "2025-11-29-efa6b6",
+   "date": "2025-11-29",
+   "weapon": "drone",
+   "outcome": "unknown",
+   "district": "Дніпровський",
+   "place": "вул. Регенераторна, 4 — пошкоджено ЖК «Комфорт Таун»",
+   "geo_precision": "address",
+   "sources": [
+    "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+    "https://epravda.com.ua/biznes/u-kiyevi-vid-rosiyskogo-obstrilu-postrazhdav-zhk-komfort-taun-814813/"
+   ],
+   "lat": 50.43414,
+   "lon": 30.62311,
+   "killed": 0,
+   "injured": null,
+   "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 163"
   },
   {
    "id": "2025-11-29-d0e614",
@@ -11809,23 +11756,6 @@
    "killed": 0,
    "injured": 0,
    "notes": ""
-  },
-  {
-   "id": "2026-02-10-67cf03",
-   "date": "2026-02-10",
-   "weapon": "missile",
-   "outcome": "debris",
-   "district": "Голосіївський",
-   "place": "TEST: житловий масив Пробний",
-   "geo_precision": "neighborhood",
-   "sources": [
-    "https://example.org/test-sample/4"
-   ],
-   "lat": 50.39,
-   "lon": 30.49,
-   "killed": 0,
-   "injured": 0,
-   "notes": "TEST SAMPLE"
   },
   {
    "id": "2026-02-12-356f39",
@@ -14264,8 +14194,8 @@
     "https://suspilne.media/kyiv/1395260-dronova-ataka-rf-na-kiiv-ta-oblast-4-veresna-aki-naslidki/",
     "https://suspilne.media/kyiv/1395760-u-kievi-vnaslidok-ataki-rf-poskodzene-kafe-pekarna-zavertajlo/"
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 50.45076,
+   "lon": 30.51567,
    "killed": 0,
    "injured": 12,
    "notes": "12 постраждалих у Шевченківському районі"
@@ -14501,23 +14431,6 @@
    "notes": ""
   },
   {
-   "id": "2026-09-11-7ad7a4",
-   "date": "2026-09-11",
-   "weapon": "drone",
-   "outcome": "hit",
-   "district": null,
-   "place": "офіс інженерної команди «Київстар»",
-   "geo_precision": "district",
-   "sources": [
-    "https://suspilne.media/kyiv/1401530-u-kiivstar-rozpovili-pro-naslidki-dronovoi-ataki-rf/"
-   ],
-   "lat": null,
-   "lon": null,
-   "killed": 0,
-   "injured": 0,
-   "notes": "район не названо"
-  },
-  {
    "id": "2026-09-11-7defe5",
    "date": "2026-09-11",
    "weapon": "drone",
@@ -14535,20 +14448,20 @@
    "notes": "2 загиблих і 8 постраждалих на двох АЗС"
   },
   {
-   "id": "2026-09-11-c1f16e",
+   "id": "2026-09-11-3dbde8",
    "date": "2026-09-11",
    "weapon": "drone",
    "outcome": "debris",
    "district": "Дніпровський",
-   "place": "дев'ятиповерховий житловий будинок, вул. Дашкевича (пожежа)",
+   "place": "дев'ятиповерховий житловий будинок, вул. Остафія Дашкевича (пожежа)",
    "geo_precision": "neighborhood",
    "sources": [
     "https://suspilne.media/kyiv/1400674-vnaslidok-rosijskogo-udaru-zagorilasa-bagatopoverhivka-sonajmense-dvoe-poraneni/",
     "https://suspilne.media/kyiv/1400796-duze-svidko-zajnalosa-vse-so-rozpovidaut-meskanci-budinku-na-daskevica-pisla-ataki/",
     "https://suspilne.media/kyiv/1400728-vosmero-postrazdalih-ta-pozezi-u-kievi-povidomili-pro-naslidki-ataki-rf/"
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 50.47854,
+   "lon": 30.60755,
    "killed": 0,
    "injured": 8,
    "notes": "точка — центр вулиці"
@@ -14754,12 +14667,12 @@
    "outcome": "unknown",
    "district": "Дніпровський",
    "place": "інфраструктура станції кільцевої електрички «Микільська Слобідка»",
-   "geo_precision": "neighborhood",
+   "geo_precision": "address",
    "sources": [
     "https://suspilne.media/kyiv/1405426-u-kievi-prolunali-vibuhi-armia-rf-atakuvala-stolicu-raketami/"
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 50.46192,
+   "lon": 30.60053,
    "killed": null,
    "injured": null,
    "notes": ""
@@ -15070,7 +14983,7 @@
    "outcome": "unknown",
    "district": "Подільський",
    "place": "Подільський консультативно-діагностичний центр",
-   "geo_precision": "address",
+   "geo_precision": "district",
    "sources": [
     "https://suspilne.media/kyiv/1411578-pisla-nicnoi-ataki-poskodzenij-podilskij-konsultativno-diagnosticnij-centr-u-kievi/"
    ],
@@ -15087,7 +15000,7 @@
    "outcome": "unknown",
    "district": "Подільський",
    "place": "Покровський храм на Пріорці",
-   "geo_precision": "address",
+   "geo_precision": "district",
    "sources": [
     "https://suspilne.media/kyiv/1411422-cerez-rosijsku-ataku-poskodzenij-pokrovskij-hram-na-priorci-u-kievi/"
    ],
@@ -15160,8 +15073,8 @@
    "sources": [
     "https://suspilne.media/kyiv/1412304-kvc-parkovij-u-kievi-timcasovo-prizupiniv-robotu-pisla-rosijskoi-ataki/"
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 50.44917,
+   "lon": 30.54114,
    "killed": 0,
    "injured": 0,
    "notes": ""
@@ -16499,23 +16412,6 @@
    "notes": ""
   },
   {
-   "id": "2026-10-19-d51596",
-   "date": "2026-10-19",
-   "weapon": "missile",
-   "outcome": "unknown",
-   "district": null,
-   "place": "станція метро «Чернігівська» (пошкоджено станцію, колію, кабельну мережу)",
-   "geo_precision": "address",
-   "sources": [
-    "https://suspilne.media/kyiv/1430835-poskodzena-stancia-stolicnogo-metro-ak-kursuvatime-transport/"
-   ],
-   "lat": null,
-   "lon": null,
-   "killed": null,
-   "injured": null,
-   "notes": "район не названо — визначається за координатами"
-  },
-  {
    "id": "2026-10-19-49dab0",
    "date": "2026-10-19",
    "weapon": "missile",
@@ -16549,6 +16445,23 @@
    "killed": null,
    "injured": null,
    "notes": ""
+  },
+  {
+   "id": "2026-10-19-b63c90",
+   "date": "2026-10-19",
+   "weapon": "missile",
+   "outcome": "unknown",
+   "district": "Дніпровський",
+   "place": "станція метро «Чернігівська» (пошкоджено станцію, колію, кабельну мережу)",
+   "geo_precision": "address",
+   "sources": [
+    "https://suspilne.media/kyiv/1430835-poskodzena-stancia-stolicnogo-metro-ak-kursuvatime-transport/"
+   ],
+   "lat": 50.4593,
+   "lon": 30.63063,
+   "killed": null,
+   "injured": null,
+   "notes": "район не названо — визначається за координатами"
   },
   {
    "id": "2026-10-19-d10af2",
@@ -16856,7 +16769,7 @@
    "outcome": "unknown",
    "district": "Печерський",
    "place": "Музей української діаспори",
-   "geo_precision": "address",
+   "geo_precision": "district",
    "sources": [
     "https://suspilne.media/kyiv/1434397-muzej-ukrainskoi-diaspori-poskodzenij-pisla-obstrilu-rf/"
    ],
@@ -17141,215 +17054,981 @@
    "killed": null,
    "injured": null,
    "notes": "вечірня атака"
+  },
+  {
+   "id": "2026-11-04-9b7d6a",
+   "date": "2026-11-04",
+   "weapon": "drone",
+   "outcome": "debris",
+   "district": "Святошинський",
+   "place": "покрівля приватного будинку (загоряння)",
+   "geo_precision": "district",
+   "sources": [
+    "https://suspilne.media/kyiv/1444415-rosiani-obstriluut-kiiv-u-misti-spalahnuli-pozezi/"
+   ],
+   "lat": null,
+   "lon": null,
+   "killed": 0,
+   "injured": 0,
+   "notes": ""
+  },
+  {
+   "id": "2026-11-07-2d0713",
+   "date": "2026-11-07",
+   "weapon": "missile",
+   "outcome": "hit",
+   "district": "Оболонський",
+   "place": "Північний міст (кілька ракет: дорожнє полотно, тролейбусна лінія, ЛЕП)",
+   "geo_precision": "address",
+   "sources": [
+    "https://suspilne.media/kyiv/1447067-u-kievi-pisla-raketnoi-ataki-rf-perekrito-pivnicnij-mist/"
+   ],
+   "lat": 50.49044,
+   "lon": 30.53514,
+   "killed": null,
+   "injured": null,
+   "notes": ""
+  },
+  {
+   "id": "2026-11-07-370615",
+   "date": "2026-11-07",
+   "weapon": "drone",
+   "outcome": "unknown",
+   "district": "Оболонський",
+   "place": "складське приміщення (пожежа на великій площі)",
+   "geo_precision": "district",
+   "sources": [
+    "https://suspilne.media/kyiv/1447361-vnaslidok-dennogo-obstrilu-vinikli-pozezi-rf-prodovzue-atakuvati-kiiv/"
+   ],
+   "lat": null,
+   "lon": null,
+   "killed": null,
+   "injured": null,
+   "notes": "денна атака"
+  },
+  {
+   "id": "2026-11-07-f63eb8",
+   "date": "2026-11-07",
+   "weapon": "missile",
+   "outcome": "hit",
+   "district": "Солом'янський",
+   "place": "житлова п'ятиповерхівка, дитсадок, заклади освіти, державні установи",
+   "geo_precision": "district",
+   "sources": [
+    "https://suspilne.media/kyiv/1447037-u-kievi-cerez-udar-rf-poskodzenij-zitlovij-budinok-ditsadok-pivnicnij-mist-e-poraneni/",
+    "https://suspilne.media/kyiv/1447197-u-pidvali-sipalasa-stukaturka-pidloga-tremtila-pid-nogami-naslidki-rosijskoi-ataki-u-solomanskomu-rajoni-kieva/",
+    "https://suspilne.media/kyiv/1447067-u-kievi-pisla-raketnoi-ataki-rf-perekrito-pivnicnij-mist/"
+   ],
+   "lat": null,
+   "lon": null,
+   "killed": null,
+   "injured": null,
+   "notes": "нічна ракетна атака"
+  },
+  {
+   "id": "2026-11-07-8e4b87",
+   "date": "2026-11-07",
+   "weapon": "drone",
+   "outcome": "unknown",
+   "district": "Шевченківський",
+   "place": "приватний житловий будинок (пожежа), пошкоджено ще два будинки",
+   "geo_precision": "district",
+   "sources": [
+    "https://suspilne.media/kyiv/1447361-vnaslidok-dennogo-obstrilu-vinikli-pozezi-rf-prodovzue-atakuvati-kiiv/"
+   ],
+   "lat": null,
+   "lon": null,
+   "killed": null,
+   "injured": null,
+   "notes": "денна атака"
+  },
+  {
+   "id": "2026-11-09-2d133c",
+   "date": "2026-11-09",
+   "weapon": "drone",
+   "outcome": "debris",
+   "district": "Деснянський",
+   "place": "біля школи (вибито вікно)",
+   "geo_precision": "district",
+   "sources": [
+    "https://suspilne.media/kyiv/1448183-rosiani-obstrilali-kiiv-de-fiksuut-naslidki-ataki/"
+   ],
+   "lat": null,
+   "lon": null,
+   "killed": 0,
+   "injured": 0,
+   "notes": ""
+  },
+  {
+   "id": "2026-11-09-1ab6c5",
+   "date": "2026-11-09",
+   "weapon": "drone",
+   "outcome": "hit",
+   "district": "Солом'янський",
+   "place": "гаражний кооператив (горіли авто і два гаражі)",
+   "geo_precision": "district",
+   "sources": [
+    "https://suspilne.media/kyiv/1448183-rosiani-obstrilali-kiiv-de-fiksuut-naslidki-ataki/"
+   ],
+   "lat": null,
+   "lon": null,
+   "killed": 0,
+   "injured": 0,
+   "notes": ""
+  },
+  {
+   "id": "2026-11-11-326f7c",
+   "date": "2026-11-11",
+   "weapon": "drone",
+   "outcome": "debris",
+   "district": "Голосіївський",
+   "place": "відкрита місцевість (пожежа), вибиті вікна в будинках, 6 авто",
+   "geo_precision": "district",
+   "sources": [
+    "https://suspilne.media/kyiv/1449915-rosijski-vijska-atakuvali-kiiv-zranku-11-listopada-e-poskodzenna/"
+   ],
+   "lat": null,
+   "lon": null,
+   "killed": null,
+   "injured": null,
+   "notes": ""
+  },
+  {
+   "id": "2026-11-11-556f45",
+   "date": "2026-11-11",
+   "weapon": "drone",
+   "outcome": "unknown",
+   "district": "Дарницький",
+   "place": "приватний будинок",
+   "geo_precision": "district",
+   "sources": [
+    "https://suspilne.media/kyiv/1449915-rosijski-vijska-atakuvali-kiiv-zranku-11-listopada-e-poskodzenna/"
+   ],
+   "lat": null,
+   "lon": null,
+   "killed": null,
+   "injured": null,
+   "notes": ""
+  },
+  {
+   "id": "2026-11-12-641963",
+   "date": "2026-11-12",
+   "weapon": "drone",
+   "outcome": "hit",
+   "district": "Солом'янський",
+   "place": "дев'ятиповерховий житловий будинок (пожежа 3–6 поверхів, часткове руйнування)",
+   "geo_precision": "district",
+   "sources": [
+    "https://suspilne.media/kyiv/1450811-zagorilasa-bagatopoverhivka-rf-atakuvala-kiiv-dronami/",
+    "https://suspilne.media/kyiv/1451037-pocalasa-trivoga-i-odrazu-svist-i-prilit-so-rozpovidaut-ziteli-poskodzenogo-budinku-u-solomanskomu-rajoni/"
+   ],
+   "lat": null,
+   "lon": null,
+   "killed": 1,
+   "injured": 6,
+   "notes": ""
+  },
+  {
+   "id": "2026-11-12-cf6e15",
+   "date": "2026-11-12",
+   "weapon": "drone",
+   "outcome": "unknown",
+   "district": "Шевченківський",
+   "place": "проїжджа частина (горів автомобіль)",
+   "geo_precision": "district",
+   "sources": [
+    "https://suspilne.media/kyiv/1451191-dron-rf-vluciv-u-dorogu-u-sevcenkivskomu-rajoni-kieva-poranena-ludina/"
+   ],
+   "lat": null,
+   "lon": null,
+   "killed": 0,
+   "injured": 1,
+   "notes": "денна атака"
+  },
+  {
+   "id": "2026-11-13-cf8398",
+   "date": "2026-11-13",
+   "weapon": "drone",
+   "outcome": "unknown",
+   "district": "Шевченківський",
+   "place": "Національна академія мистецтв України, вул. Бульварно-Кудрявська, 20",
+   "geo_precision": "address",
+   "sources": [
+    "https://suspilne.media/kyiv/1452129-nacionalna-akademia-mistectv-ukraini-poskodzena-cerez-rosijsku-ataku-po-kievu/"
+   ],
+   "lat": 50.45237,
+   "lon": 30.50022,
+   "killed": null,
+   "injured": null,
+   "notes": ""
+  },
+  {
+   "id": "2026-11-13-a087ec",
+   "date": "2026-11-13",
+   "weapon": "drone",
+   "outcome": "debris",
+   "district": "Шевченківський",
+   "place": "Інститут травматології та ортопедії, вул. Бульварно-Кудрявська (пожежа, руйнування на 2-му поверсі)",
+   "geo_precision": "address",
+   "sources": [
+    "https://suspilne.media/kyiv/1451475-nicna-ataka-na-kiiv-u-likarni-spalahnula-pozeza-e-postrazdalij/",
+    "https://www.theguardian.com/world/2026/nov/13/russia-strikes-hospital-central-kyiv-spacex-starshield-system-fails"
+   ],
+   "lat": 50.45104,
+   "lon": 30.50055,
+   "killed": 0,
+   "injured": 1,
+   "notes": ""
+  },
+  {
+   "id": "2026-11-16-cecff2",
+   "date": "2026-11-16",
+   "weapon": "missile",
+   "outcome": "hit",
+   "district": "Голосіївський",
+   "place": "Південний міст (4 балістичні ракети)",
+   "geo_precision": "address",
+   "sources": [
+    "https://suspilne.media/kyiv/1454078-sim-rosijskih-raket-pocilili-po-kiivskih-mostah-zelenskij/",
+    "https://suspilne.media/kyiv/1453885-travmovana-ludina-poskodzena-infrastruktura-ta-pozezi-naslidki-rosijskogo-obstrilu-u-kievi/"
+   ],
+   "lat": 50.395,
+   "lon": 30.58707,
+   "killed": null,
+   "injured": null,
+   "notes": "пізно ввечері 16 листопада"
+  },
+  {
+   "id": "2026-11-16-aba8fb",
+   "date": "2026-11-16",
+   "weapon": "missile",
+   "outcome": "hit",
+   "district": "Оболонський",
+   "place": "Північний міст (3 балістичні ракети)",
+   "geo_precision": "address",
+   "sources": [
+    "https://suspilne.media/kyiv/1454078-sim-rosijskih-raket-pocilili-po-kiivskih-mostah-zelenskij/",
+    "https://suspilne.media/kyiv/1453885-travmovana-ludina-poskodzena-infrastruktura-ta-pozezi-naslidki-rosijskogo-obstrilu-u-kievi/"
+   ],
+   "lat": 50.49044,
+   "lon": 30.53514,
+   "killed": null,
+   "injured": null,
+   "notes": "пізно ввечері 16 листопада"
+  },
+  {
+   "id": "2026-11-17-4fedb4",
+   "date": "2026-11-17",
+   "weapon": "missile",
+   "outcome": "debris",
+   "district": "Дніпровський",
+   "place": "складські приміщення (пожежа)",
+   "geo_precision": "district",
+   "sources": [
+    "https://suspilne.media/kyiv/1453885-travmovana-ludina-poskodzena-infrastruktura-ta-pozezi-naslidki-rosijskogo-obstrilu-u-kievi/"
+   ],
+   "lat": null,
+   "lon": null,
+   "killed": null,
+   "injured": null,
+   "notes": ""
+  },
+  {
+   "id": "2026-11-17-fb802e",
+   "date": "2026-11-17",
+   "weapon": "missile",
+   "outcome": "unknown",
+   "district": "Оболонський",
+   "place": "дві пожежі (попередньо від падіння уламків)",
+   "geo_precision": "district",
+   "sources": [
+    "https://suspilne.media/kyiv/1453885-travmovana-ludina-poskodzena-infrastruktura-ta-pozezi-naslidki-rosijskogo-obstrilu-u-kievi/"
+   ],
+   "lat": null,
+   "lon": null,
+   "killed": 2,
+   "injured": 1,
+   "notes": "2 загиблих і 1 травмований в Оболонському р-ні"
+  },
+  {
+   "id": "2026-11-18-22cf75",
+   "date": "2026-11-18",
+   "weapon": "drone",
+   "outcome": "debris",
+   "district": "Печерський",
+   "place": "28-поверховий житловий будинок (влучання уламків на рівні 11 поверху)",
+   "geo_precision": "district",
+   "sources": [
+    "https://suspilne.media/kyiv/1454599-ulamki-bpla-vlucili-u-bagatopoverhivku-rosiani-atakuvali-kiiv-dronami/",
+    "https://suspilne.media/kyiv/1454667-e-travmovani-naslidki-rosijskogo-obstrilu-fiksuut-u-dvoh-rajonah-kieva/"
+   ],
+   "lat": null,
+   "lon": null,
+   "killed": null,
+   "injured": null,
+   "notes": ""
+  },
+  {
+   "id": "2026-11-18-4b8e7b",
+   "date": "2026-11-18",
+   "weapon": "drone",
+   "outcome": "hit",
+   "district": "Печерський",
+   "place": "недобудована будівля (пошкоджено скління сусіднього житлового будинку)",
+   "geo_precision": "district",
+   "sources": [
+    "https://suspilne.media/kyiv/1454667-e-travmovani-naslidki-rosijskogo-obstrilu-fiksuut-u-dvoh-rajonah-kieva/"
+   ],
+   "lat": null,
+   "lon": null,
+   "killed": null,
+   "injured": null,
+   "notes": ""
+  },
+  {
+   "id": "2026-11-18-65df2b",
+   "date": "2026-11-18",
+   "weapon": "drone",
+   "outcome": "debris",
+   "district": "Солом'янський",
+   "place": "територія підприємства (горіли вантажівки, 180 м²)",
+   "geo_precision": "district",
+   "sources": [
+    "https://suspilne.media/kyiv/1454667-e-travmovani-naslidki-rosijskogo-obstrilu-fiksuut-u-dvoh-rajonah-kieva/"
+   ],
+   "lat": null,
+   "lon": null,
+   "killed": null,
+   "injured": null,
+   "notes": ""
+  },
+  {
+   "id": "2026-11-19-baf386",
+   "date": "2026-11-19",
+   "weapon": "drone",
+   "outcome": "unknown",
+   "district": "Голосіївський",
+   "place": "автомобілі на парковці медичного центру",
+   "geo_precision": "district",
+   "sources": [
+    "https://suspilne.media/kyiv/1454889-vden-rosijski-bezpilotniki-atakuvali-kiiv-e-vlucanna-u-podilskomu-rajoni/",
+    "https://suspilne.media/kyiv/1455081-u-kievi-vnaslidok-ataki-rf-poskodzena-budivla-posolstva-niderlandiv-v-ukraini-takoz-ulamki-vpali-na-teritorii-mzs/"
+   ],
+   "lat": null,
+   "lon": null,
+   "killed": null,
+   "injured": null,
+   "notes": "ранкова атака"
+  },
+  {
+   "id": "2026-11-19-0a5b4c",
+   "date": "2026-11-19",
+   "weapon": "drone",
+   "outcome": "unknown",
+   "district": "Деснянський",
+   "place": "покрівля триповерхової будівлі (пожежа)",
+   "geo_precision": "district",
+   "sources": [
+    "https://suspilne.media/kyiv/1454889-vden-rosijski-bezpilotniki-atakuvali-kiiv-e-vlucanna-u-podilskomu-rajoni/"
+   ],
+   "lat": null,
+   "lon": null,
+   "killed": null,
+   "injured": null,
+   "notes": "ранкова атака"
+  },
+  {
+   "id": "2026-11-19-f0a4c3",
+   "date": "2026-11-19",
+   "weapon": "drone",
+   "outcome": "debris",
+   "district": "Оболонський",
+   "place": "проїжджа частина (горіли уламки)",
+   "geo_precision": "district",
+   "sources": [
+    "https://suspilne.media/kyiv/1455038-zaginula-ludina-poskodzeni-posolstvo-i-volodimirskij-sobor-nadvecir-rosiani-znovu-atakuvali-kiiv/"
+   ],
+   "lat": null,
+   "lon": null,
+   "killed": null,
+   "injured": null,
+   "notes": ""
+  },
+  {
+   "id": "2026-11-19-d16431",
+   "date": "2026-11-19",
+   "weapon": "drone",
+   "outcome": "hit",
+   "district": "Подільський",
+   "place": "біля посольства Нідерландів, Контрактова площа, 7",
+   "geo_precision": "address",
+   "sources": [
+    "https://suspilne.media/kyiv/1455081-u-kievi-vnaslidok-ataki-rf-poskodzena-budivla-posolstva-niderlandiv-v-ukraini-takoz-ulamki-vpali-na-teritorii-mzs/",
+    "https://suspilne.media/kyiv/1455038-zaginula-ludina-poskodzeni-posolstvo-i-volodimirskij-sobor-nadvecir-rosiani-znovu-atakuvali-kiiv/"
+   ],
+   "lat": 50.46286,
+   "lon": 30.51662,
+   "killed": 0,
+   "injured": 0,
+   "notes": ""
+  },
+  {
+   "id": "2026-11-19-135f64",
+   "date": "2026-11-19",
+   "weapon": "drone",
+   "outcome": "hit",
+   "district": "Подільський",
+   "place": "триповерхова офісна будівля",
+   "geo_precision": "district",
+   "sources": [
+    "https://suspilne.media/kyiv/1454889-vden-rosijski-bezpilotniki-atakuvali-kiiv-e-vlucanna-u-podilskomu-rajoni/"
+   ],
+   "lat": null,
+   "lon": null,
+   "killed": null,
+   "injured": null,
+   "notes": "ранкова атака"
+  },
+  {
+   "id": "2026-11-19-25fb36",
+   "date": "2026-11-19",
+   "weapon": "drone",
+   "outcome": "hit",
+   "district": "Подільський",
+   "place": "триповерховий житловий будинок і гараж; 6-поверховий житловий будинок; нежитлова будівля; будівля пожежно-рятувального підрозділу",
+   "geo_precision": "district",
+   "sources": [
+    "https://suspilne.media/kyiv/1455038-zaginula-ludina-poskodzeni-posolstvo-i-volodimirskij-sobor-nadvecir-rosiani-znovu-atakuvali-kiiv/"
+   ],
+   "lat": null,
+   "lon": null,
+   "killed": 1,
+   "injured": null,
+   "notes": "денна атака; загинув 26-річний; 5 травмованих у місті"
+  },
+  {
+   "id": "2026-11-19-e480b6",
+   "date": "2026-11-19",
+   "weapon": "drone",
+   "outcome": "debris",
+   "district": "Шевченківський",
+   "place": "дах 8-поверхового будинку",
+   "geo_precision": "district",
+   "sources": [
+    "https://suspilne.media/kyiv/1455038-zaginula-ludina-poskodzeni-posolstvo-i-volodimirskij-sobor-nadvecir-rosiani-znovu-atakuvali-kiiv/"
+   ],
+   "lat": null,
+   "lon": null,
+   "killed": null,
+   "injured": null,
+   "notes": ""
+  },
+  {
+   "id": "2026-11-19-928354",
+   "date": "2026-11-19",
+   "weapon": "drone",
+   "outcome": "debris",
+   "district": "Шевченківський",
+   "place": "поблизу Володимирського собору (вибито вікна) і посольства Австрії (вул. І. Франка, 33)",
+   "geo_precision": "address",
+   "sources": [
+    "https://suspilne.media/kyiv/1455098-vnaslidok-ataki-rf-poskodzenij-volodimirskij-sobor-u-kievi/",
+    "https://suspilne.media/kyiv/1455170-vibiti-vikna-ta-potroseni-avto-vnaslidok-rosijskogo-obstrilu-poskodzene-posolstvo-avstrii-u-kievi/",
+    "https://suspilne.media/kyiv/1455038-zaginula-ludina-poskodzeni-posolstvo-i-volodimirskij-sobor-nadvecir-rosiani-znovu-atakuvali-kiiv/"
+   ],
+   "lat": 50.44494,
+   "lon": 30.50883,
+   "killed": 0,
+   "injured": 0,
+   "notes": ""
+  },
+  {
+   "id": "2026-11-20-74c510",
+   "date": "2026-11-20",
+   "weapon": "missile",
+   "outcome": "hit",
+   "district": "Голосіївський",
+   "place": "Південний міст",
+   "geo_precision": "address",
+   "sources": [
+    "https://suspilne.media/kyiv/1455209-rosia-zavdala-raketnogo-udaru-po-kievu/",
+    "https://suspilne.media/kyiv/1455226-zagibli-i-poraneni-ludi-perekriti-mosti-i-poskodzenna-kriticnoi-infrastrukturi-rf-zavdala-raketnogo-udaru-po-kievu/"
+   ],
+   "lat": 50.395,
+   "lon": 30.58707,
+   "killed": null,
+   "injured": null,
+   "notes": ""
+  },
+  {
+   "id": "2026-11-20-7960f7",
+   "date": "2026-11-20",
+   "weapon": "missile",
+   "outcome": "hit",
+   "district": "Голосіївський",
+   "place": "територія об'єкта інфраструктури (пожежа офісної будівлі)",
+   "geo_precision": "district",
+   "sources": [
+    "https://suspilne.media/kyiv/1455209-rosia-zavdala-raketnogo-udaru-po-kievu/"
+   ],
+   "lat": null,
+   "lon": null,
+   "killed": null,
+   "injured": null,
+   "notes": ""
+  },
+  {
+   "id": "2026-11-20-91ea0a",
+   "date": "2026-11-20",
+   "weapon": "missile",
+   "outcome": "hit",
+   "district": "Дніпровський",
+   "place": "Подільсько-Воскресенський мостовий перехід",
+   "geo_precision": "address",
+   "sources": [
+    "https://suspilne.media/kyiv/1455209-rosia-zavdala-raketnogo-udaru-po-kievu/",
+    "https://suspilne.media/kyiv/1455226-zagibli-i-poraneni-ludi-perekriti-mosti-i-poskodzenna-kriticnoi-infrastrukturi-rf-zavdala-raketnogo-udaru-po-kievu/"
+   ],
+   "lat": 50.47204,
+   "lon": 30.5509,
+   "killed": null,
+   "injured": null,
+   "notes": ""
+  },
+  {
+   "id": "2026-11-20-23ed30",
+   "date": "2026-11-20",
+   "weapon": "missile",
+   "outcome": "debris",
+   "district": "Оболонський",
+   "place": "триповерхова будівля (пожежа від уламка ракети)",
+   "geo_precision": "district",
+   "sources": [
+    "https://suspilne.media/kyiv/1455209-rosia-zavdala-raketnogo-udaru-po-kievu/"
+   ],
+   "lat": null,
+   "lon": null,
+   "killed": null,
+   "injured": null,
+   "notes": ""
+  },
+  {
+   "id": "2026-11-20-7af93d",
+   "date": "2026-11-20",
+   "weapon": "missile",
+   "outcome": "hit",
+   "district": "Печерський",
+   "place": "Дарницький міст",
+   "geo_precision": "address",
+   "sources": [
+    "https://suspilne.media/kyiv/1455209-rosia-zavdala-raketnogo-udaru-po-kievu/",
+    "https://suspilne.media/kyiv/1455226-zagibli-i-poraneni-ludi-perekriti-mosti-i-poskodzenna-kriticnoi-infrastrukturi-rf-zavdala-raketnogo-udaru-po-kievu/"
+   ],
+   "lat": 50.41631,
+   "lon": 30.58641,
+   "killed": null,
+   "injured": null,
+   "notes": "нічна балістика: 7 загиблих (з них 2 працівники Київводоканалу) і 17 травмованих у місті без прив’язки"
+  },
+  {
+   "id": "2026-11-20-991117",
+   "date": "2026-11-20",
+   "weapon": "missile",
+   "outcome": "unknown",
+   "district": "Подільський",
+   "place": "будівля в нежитловій забудові (пожежа)",
+   "geo_precision": "district",
+   "sources": [
+    "https://suspilne.media/kyiv/1455209-rosia-zavdala-raketnogo-udaru-po-kievu/"
+   ],
+   "lat": null,
+   "lon": null,
+   "killed": null,
+   "injured": null,
+   "notes": ""
+  },
+  {
+   "id": "2026-11-20-4f43d5",
+   "date": "2026-11-20",
+   "weapon": "drone",
+   "outcome": "hit",
+   "district": "Подільський",
+   "place": "легковий автомобіль (пожежа, ранкова атака)",
+   "geo_precision": "district",
+   "sources": [
+    "https://suspilne.media/kyiv/1455386-u-stolici-vnaslidok-obstrilu-rf-zaginuli-pracivniki-kiivvodokanalu/"
+   ],
+   "lat": null,
+   "lon": null,
+   "killed": null,
+   "injured": null,
+   "notes": ""
+  },
+  {
+   "id": "2026-11-21-997bb9",
+   "date": "2026-11-21",
+   "weapon": "mixed",
+   "outcome": "hit",
+   "district": "Подільський",
+   "place": "два приватні житлові будинки (пожежа); подвір'я приватного домоволодіння (влучання балістичної ракети)",
+   "geo_precision": "district",
+   "sources": [
+    "https://suspilne.media/kyiv/1455702-postrazdali-dvi-ludini-vnoci-ta-zranku-rf-atakuvala-kiiv-dronami-ta-balistikou/",
+    "https://suspilne.media/kyiv/1455801-vpala-poruc-z-zitlovimi-budinkami-u-kievi-vilucili-bojovu-castinu-raketi-rf/"
+   ],
+   "lat": null,
+   "lon": null,
+   "killed": null,
+   "injured": null,
+   "notes": "один постраждалий госпіталізований"
+  },
+  {
+   "id": "2026-11-23-5e8649",
+   "date": "2026-11-23",
+   "weapon": "drone",
+   "outcome": "debris",
+   "district": "Голосіївський",
+   "place": "автомобілі на території об'єкта критичної інфраструктури (пожежа)",
+   "geo_precision": "district",
+   "sources": [
+    "https://suspilne.media/kyiv/1456477-denna-ataka-rf-na-kiiv-e-poraneni-pozeza-na-obekti-kriticnoi-infrastrukturi/",
+    "https://uazmi.org/news/post/275aa48b310e994577a0f03a557c6f1a"
+   ],
+   "lat": null,
+   "lon": null,
+   "killed": 0,
+   "injured": 1,
+   "notes": ""
+  },
+  {
+   "id": "2026-11-23-e837a0",
+   "date": "2026-11-23",
+   "weapon": "drone",
+   "outcome": "unknown",
+   "district": "Печерський",
+   "place": "місце в районі не уточнено",
+   "geo_precision": "district",
+   "sources": [
+    "https://suspilne.media/kyiv/1456477-denna-ataka-rf-na-kiiv-e-poraneni-pozeza-na-obekti-kriticnoi-infrastrukturi/"
+   ],
+   "lat": null,
+   "lon": null,
+   "killed": 0,
+   "injured": 5,
+   "notes": "денна атака"
+  },
+  {
+   "id": "2026-11-23-2cff4a",
+   "date": "2026-11-23",
+   "weapon": "drone",
+   "outcome": "hit",
+   "district": "Подільський",
+   "place": "покрівля 6-поверхового житлового будинку",
+   "geo_precision": "district",
+   "sources": [
+    "https://suspilne.media/kyiv/1456477-denna-ataka-rf-na-kiiv-e-poraneni-pozeza-na-obekti-kriticnoi-infrastrukturi/"
+   ],
+   "lat": null,
+   "lon": null,
+   "killed": null,
+   "injured": null,
+   "notes": "денна атака"
+  },
+  {
+   "id": "2026-11-23-6a269c",
+   "date": "2026-11-23",
+   "weapon": "drone",
+   "outcome": "debris",
+   "district": "Шевченківський",
+   "place": "два автомобілі (пожежа)",
+   "geo_precision": "district",
+   "sources": [
+    "https://suspilne.media/kyiv/1456477-denna-ataka-rf-na-kiiv-e-poraneni-pozeza-na-obekti-kriticnoi-infrastrukturi/",
+    "https://uazmi.org/news/post/275aa48b310e994577a0f03a557c6f1a"
+   ],
+   "lat": null,
+   "lon": null,
+   "killed": null,
+   "injured": null,
+   "notes": ""
+  },
+  {
+   "id": "2026-11-24-8a0c97",
+   "date": "2026-11-24",
+   "weapon": "drone",
+   "outcome": "debris",
+   "district": "Голосіївський",
+   "place": "відкрита територія (загоряння уламків)",
+   "geo_precision": "district",
+   "sources": [
+    "https://suspilne.media/kyiv/1456945-u-kievi-zdijnalasa-pozeza-na-skladah-vnaslidok-udaru-rf/"
+   ],
+   "lat": null,
+   "lon": null,
+   "killed": 0,
+   "injured": 0,
+   "notes": ""
+  },
+  {
+   "id": "2026-11-24-70ec03",
+   "date": "2026-11-24",
+   "weapon": "drone",
+   "outcome": "unknown",
+   "district": "Голосіївський",
+   "place": "складське приміщення (пожежа)",
+   "geo_precision": "district",
+   "sources": [
+    "https://suspilne.media/kyiv/1456945-u-kievi-zdijnalasa-pozeza-na-skladah-vnaslidok-udaru-rf/"
+   ],
+   "lat": null,
+   "lon": null,
+   "killed": 0,
+   "injured": 0,
+   "notes": ""
+  },
+  {
+   "id": "2026-11-24-139347",
+   "date": "2026-11-24",
+   "weapon": "drone",
+   "outcome": "hit",
+   "district": "Шевченківський",
+   "place": "двір багатоповерхівки (пожежа на 1–2 поверхах; пошкоджено сусідні будинки, дитсадок, офіс, готель)",
+   "geo_precision": "district",
+   "sources": [
+    "https://suspilne.media/kyiv/1457181-dron-vluciv-u-dvir-bagatopoverhivki-v-kievi-troe-ludej-distali-poranenna/"
+   ],
+   "lat": null,
+   "lon": null,
+   "killed": 0,
+   "injured": 3,
+   "notes": "вечірня атака"
+  },
+  {
+   "id": "2026-11-25-98edbd",
+   "date": "2026-11-25",
+   "weapon": "missile",
+   "outcome": "hit",
+   "district": "Деснянський",
+   "place": "будівля на території промзони, ще одна нежитлова будівля, торговельний центр",
+   "geo_precision": "district",
+   "sources": [
+    "https://suspilne.media/kyiv/1457586-u-kievi-prolunali-vibuhi-armia-rf-atakuvala-stolicu-balistikou-3/",
+    "https://suspilne.media/kyiv/1458001-trk-prospekt-u-kievi-pisla-nicnoi-ataki-pracue-u-statnomu-rezimi/"
+   ],
+   "lat": null,
+   "lon": null,
+   "killed": null,
+   "injured": 7,
+   "notes": "балістика з 23:04 25 листопада"
   }
  ],
  "district_stats": [
   {
    "name": "Голосіївський",
-   "count": 121,
-   "hits": 25,
-   "debris": 50,
+   "count": 128,
+   "hits": 28,
+   "debris": 52,
    "killed": 19,
-   "injured": 121,
+   "injured": 122,
    "area_km2": 156.2,
    "population": 253272,
-   "per_km2": 0.7746,
-   "per_100k": 47.775,
+   "per_km2": 0.8195,
+   "per_100k": 50.539,
    "by_year": {
     "2022": 7,
     "2023": 10,
     "2024": 17,
     "2025": 38,
-    "2026": 49
+    "2026": 56
    },
    "safety_score": 6.0,
    "safety_rank": 5
   },
   {
    "name": "Дарницький",
-   "count": 145,
-   "hits": 34,
+   "count": 143,
+   "hits": 33,
    "debris": 45,
-   "killed": 105,
-   "injured": 118,
+   "killed": 103,
+   "injured": 115,
    "area_km2": 127.1,
    "population": 347684,
-   "per_km2": 1.1408,
-   "per_100k": 41.705,
+   "per_km2": 1.1251,
+   "per_100k": 41.129,
    "by_year": {
     "2022": 8,
     "2023": 15,
     "2024": 12,
-    "2025": 59,
-    "2026": 51
+    "2025": 56,
+    "2026": 52
    },
    "safety_score": 6.5,
-   "safety_rank": 7
+   "safety_rank": 6
   },
   {
    "name": "Деснянський",
-   "count": 58,
-   "hits": 18,
-   "debris": 18,
+   "count": 61,
+   "hits": 19,
+   "debris": 19,
    "killed": 26,
-   "injured": 76,
+   "injured": 83,
    "area_km2": 139.3,
    "population": 365193,
-   "per_km2": 0.4164,
-   "per_100k": 15.882,
+   "per_km2": 0.4379,
+   "per_100k": 16.703,
    "by_year": {
     "2022": 4,
     "2023": 4,
     "2024": 10,
     "2025": 19,
-    "2026": 21
+    "2026": 24
    },
    "safety_score": 1.0,
    "safety_rank": 1
   },
   {
    "name": "Дніпровський",
-   "count": 99,
-   "hits": 19,
-   "debris": 36,
+   "count": 104,
+   "hits": 20,
+   "debris": 37,
    "killed": 22,
    "injured": 33,
    "area_km2": 68.5,
    "population": 356368,
-   "per_km2": 1.4453,
-   "per_100k": 27.78,
+   "per_km2": 1.5182,
+   "per_100k": 29.183,
    "by_year": {
     "2022": 4,
     "2023": 7,
     "2024": 11,
-    "2025": 45,
-    "2026": 32
+    "2025": 47,
+    "2026": 35
    },
-   "safety_score": 5.5,
+   "safety_score": 5.0,
    "safety_rank": 4
   },
   {
    "name": "Оболонський",
-   "count": 78,
-   "hits": 20,
-   "debris": 23,
-   "killed": 14,
-   "injured": 50,
+   "count": 83,
+   "hits": 22,
+   "debris": 24,
+   "killed": 16,
+   "injured": 51,
    "area_km2": 110.8,
    "population": 316242,
-   "per_km2": 0.704,
-   "per_100k": 24.665,
+   "per_km2": 0.7491,
+   "per_100k": 26.246,
    "by_year": {
     "2022": 2,
     "2023": 4,
-    "2024": 8,
+    "2024": 7,
     "2025": 31,
-    "2026": 33
+    "2026": 39
    },
    "safety_score": 2.0,
    "safety_rank": 2
   },
   {
    "name": "Печерський",
-   "count": 45,
-   "hits": 6,
-   "debris": 20,
+   "count": 49,
+   "hits": 8,
+   "debris": 21,
    "killed": 5,
-   "injured": 35,
+   "injured": 40,
    "area_km2": 19.7,
    "population": 165348,
-   "per_km2": 2.2843,
-   "per_100k": 27.215,
+   "per_km2": 2.4873,
+   "per_100k": 29.634,
    "by_year": {
     "2022": 4,
     "2023": 3,
     "2024": 10,
     "2025": 11,
-    "2026": 17
+    "2026": 21
    },
-   "safety_score": 6.0,
-   "safety_rank": 6
+   "safety_score": 6.5,
+   "safety_rank": 7
   },
   {
    "name": "Подільський",
-   "count": 70,
-   "hits": 25,
+   "count": 77,
+   "hits": 31,
    "debris": 14,
-   "killed": 16,
+   "killed": 17,
    "injured": 36,
    "area_km2": 34.5,
    "population": 210347,
-   "per_km2": 2.029,
-   "per_100k": 33.278,
+   "per_km2": 2.2319,
+   "per_100k": 36.606,
    "by_year": {
     "2022": 7,
     "2023": 6,
     "2024": 7,
     "2025": 22,
-    "2026": 28
+    "2026": 35
    },
-   "safety_score": 6.5,
+   "safety_score": 7.0,
    "safety_rank": 8
   },
   {
    "name": "Святошинський",
-   "count": 90,
+   "count": 91,
    "hits": 19,
-   "debris": 29,
+   "debris": 30,
    "killed": 60,
    "injured": 139,
    "area_km2": 100.5,
    "population": 340580,
-   "per_km2": 0.8955,
-   "per_100k": 26.426,
+   "per_km2": 0.9055,
+   "per_100k": 26.719,
    "by_year": {
     "2022": 2,
     "2023": 9,
     "2024": 12,
     "2025": 46,
-    "2026": 21
+    "2026": 22
    },
    "safety_score": 3.5,
    "safety_rank": 3
   },
   {
    "name": "Солом'янський",
-   "count": 134,
-   "hits": 28,
-   "debris": 48,
-   "killed": 68,
-   "injured": 142,
+   "count": 138,
+   "hits": 31,
+   "debris": 49,
+   "killed": 69,
+   "injured": 148,
    "area_km2": 40.5,
    "population": 386647,
-   "per_km2": 3.3086,
-   "per_100k": 34.657,
+   "per_km2": 3.4074,
+   "per_100k": 35.691,
    "by_year": {
     "2022": 9,
     "2023": 8,
     "2024": 18,
     "2025": 52,
-    "2026": 47
+    "2026": 51
    },
-   "safety_score": 8.0,
+   "safety_score": 7.5,
    "safety_rank": 9
   },
   {
    "name": "Шевченківський",
-   "count": 124,
+   "count": 131,
    "hits": 32,
-   "debris": 24,
+   "debris": 28,
    "killed": 89,
-   "injured": 160,
+   "injured": 163,
    "area_km2": 26.1,
    "population": 210620,
-   "per_km2": 4.751,
-   "per_100k": 58.874,
+   "per_km2": 5.0192,
+   "per_100k": 62.197,
    "by_year": {
     "2022": 13,
-    "2023": 11,
+    "2023": 10,
     "2024": 13,
     "2025": 51,
-    "2026": 36
+    "2026": 44
    },
    "safety_score": 10.0,
    "safety_rank": 10

@@ -209,9 +209,23 @@ def load_raw(names, today, lenient):
 # ---------------------------------------------------------------- processing
 
 def assign_districts(records, geo):
+    """Fill/check districts from coordinates; return records that can be placed in a district.
+
+    - district null + point inside a polygon -> polygon district.
+    - geo_precision "address" + point in a different polygon -> polygon district wins (map must agree
+      with the stats), logged as info.
+    - other precisions + mismatch -> warning only, given district kept.
+    - district null and no coordinates -> reported and dropped.
+    """
+    kept = []
     for r in records:
         if r["lat"] is None:
+            if r["district"] is None:
+                warn("%s: no district and no coordinates; dropped (%s)" % (r["_src"], r["place"]))
+                continue
+            kept.append(r)
             continue
+        kept.append(r)
         found = district_of(r["lat"], r["lon"], geo)
         if r["district"] is None:
             if found:
@@ -221,8 +235,14 @@ def assign_districts(records, geo):
                 warn("%s: point %s,%s is not inside any Kyiv district; district stays null"
                      % (r["_src"], r["lat"], r["lon"]))
         elif found != r["district"]:
-            warn("%s: district '%s' but point %s,%s falls in %s" % (
-                r["_src"], r["district"], r["lat"], r["lon"], found or "no district (outside city)"))
+            if found and r["geo_precision"] == "address":
+                print("info: %s: district '%s' replaced by polygon district '%s' (address point %s,%s)" % (
+                    r["_src"], r["district"], found, r["lat"], r["lon"]))
+                r["district"] = found
+            else:
+                warn("%s: district '%s' but point %s,%s falls in %s" % (
+                    r["_src"], r["district"], r["lat"], r["lon"], found or "no district (outside city)"))
+    return kept
 
 
 _ABBR = re.compile(r"\b(вул|вулиця|просп|проспект|пр-т|пров|провулок|бульв|бульвар|б-р|пл|площа|наб|"
@@ -474,7 +494,10 @@ def main():
     today = dt.date.today()
     districts, geo = load_reference()
     records = load_raw([d["name"] for d in districts], today, args.lenient)
-    assign_districts(records, geo)
+    n_raw = len(records)
+    records = assign_districts(records, geo)
+    if len(records) < n_raw:
+        warn("%d record(s) dropped: no district and no coordinates" % (n_raw - len(records)))
     incidents = dedupe(records)
     assign_ids(incidents)
     stats = district_stats(incidents, districts, today)
@@ -497,7 +520,7 @@ def main():
     }
     OUT_JSON.write_text(json.dumps(result, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print("wrote %s: %d incidents from %d raw records (%d without district)" % (
-        OUT_JSON.relative_to(ROOT).as_posix(), len(out_incidents), len(records), unassigned))
+        OUT_JSON.relative_to(ROOT).as_posix(), len(out_incidents), n_raw, unassigned))
     write_kml(incidents, stats, geo)
     print("district ranking (1 = lowest combined density):")
     for s in sorted(stats, key=lambda s: s["safety_rank"]):

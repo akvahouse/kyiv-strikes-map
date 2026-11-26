@@ -3,7 +3,6 @@
 - docs/SPEC.md — goals, data schema, methodology, UI spec
 - docs/PLAN.md — task list and status
 - data/raw/ — per-period researched incidents (input to build_data.py)
-- data/raw/sample.json — 5 fake TEST SAMPLE records (remove in task 7)
 - data/geo/kyiv_districts.geojson — 10 district boundaries
 - data/districts.json — district area/population
 - data/incidents.json — generated merged dataset + stats (do not edit by hand)
