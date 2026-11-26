@@ -1,0 +1,6318 @@
+[
+ {
+  "date": "2025-01-01",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Печерський",
+  "place": "вул. Банкова, 1 / вул. Інститутська, 10 — житловий будинок (6 пов.), часткова руйнація 4–6 поверхів, пожежа",
+  "lat": 50.44664,
+  "lon": 30.53064,
+  "geo_precision": "address",
+  "killed": 2,
+  "injured": 4,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/915377-u-persij-den-novogo-roku-rosia-atakuvala-kiiv-bezpilotnikami-so-vidomo/",
+   "https://vechirniy.kyiv.ua/news/106886/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 1"
+ },
+ {
+  "date": "2025-01-01",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Святошинський",
+  "place": "вул. Академіка Корольова — Руйнування 2 гаражів з подальшим загорянням на площі 20 м². Пошкоджено багатоквартирний будинок, 6 легкових автомобілів, трамвай, трамвайну колію",
+  "lat": 50.41072,
+  "lon": 30.41322,
+  "geo_precision": "neighborhood",
+  "killed": 0,
+  "injured": 2,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/915377-u-persij-den-novogo-roku-rosia-atakuvala-kiiv-bezpilotnikami-so-vidomo/",
+   "https://vechirniy.kyiv.ua/news/106886/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 2"
+ },
+ {
+  "date": "2025-01-03",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "пожежа в приватному будинку, пошкоджено вікна, зруйновано стіну",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": 1,
+  "sources": [
+   "https://t.me/VA_Kyiv/10380"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-01-10",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Солом'янський",
+  "place": "вул. Ушинського, 25-А — Руйнування технічного поверху житлової 16-поверхівки, пошкодження скління вікон та шести автомобілів",
+  "lat": 50.42533,
+  "lon": 30.44347,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/921695-ulamki-bezpilotnika-vlucili-u-bagatopoverhivku-naslidki-rosijskoi-ataki-kieva/",
+   "https://vechirniy.kyiv.ua/news/107234/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 3"
+ },
+ {
+  "date": "2025-01-16",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Дніпровський",
+  "place": "падіння уламків дрона, незначне ушкодження фасаду",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/10482",
+   "https://t.me/VA_Kyiv/10483"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-01-16",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Солом'янський",
+  "place": "внаслідок падіння уламків БпЛА пошкоджено автомобіль",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/10482",
+   "https://t.me/VA_Kyiv/10483"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-01-18",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Шевченківський",
+  "place": "вул. Ю. Іллєнка — Частково зруйновано виробничу будівлю з подальшим загоранням на 3 поверсі, фастфуд «McDonald's», БЦ «Лук'янівський», ТЦ «Квадрат», магазин та 10 автомобілів. Пошкоджено водопровідну магістраль та наземний вестибюль станції метро «Лук'янівська»",
+  "lat": 50.46292,
+  "lon": 30.48178,
+  "geo_precision": "neighborhood",
+  "killed": 3,
+  "injured": 3,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/927867-u-kievi-prolunali-silni-vibuhi-ta-zniklo-vodopostacanna-e-zagibli-i-poraneni/",
+   "https://suspilne.media/kyiv/927939-buv-vidbij-a-cerez-hvilinu-ci-dvi-buli-vibuhi-kiani-pro-rankovu-raketnu-ataku-rf/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 4"
+ },
+ {
+  "date": "2025-01-29",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Дарницький",
+  "place": "вул. М. Хвильового — електродепо «Харківське», пошкоджено огорожу та прохідну",
+  "lat": 50.41019,
+  "lon": 30.69408,
+  "geo_precision": "neighborhood",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/935807-v-odnomu-z-rajoniv-zagorilasa-trava-ta-kusi-rosiani-zapustili-po-kievu-bezpilotniki/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 5"
+ },
+ {
+  "date": "2025-01-29",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Деснянський",
+  "place": "падіння уламків, займання рослинності на площі до 2 га",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/10601"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-02-04",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Печерський",
+  "place": "падіння уламків на дах багатоповерхівки",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/10643"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-02-08",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Дарницький",
+  "place": "внаслідок падіння уламків пошкоджено фасад житлового будинку та вікна",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/10686"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-02-08",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Дарницький",
+  "place": "уламки впали на автомобілі, пошкодили огорожу в приватному секторі",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/10686"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-02-12",
+  "weapon": "missile",
+  "outcome": "unknown",
+  "district": "Голосіївський",
+  "place": "масштабна пожежа складської будівлі на площі 600 кв. м",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/10719",
+   "https://t.me/VA_Kyiv/10724"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-02-12",
+  "weapon": "missile",
+  "outcome": "unknown",
+  "district": "Дніпровський",
+  "place": "пошкодження (житлові/нежитлові будівлі, деталі не повідомлялися)",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/10719",
+   "https://t.me/VA_Kyiv/10724"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-02-12",
+  "weapon": "missile",
+  "outcome": "hit",
+  "district": "Оболонський",
+  "place": "пров. Куренівський, 12 — Руйнування у двох офісних будівлях та котельні БЦ «Кінетік» мережі «Forum Group», ньюзрумів телеканалів «FreeДОМ» та «Дім»",
+  "lat": 50.49078,
+  "lon": 30.47372,
+  "geo_precision": "address",
+  "killed": 1,
+  "injured": 4,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/946501-udar-po-kievu-naslidki-raketnoi-ataki-v-obolonskomu-rajoni/",
+   "https://suspilne.media/kyiv/947885-vnaslidok-raketnoi-ataki-rf-12-lutogo-u-kievi-poskodzeno-pidpriemstvo-1912-roku/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 6"
+ },
+ {
+  "date": "2025-02-12",
+  "weapon": "missile",
+  "outcome": "unknown",
+  "district": "Печерський",
+  "place": "пошкодження (житлові/нежитлові будівлі, деталі не повідомлялися)",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/10719",
+   "https://t.me/VA_Kyiv/10724"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-02-12",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Святошинський",
+  "place": "вул. Стеценка, 75-В — Загорання на даху дев'ятиповерхівки у ЖК «Welcome Home»",
+  "lat": 50.49622,
+  "lon": 30.36886,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/946463-rosijska-armia-balistikou-atakuvala-kiiv-so-vidomo-2/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 7"
+ },
+ {
+  "date": "2025-02-12",
+  "weapon": "missile",
+  "outcome": "unknown",
+  "district": "Солом'янський",
+  "place": "пожежа на даху багатоквартирного будинку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/10719",
+   "https://t.me/VA_Kyiv/10724"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-02-17",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Святошинський",
+  "place": "падіння уламків збитого БпЛА в нежитловій зоні, пожежа у складському приміщенні",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/10760"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-02-22",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Солом'янський",
+  "place": "падіння уламків БпЛА на територію приватної садиби, загоряння дерева, вибуховою хвилею пошкоджено вікна в будинку навпроти",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/10802"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-02-23",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Голосіївський",
+  "place": "пожежа внаслідок падіння уламків ворожого дрона",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/10810",
+   "https://t.me/VA_Kyiv/10818"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-02-23",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Дарницький",
+  "place": "падіння уламків збитого БпЛА, пожежа, пошкоджено приватний будинок та автомобілі",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/10811",
+   "https://t.me/VA_Kyiv/10818"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-02-23",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Оболонський",
+  "place": "падіння уламків збитого БпЛА",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/10818"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-02-23",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Печерський",
+  "place": "падіння уламків на відкритій території, пошкоджено вікна в нежитловій будівлі поряд",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/10809",
+   "https://t.me/VA_Kyiv/10818"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-03-18",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Деснянський",
+  "place": "вул. Путивльська, 35 — Уламки на відкритій території спеціалізованої школи І-ІІІ ступенів № 23, з поглибленим вивченням англійської мови",
+  "lat": 50.47372,
+  "lon": 30.66994,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/973047-ataka-rosijskih-udarnih-bpla-na-kiiv-ta-oblast-u-stolici-e-padinna-ulamkiv-na-teritorii-skoli/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 8"
+ },
+ {
+  "date": "2025-03-21",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Подільський",
+  "place": "вул. Гончарна, 16 — Загоряння на останньому та мансардному поверхах житлової триповерхівки на площі 100 м²",
+  "lat": 50.45769,
+  "lon": 30.51303,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://vechirniy.kyiv.ua/news/110142/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 9"
+ },
+ {
+  "date": "2025-03-23",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Голосіївський",
+  "place": "вул. Деревообробна, 7 — Пожежа у 4-поверховій офісно-складській будівлі інтернет-видання «Обозреватель» на площі 2000 м², у побутівці при церкві ХВЄ «Емануїл» та вантажівках на площі 60 м²",
+  "lat": 50.40544,
+  "lon": 30.57706,
+  "geo_precision": "address",
+  "killed": 2,
+  "injured": 1,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://news.obozrevatel.com/ukr/kiyany/life/u-kievi-vnaslidok-vorozhoi-ataki-postrazhdav-ofis-oboz-ua-foto.htm",
+   "https://vechirniy.kyiv.ua/news/110175/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 11"
+ },
+ {
+  "date": "2025-03-23",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Деснянський",
+  "place": "падіння уламків у лісопарковій смузі, пожежа",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11128"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-03-23",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Дніпровський",
+  "place": "падіння уламків на багатоповерхівку (20-й поверх), без пожежі",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11125",
+   "https://t.me/VA_Kyiv/11128"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-03-23",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дніпровський",
+  "place": "пошкодження будівлі закладу громадського харчування, без пожежі",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11128"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-03-23",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дніпровський",
+  "place": "пошкодження квартири на 6 поверсі 16-поверхового житлового будинку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11128"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-03-23",
+  "weapon": "drone",
+  "outcome": "hit",
+  "district": "Дніпровський",
+  "place": "просп. П. Тичини, 3 — Пожежа на площі 100 м² на останньому, 9-му поверсі та покрівлі житлового будинку 1-КГ-480-26",
+  "lat": 50.42839,
+  "lon": 30.59794,
+  "geo_precision": "address",
+  "killed": 1,
+  "injured": 9,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/977259-mittevo-spalahnulo-a-vona-stoala-u-vikni-j-kricala-kianka-pro-vlucanna-saheda-u-kvartiru-de-zaginula-zinka/",
+   "https://vechirniy.kyiv.ua/news/110174/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 12"
+ },
+ {
+  "date": "2025-03-23",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Подільський",
+  "place": "вул. С. Данченка, 5 — Пожежа на площі 20 м² на 20-му поверсі ЖК «Крістер град»",
+  "lat": 50.49944,
+  "lon": 30.42764,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/977213-dronova-ataka-na-kiiv-bezpilotnikami-zaginuli-dvi-ludini/",
+   "https://t.me/VA_Kyiv/11128"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 10 (у Вікіпедії 22.03 ~21:00; за КМВА пожежа на 20 поверсі — близько 01:00 23.03)"
+ },
+ {
+  "date": "2025-03-23",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Шевченківський",
+  "place": "падіння уламків у житловому кварталі, пошкоджено 6 автомобілів",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11128"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-04-06",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "вул. Зрошувальна, 5 — Руйнування та пожежа у нежитловій будівлі, займання трьох поруч припаркованих автомобілів",
+  "lat": 50.43289,
+  "lon": 30.67431,
+  "geo_precision": "address",
+  "killed": 1,
+  "injured": 3,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/988185-troe-ludej-poraneni-zajnalisa-budivli-e-rujnuvanna-armia-rf-vdarila-po-kievu-balistikou/",
+   "https://suspilne.media/988151-u-kievi-prolunali-potuzni-vibuhi-so-vidomo/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 15"
+ },
+ {
+  "date": "2025-04-06",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "пожежа в нежитловій будівлі",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11295"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-04-06",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Оболонський",
+  "place": "вул. Ливарська, 7 — Пожежа у меблевому цеху та складській будівлі на площі 1500 м²",
+  "lat": 50.49158,
+  "lon": 30.47669,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://vechirniy.kyiv.ua/news/110803/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 14"
+ },
+ {
+  "date": "2025-04-06",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Оболонський",
+  "place": "просп. С. Бандери, 9 — Часткове руйнування 3-х останніх поверхів бізнес-центру «Grey Plaza»",
+  "lat": 50.48986,
+  "lon": 30.475,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/988185-troe-ludej-poraneni-zajnalisa-budivli-e-rujnuvanna-armia-rf-vdarila-po-kievu-balistikou/",
+   "https://suspilne.media/kyiv/988409-u-kievi-rosijska-ataka-zrujnuvala-budivlu-de-rozmisuvalisa-kanali-ukrainskogo-inomovlenna/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 13"
+ },
+ {
+  "date": "2025-04-06",
+  "weapon": "unknown",
+  "outcome": "debris",
+  "district": "Солом'янський",
+  "place": "внаслідок падіння уламків загоряння на відкритій території, загорівся фасад складської будівлі",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11295"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-04-10",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Голосіївський",
+  "place": "пожежа на території складського приміщення (падіння уламків)",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11345",
+   "https://t.me/VA_Kyiv/11353"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-04-10",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "Руйнування господарчої споруди з подальшим загоранням, пошкодження фасадів садибних житлових будинків та автівок поруч",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 4,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/991239-u-dvoh-rajonah-kieva-vinikli-pozezi-cerez-sahedi-dvoe-postrazdalih/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 16"
+ },
+ {
+  "date": "2025-04-12",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "на території, суміжній з передмістям Києва, зруйновано приватний будинок",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11391"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-04-12",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Святошинський",
+  "place": "вул. Гетьмана К. Розумовського, 27 — 1) Загоряння в складській одноповерховій будівлі на площі 1500 м²; 2) Пожежа у двох складських будівлях на площі 1000 та 150 м² з частковою руйнацією",
+  "lat": 50.46775,
+  "lon": 30.37619,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": 3,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/993147-rosia-atakuvala-kiiv-dronami-postrazdali-ludi/",
+   "https://vechirniy.kyiv.ua/news/111084/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 17"
+ },
+ {
+  "date": "2025-04-12",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Святошинський",
+  "place": "падіння уламків збитого дрона на спортивний майданчик, пошкоджено скління та фасад сусідньої будівлі",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11391"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-04-12",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Святошинський",
+  "place": "пожежа у 2-х складських будівлях з частковою руйнацією на території промислового підприємства (друга локація)",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11391"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-04-24",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Голосіївський",
+  "place": "вул. Моторна — Руйнування в ГБК «Волна»",
+  "lat": 50.38019,
+  "lon": 30.53872,
+  "geo_precision": "neighborhood",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://vechirniy.kyiv.ua/news/111556/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 20"
+ },
+ {
+  "date": "2025-04-24",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Голосіївський",
+  "place": "загорання на території гаражного кооперативу, часткове руйнування гаражів та 2-поверхової адмінбудівлі",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11576",
+   "https://t.me/VA_Kyiv/11571"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-04-24",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Голосіївський",
+  "place": "займання автомобілів у дворі житлового будинку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11576",
+   "https://t.me/VA_Kyiv/11571"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-04-24",
+  "weapon": "unknown",
+  "outcome": "debris",
+  "district": "Голосіївський",
+  "place": "падіння уламків на території нежитлової забудови",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11576",
+   "https://t.me/VA_Kyiv/11571"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-04-24",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Оболонський",
+  "place": "займання на даху нежитлового будинку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11576",
+   "https://t.me/VA_Kyiv/11571"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-04-24",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Оболонський",
+  "place": "займання трав'яного настилу та 9 автомобілів",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11576",
+   "https://t.me/VA_Kyiv/11571"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-04-24",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Оболонський",
+  "place": "пожежа в складському приміщенні та пошкодження автомобілів поблизу",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11576",
+   "https://t.me/VA_Kyiv/11571"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-04-24",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Святошинський",
+  "place": "вул. Дружківська — Руйнування в гаражному кооперативі «Станок»",
+  "lat": 50.45094,
+  "lon": 30.40572,
+  "geo_precision": "neighborhood",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 19"
+ },
+ {
+  "date": "2025-04-24",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Святошинський",
+  "place": "загорання в будівлі",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11576",
+   "https://t.me/VA_Kyiv/11571"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-04-24",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Святошинський",
+  "place": "займання автомобілів на подвір'ї житлового будинку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11576",
+   "https://t.me/VA_Kyiv/11571"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-04-24",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Святошинський",
+  "place": "пожежа на території нежитлової забудови",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11576",
+   "https://t.me/VA_Kyiv/11571"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-04-24",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Святошинський",
+  "place": "пожежа та часткове руйнування 1-поверхового житлового будинку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11576",
+   "https://t.me/VA_Kyiv/11571"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-04-24",
+  "weapon": "missile",
+  "outcome": "hit",
+  "district": "Святошинський",
+  "place": "пров. Кременецький, 5 — Зруйновано двоповерховий житловий будинок «сталінка», пошкоджено сусідні споруди",
+  "lat": 50.46036,
+  "lon": 30.38139,
+  "geo_precision": "address",
+  "killed": 13,
+  "injured": 87,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1002023-u-ruinah-stolicnogo-budinku-v-akij-vlucila-rosijska-raketa-znajsli-vcililogo-kmva/",
+   "https://suspilne.media/kyiv/1001893-kombinovana-ataka-rf-na-kiiv-postrazdali-ludi/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 18"
+ },
+ {
+  "date": "2025-04-24",
+  "weapon": "missile",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "вул. Ю. Іллєнка — наземний вестибюль станції метро «Лук'янівська» пошкоджено",
+  "lat": 50.46215,
+  "lon": 30.48051,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://vechirniy.kyiv.ua/news/111564/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 21"
+ },
+ {
+  "date": "2025-04-24",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "займання та руйнування гаражів",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11576",
+   "https://t.me/VA_Kyiv/11571"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-04-24",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "пожежа на території нежитлової забудови, руйнування адміністративної будівлі",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11576",
+   "https://t.me/VA_Kyiv/11571"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-04-24",
+  "weapon": "missile",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "просп. Берестейський — Палац урочистих подій, пошкоджено скління",
+  "lat": 50.44894,
+  "lon": 30.47904,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://24tv.ua/ataka-kiyeva-24042025-tsentralniy-palats-odruzhen-zaznav-poshkodzhen_n2806705"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 22"
+ },
+ {
+  "date": "2025-04-29",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Деснянський",
+  "place": "Частково зруйновано будівлі бази відпочинку з подальшим загоранням",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 1,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1005671-nesuci-stini-vseredini-poskodzeni-dovedetsa-ce-znositi-naslidki-rosijskoi-ataki-kieva/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 23"
+ },
+ {
+  "date": "2025-05-04",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Оболонський",
+  "place": "загоряння 7 автомобілів на відкритій місцевості",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11659"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-05-04",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Оболонський",
+  "place": "падіння уламків в подвір'ї будинку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11659"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-05-04",
+  "weapon": "drone",
+  "outcome": "hit",
+  "district": "Оболонський",
+  "place": "просп. Оболонський, 21-Б — Займання на верхніх поверхах багатоповерхівки 111-96 з розповсюдженням на покрівлю, понівечено 12 автівок, пошкоджено 18 будівель, у т.ч. 14 житлових, 2 дитсадки та ТРЦ «Dream» блок «Berry»",
+  "lat": 50.51597,
+  "lon": 30.498,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1009715-poznosilo-vikna-z-ramami-kiani-pro-naslidki-ataki-droniv-rf-aki-pocilili-u-trc-budinki-e-poraneni-zokrema-diti/",
+   "https://suspilne.media/kyiv/1010735-odnorazova-viplata-i-kompensacia-orendi-klicko-pro-dopomogu-meskancam-poskodzenih-budinkiv-na-oboloni-ta-svatosino/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 24; 11 поранених разом з вул. Гапоненка"
+ },
+ {
+  "date": "2025-05-04",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Святошинський",
+  "place": "вул. Гапоненка — пожежа у трьох приватних садибах",
+  "lat": 50.46344,
+  "lon": 30.38458,
+  "geo_precision": "neighborhood",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1009627-rf-atakuvali-dronami-kiiv-so-vidomo/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 25"
+ },
+ {
+  "date": "2025-05-04",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Шевченківський",
+  "place": "падіння уламків та займання в нежитловій зоні",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11659"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-05-07",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Голосіївський",
+  "place": "внаслідок падіння уламків збитого БпЛА постраждав дах офісного бізнес-центру",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11711",
+   "https://t.me/VA_Kyiv/11718"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-05-07",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дніпровський",
+  "place": "вул. Дніпровська набережна, 1-А — Часткове руйнування парапету загального балкону на рівні 29–30 поверхів ЖК «Silver Breeze»",
+  "lat": 50.42875,
+  "lon": 30.59458,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://www.ukrinform.ua/rubric-regions/3990103-vnaslidok-nicnoi-ataki-e-vlucanna-v-troh-rajonah-kieva-u-dsns-rozpovili-detali.html"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 28"
+ },
+ {
+  "date": "2025-05-07",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Святошинський",
+  "place": "вул. Симиренка, 14/9 — житловий будинок, загоряння на чотирьох верхніх поверхах",
+  "lat": 50.41272,
+  "lon": 30.39503,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1011805-ataka-rosijskih-bezpilotnikiv-na-kiiv-u-nic-na-7-travna/",
+   "https://suspilne.media/kyiv/1011919-u-kievi-vidkrili-stabi-dopomogi-postrazdalim-vid-nicnoi-ataki-v-sevcenkivskomu-ta-svatosinskomu-rajonah/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 27"
+ },
+ {
+  "date": "2025-05-07",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Солом'янський",
+  "place": "падіння збитої балістичної ракети, пошкоджено нежитлову інфраструктуру, пожежа",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": 1,
+  "sources": [
+   "https://t.me/VA_Kyiv/11711",
+   "https://t.me/VA_Kyiv/11718"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-05-07",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "вул. Табірна, 46/48 — Пошкожено житловий будинок 1-438-5 з подальшим загоранням на 3-му та 5-му поверхах",
+  "lat": 50.45936,
+  "lon": 30.42225,
+  "geo_precision": "address",
+  "killed": 2,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1010869-u-metro-bulo-tri-ludini-hoca-ce-poruc-z-budinkom-cerez-ataku-droniv-v-kievi-zaginula-zinka-z-sinom/",
+   "https://www.radiosvoboda.org/a/ataka-kyiv-rosiya-7-travnya/33406903.html"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 26; 8 поранених разом з вул. Симиренка"
+ },
+ {
+  "date": "2025-05-16",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Святошинський",
+  "place": "займання в нежитловій зоні",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11808",
+   "https://t.me/VA_Kyiv/11813"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-05-16",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Святошинський",
+  "place": "падіння уламків збитих БпЛА, пошкоджено житлові будинки та автомобіль",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11808",
+   "https://t.me/VA_Kyiv/11813"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-05-18",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Голосіївський",
+  "place": "падіння уламків збитого БпЛА, пошкоджено дах нежитлової будівлі",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/11827",
+   "https://t.me/VA_Kyiv/11831"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-05-18",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Солом'янський",
+  "place": "пошкодження скління вікон квартири житлового будинку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/11831"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-05-24",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Голосіївський",
+  "place": "внаслідок падіння уламків пошкоджено авто (ввечері 23 травня, початок атаки)",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11916",
+   "https://t.me/VA_Kyiv/11929",
+   "https://t.me/VA_Kyiv/11936"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-05-24",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Голосіївський",
+  "place": "уламки збитого дрона впали на кількох локаціях, постраждала одна людина, пошкоджено авто",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11929",
+   "https://t.me/VA_Kyiv/11936"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-05-24",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Дніпровський",
+  "place": "пошкоджено школу",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11929",
+   "https://t.me/VA_Kyiv/11936"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-05-24",
+  "weapon": "unknown",
+  "outcome": "debris",
+  "district": "Дніпровський",
+  "place": "уламки ворожих цілей пошкодили квартиру на 3 поверсі багатоповерхівки",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": 2,
+  "sources": [
+   "https://t.me/VA_Kyiv/11929",
+   "https://t.me/VA_Kyiv/11936"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-05-24",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Оболонський",
+  "place": "вул. Героїв Дніпра, 42-Б — Пожежа на 3–6 поверхах 9-поверхівки 111-96, пошкоджено балкони, скління вікон та 10 авто",
+  "lat": 50.52067,
+  "lon": 30.51017,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1025551-zgorili-kvartiri-vibiti-vikna-ta-poskodzeni-avto-ak-meskanci-oboloni-perezili-nic/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 29; 14 поранених разом з вул. Метробудівська"
+ },
+ {
+  "date": "2025-05-24",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Оболонський",
+  "place": "падіння уламка ракети",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11921",
+   "https://t.me/VA_Kyiv/11929",
+   "https://t.me/VA_Kyiv/11936"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-05-24",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Оболонський",
+  "place": "пошкоджено школу",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11929",
+   "https://t.me/VA_Kyiv/11936"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-05-24",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Оболонський",
+  "place": "просп. С. Бандери, 36 — Пошкодження скляного купола ТРЦ «Blockbuster Mall»",
+  "lat": 50.48731,
+  "lon": 30.52161,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://hromadske.ua/viyna/245317-torhovyy-tsentr-blokbaster-moll-zaznav-ruynuvan-unaslidok-ataky-rosiian-os-iak-vin-vyhliadaye-foto-video"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 31"
+ },
+ {
+  "date": "2025-05-24",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Подільський",
+  "place": "пошкоджено приміщення поліклініки",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11929",
+   "https://t.me/VA_Kyiv/11936"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-05-24",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Святошинський",
+  "place": "пожежа в нежитловій інфраструктурі",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11921",
+   "https://t.me/VA_Kyiv/11929",
+   "https://t.me/VA_Kyiv/11936"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-05-24",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Святошинський",
+  "place": "ще одна адреса з пожежею (окрема локація, за КМВА — пожежі за двома адресами)",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11921",
+   "https://t.me/VA_Kyiv/11929",
+   "https://t.me/VA_Kyiv/11936"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-05-24",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Солом'янський",
+  "place": "вул. Метробудівська, 18 — загоряння на 4–5 поверхах житлової п'ятиповерхівки",
+  "lat": 50.43817,
+  "lon": 30.41333,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1025507-nicna-ataka-rf-na-kiiv-poraneni-ludi-vinikli-pozezi-u-budinkah/",
+   "https://suspilne.media/kyiv/1025821-masovana-rosijska-ataka-na-kiiv-volonteri-komunalniki-ta-ziteli-solomanki-likvidovuut-naslidki/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 30"
+ },
+ {
+  "date": "2025-05-24",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Солом'янський",
+  "place": "пошкоджено відділення Укрпошти та котельню",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11929",
+   "https://t.me/VA_Kyiv/11936"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-05-24",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "пожежа в нежитловій забудові",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11929",
+   "https://t.me/VA_Kyiv/11936"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-05-25",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Голосіївський",
+  "place": "вул. Ю. Здановської, 61 — Пошкодження гуртожитку № 7 КНУ ім. Тараса Шевченка, розгерметизація газової труби",
+  "lat": 50.38747,
+  "lon": 30.47242,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": 4,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1026201-ataka-kieva-ulamki-rosijskogo-bezpilotnika-poskodili-gurtozitok/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 32"
+ },
+ {
+  "date": "2025-05-25",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Голосіївський",
+  "place": "уламки збитого БпЛА пошкодили житлову 5-поверхівку, часткова руйнація",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11959",
+   "https://t.me/VA_Kyiv/11968",
+   "https://t.me/VA_Kyiv/11962"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-05-25",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дніпровський",
+  "place": "Пошкоджено 2-поверховий садибний будинок",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 1,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1026201-ataka-kieva-ulamki-rosijskogo-bezpilotnika-poskodili-gurtozitok/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 33"
+ },
+ {
+  "date": "2025-05-25",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "вул. Білоруська, 31 — Пошкоджено житлову багатоповерхівку та Київський коледж мистецтв та дизайну",
+  "lat": 50.46256,
+  "lon": 30.47842,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": 6,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1026201-ataka-kieva-ulamki-rosijskogo-bezpilotnika-poskodili-gurtozitok/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 34"
+ },
+ {
+  "date": "2025-05-25",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "пошкодження бізнес-центру",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11968",
+   "https://t.me/VA_Kyiv/11962"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-05-26",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дніпровський",
+  "place": "вибито вікна в житловому будинку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11994"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-05-26",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Дніпровський",
+  "place": "падіння уламків на території гаражного кооперативу",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11994"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-05-26",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Дніпровський",
+  "place": "падіння уламків на території закладу відпочинку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11994"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-06-06",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Голосіївський",
+  "place": "вул. Покільська, 4 — Пожежа в ГБК «Печерський»",
+  "lat": 50.38656,
+  "lon": 30.56658,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://gp.gov.ua/ua/posts/vnaslidok-ataki-na-stolicyu-zaginuli-troje-ryatuvalnikiv-dsns-shhe-22-lyudini-postrazdali-rozpocato-rozsliduvannya",
+   "https://suspilne.media/kyiv/1035817-kombinovana-ataka-na-kiiv-20-poranenih-odna-ludina-zaginula/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 35; 32 поранених у місті за ніч"
+ },
+ {
+  "date": "2025-06-06",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Голосіївський",
+  "place": "падіння решток БпЛА в зоні нежитлової забудови, пошкоджено складські приміщення",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12177"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-06-06",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Голосіївський",
+  "place": "падіння частин збитих цілей біля АЗС, пошкоджено автомобіль",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12177"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-06-06",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Голосіївський",
+  "place": "пошкодження закладу освіти",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12177"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-06-06",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "падіння частин збитих повітряних цілей на дитячий майданчик, пошкоджено 2 автомобілі",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12177"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-06-06",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Дніпровський",
+  "place": "зруйновано будівлю АЗС (поблизу колії метро між станціями «Дарниця» та «Лівобережна»)",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12177"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-06-06",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дніпровський",
+  "place": "падіння частин збитого БпЛА в дворі житлової будівлі",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12177"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-06-06",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дніпровський",
+  "place": "просп. Броварський — пошкоджено колію та кабелі метро між станціями «Дарниця» та «Лівобережна»",
+  "lat": 50.45408,
+  "lon": 30.60592,
+  "geo_precision": "neighborhood",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1035863-poskodzeni-kolii-vnaslidok-masovanoi-ataki-rf-castina-cervonoi-gilki-metro-ne-pracue/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 36"
+ },
+ {
+  "date": "2025-06-06",
+  "weapon": "drone",
+  "outcome": "hit",
+  "district": "Солом'янський",
+  "place": "вул. В. Гетьмана, 2-А — повторний удар дрона, зруйновано історичний будинок Якова Гретера; загинули 3 рятувальники",
+  "lat": 50.45217,
+  "lon": 30.44433,
+  "geo_precision": "address",
+  "killed": 3,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://www.bbc.com/ukrainian/articles/c20n2ee5rg7o",
+   "https://suspilne.media/kyiv/1036637-avarijno-ratuvalni-roboti-u-solomanskomu-rajoni-kieva-prizupinili/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 38"
+ },
+ {
+  "date": "2025-06-06",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Солом'янський",
+  "place": "вул. Освіти, 14-А — загоряння на 11-му поверсі 16-поверхового житлового будинку, пошкоджено бібліотеку ім. Сковороди",
+  "lat": 50.42417,
+  "lon": 30.46639,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1035869-hvileu-vibilo-dveri-parkingu-ake-ukritta-ziteli-poskodzenogo-stolicnogo-budinku-pro-nicnu-ataku/",
+   "https://suspilne.media/culture/1036275-biblioteka-imeni-skovorodi-v-kievi-postrazdala-vnaslidok-rosijskogo-obstrilu-stolici/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 37"
+ },
+ {
+  "date": "2025-06-09",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "пошкоджено офісну будівлю",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12219"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-06-10",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Голосіївський",
+  "place": "вул. Короленківська, 4 — Пошкоджено БЦ «Gradient»",
+  "lat": 50.43261,
+  "lon": 30.50644,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1038663-rosia-zavdala-masovanogo-udaru-po-kievu-aki-naslidki/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 39"
+ },
+ {
+  "date": "2025-06-10",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Голосіївський",
+  "place": "падіння уламків дрона на території нежитлової будівлі",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12257",
+   "https://t.me/VA_Kyiv/12267",
+   "https://t.me/VA_Kyiv/12259"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-06-10",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Голосіївський",
+  "place": "пошкоджено територію релігійної організації",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12267",
+   "https://t.me/VA_Kyiv/12259"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-06-10",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Голосіївський",
+  "place": "пошкоджено труби водопостачання",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12267",
+   "https://t.me/VA_Kyiv/12259"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-06-10",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "вул. Поліська, 6 — пошкоджено двоповерховий житловий будинок",
+  "lat": 50.42186,
+  "lon": 30.68911,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1039027-poskodzeni-zitlovi-budinki-u-darnickomu-rajoni-kieva-dla-meskanciv-rozgornuli-stab-dopomogi/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 41"
+ },
+ {
+  "date": "2025-06-10",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "горить лісосмуга",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12267",
+   "https://t.me/VA_Kyiv/12259"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-06-10",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "займання складських приміщень",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12267",
+   "https://t.me/VA_Kyiv/12259"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-06-10",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "пожежа в житловому будинку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12267",
+   "https://t.me/VA_Kyiv/12259"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-06-10",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "пожежа в нежитловій будівлі",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12267",
+   "https://t.me/VA_Kyiv/12259"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-06-10",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "пошкодження в гаражному кооперативі",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12267",
+   "https://t.me/VA_Kyiv/12259"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-06-10",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "часткова руйнація в нежитловій зоні",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12267",
+   "https://t.me/VA_Kyiv/12259"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-06-10",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Деснянський",
+  "place": "внаслідок падіння частин збитого БпЛА загорівся автомобіль",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12267",
+   "https://t.me/VA_Kyiv/12259"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-06-10",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дніпровський",
+  "place": "вул. Зрошувальна, 12 — пошкоджено залізничне полотно та садибний будинок",
+  "lat": 50.44272,
+  "lon": 30.67797,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1039027-poskodzeni-zitlovi-budinki-u-darnickomu-rajoni-kieva-dla-meskanciv-rozgornuli-stab-dopomogi/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 40"
+ },
+ {
+  "date": "2025-06-10",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Оболонський",
+  "place": "вул. Марка Вовчка, 8 — пошкоджено історичну садибу, знищено склади та СТО; загинула 72-річна жінка",
+  "lat": 50.49567,
+  "lon": 30.47089,
+  "geo_precision": "address",
+  "killed": 1,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1039157-u-kievi-vid-rosijskoi-ataki-zaginula-72-ricna-zinka/",
+   "https://vechirniy.kyiv.ua/news/113638/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 43"
+ },
+ {
+  "date": "2025-06-10",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Оболонський",
+  "place": "займання в офісній будівлі",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12267",
+   "https://t.me/VA_Kyiv/12259"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-06-10",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Оболонський",
+  "place": "пошкоджено будівлю санаторію",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12267",
+   "https://t.me/VA_Kyiv/12259"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-06-10",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Оболонський",
+  "place": "пошкоджено гаражі",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12267",
+   "https://t.me/VA_Kyiv/12259"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-06-10",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Оболонський",
+  "place": "пошкоджено приміщення банку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12267",
+   "https://t.me/VA_Kyiv/12259"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-06-10",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Оболонський",
+  "place": "пров. Балтійський, 3 — пошкодження нижніх поверхів ЖК «Навігатор»",
+  "lat": 50.49722,
+  "lon": 30.46789,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1038663-rosia-zavdala-masovanogo-udaru-po-kievu-aki-naslidki/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 42"
+ },
+ {
+  "date": "2025-06-10",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Оболонський",
+  "place": "пров. Куренівський, 17 — руйнування на території колишнього заводу «Полімер»",
+  "lat": 50.49214,
+  "lon": 30.47447,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://vechirniy.kyiv.ua/news/113553/",
+   "https://vechirniy.kyiv.ua/news/113612/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 45"
+ },
+ {
+  "date": "2025-06-10",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Оболонський",
+  "place": "пров. Куренівський, 4 — пошкоджено приміщення і техніку «Київавтодору» та склад-магазин",
+  "lat": 50.49253,
+  "lon": 30.47281,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1038663-rosia-zavdala-masovanogo-udaru-po-kievu-aki-naslidki/",
+   "https://vechirniy.kyiv.ua/news/113533/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 44"
+ },
+ {
+  "date": "2025-06-10",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Подільський",
+  "place": "вул. Кирилівська, 103 — пошкоджено стадіон «Спартак»",
+  "lat": 50.48294,
+  "lon": 30.47422,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1038867-stadion-spartak-poskodzenij-vnaslidok-nicnoi-ataki-po-kievu/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 46"
+ },
+ {
+  "date": "2025-06-10",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Подільський",
+  "place": "пошкодження нежитлових приміщень",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12267",
+   "https://t.me/VA_Kyiv/12259"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-06-10",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Солом'янський",
+  "place": "вул. Митрополита В. Липківського, 26 — пошкоджено дах житлової 16-поверхівки",
+  "lat": 50.4335,
+  "lon": 30.48142,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 47"
+ },
+ {
+  "date": "2025-06-10",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Солом'янський",
+  "place": "пошкоджено приватний будинок",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12267",
+   "https://t.me/VA_Kyiv/12259"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-06-10",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "вул. Глибочицька, 4 — пожежа в БЦ «Артем»",
+  "lat": 50.46042,
+  "lon": 30.487,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1043199-u-kievi-vnaslidok-atak-rf-poskodzenij-ofis-boeing-media/",
+   "https://suspilne.media/kyiv/1038663-rosia-zavdala-masovanogo-udaru-po-kievu-aki-naslidki/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 48"
+ },
+ {
+  "date": "2025-06-10",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "вул. Ю. Іллєнка, 1 — пошкоджено Лук'янівський ринок",
+  "lat": 50.46161,
+  "lon": 30.48297,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 49"
+ },
+ {
+  "date": "2025-06-10",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "займання у багатоповерхівці (інша адреса)",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12260",
+   "https://t.me/VA_Kyiv/12267",
+   "https://t.me/VA_Kyiv/12259"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-06-10",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "пожежа в житловому будинку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12267",
+   "https://t.me/VA_Kyiv/12259"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-06-10",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "пошкодження балконів житлових будинків",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12267",
+   "https://t.me/VA_Kyiv/12259"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-06-10",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "пошкодження нежитлових будівель та споруд",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12267",
+   "https://t.me/VA_Kyiv/12259"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-06-16",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "Пошкоджено торговельні павільйони",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 1,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1043477-rosijska-ataka-kieva-ta-oblasti-e-postrazdali/",
+   "https://suspilne.media/kyiv/1043515-poki-ne-rozumiemo-algoritmu-dij-povnogo-do-takogo-nihto-ne-gotuetsa-naslidki-rosijskoi-ataki-kieva/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 50"
+ },
+ {
+  "date": "2025-06-16",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дніпровський",
+  "place": "Садове товариство «Русанівські сади» — Пошкоджено садові будинки",
+  "lat": 50.47443,
+  "lon": 30.57527,
+  "geo_precision": "neighborhood",
+  "killed": 0,
+  "injured": 1,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1043477-rosijska-ataka-kieva-ta-oblasti-e-postrazdali/",
+   "https://suspilne.media/kyiv/1043515-poki-ne-rozumiemo-algoritmu-dij-povnogo-do-takogo-nihto-ne-gotuetsa-naslidki-rosijskoi-ataki-kieva/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 51"
+ },
+ {
+  "date": "2025-06-17",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Дарницький",
+  "place": "вул. Геннадія Афанасьєва — дерев'яна церква вмц. Катерини пошкоджена уламками ракети",
+  "lat": 50.42664,
+  "lon": 30.65052,
+  "geo_precision": "neighborhood",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://vechirniy.kyiv.ua/news/113995/"
+  ],
+  "notes": "За «Вечірнім Києвом»"
+ },
+ {
+  "date": "2025-06-17",
+  "weapon": "drone",
+  "outcome": "hit",
+  "district": "Дарницький",
+  "place": "вул. О. Пчілки, 2 — Пошкодження на рівні 11–17 поверхів 22-поверхового житлового будинку",
+  "lat": 50.41586,
+  "lon": 30.62553,
+  "geo_precision": "address",
+  "killed": 3,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1044565-cuu-so-letit-i-nablizaetsa-cej-zvuk-vnaslidok-rosijskoi-ataki-poskodzena-bagatopoverhivka-u-darnickomu-rajoni/",
+   "https://vechirniy.kyiv.ua/news/113975/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 52; щонайменше 3 з 28 загиблих у місті"
+ },
+ {
+  "date": "2025-06-17",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "пошкодження будівель та поїзда Укрзалізниці",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12394"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-06-17",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "пошкодження ліцею та дитячого садка",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12394"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-06-17",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "пошкодження із займанням (нежитлові будівлі)",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12394"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-06-17",
+  "weapon": "missile",
+  "outcome": "hit",
+  "district": "Дарницький",
+  "place": "сквер ім. П. Горянського — вирва від крилатої ракети Х-101 у дворі, вибиті вікна в будівлях навколо",
+  "lat": 50.4295,
+  "lon": 30.66103,
+  "geo_precision": "address",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://www.obozrevatel.com/ukr/zhizn-stolitsyi/u-dvori-budinku-virva-glibinoyu-tri-metri-u-merezhi-pokazali-naslidki-padinnya-zbitoi-rosijskoi-raketi-v-kievi-video.htm",
+   "https://vechirniy.kyiv.ua/news/113995/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 53"
+ },
+ {
+  "date": "2025-06-17",
+  "weapon": "unknown",
+  "outcome": "debris",
+  "district": "Дніпровський",
+  "place": "падіння уламків, пошкоджено контактну мережу Укрзалізниці",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12394"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-06-17",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Дніпровський",
+  "place": "пошкоджено промислову територію",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12362",
+   "https://t.me/VA_Kyiv/12394"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-06-17",
+  "weapon": "unknown",
+  "outcome": "debris",
+  "district": "Дніпровський",
+  "place": "уламок збитої повітряної цілі застряг у стіні житлового будинку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12394"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-06-17",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Оболонський",
+  "place": "пошкоджено приватний легковий автомобіль",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12394"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-06-17",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Святошинський",
+  "place": "пошкодження та пожежа в зоні нежитлової забудови, займання автомобілів",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12351",
+   "https://t.me/VA_Kyiv/12394"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-06-17",
+  "weapon": "drone",
+  "outcome": "hit",
+  "district": "Святошинський",
+  "place": "руйнування ліфтової шахти та прилеглої квартири внаслідок влучання БпЛА в 12-поверховий житловий будинок",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12394"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-06-17",
+  "weapon": "missile",
+  "outcome": "hit",
+  "district": "Солом'янський",
+  "place": "б-р В. Гавела, 31 — крилата ракета Х-101 зруйнувала секцію житлового будинку",
+  "lat": 50.44444,
+  "lon": 30.41372,
+  "geo_precision": "address",
+  "killed": 23,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1044375-zagibli-ludi-desatki-postrazdalih-i-porujnovani-budivli-so-vidomo-pro-nicnu-masovanu-ataku-rf-na-kiiv/",
+   "https://suspilne.media/kyiv/1045183-u-kievi-zrosla-kilkist-zagiblih-cerez-ataku-rf-po-budinku-v-solomanskomu-rajoni-do-23/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 54"
+ },
+ {
+  "date": "2025-06-17",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Солом'янський",
+  "place": "б-р В. Гавела, 45 — пошкоджено 5-поверховий житловий будинок з руйнуванням даху та перекриттів",
+  "lat": 50.44028,
+  "lon": 30.40889,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1044375-zagibli-ludi-desatki-postrazdalih-i-porujnovani-budivli-so-vidomo-pro-nicnu-masovanu-ataku-rf-na-kiiv/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 55"
+ },
+ {
+  "date": "2025-06-17",
+  "weapon": "missile",
+  "outcome": "hit",
+  "district": "Солом'янський",
+  "place": "б-р В. Гавела, 87 — крилата ракета Х-101, загоряння на 3–5 поверхах п'ятиповерхівки, пошкоджено сусідні будинки та спортивний ліцей",
+  "lat": 50.42547,
+  "lon": 30.42175,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 56"
+ },
+ {
+  "date": "2025-06-17",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Солом'янський",
+  "place": "вул. М. Голего, 7-А — пошкоджено гуртожиток № 10 КАІ",
+  "lat": 50.438,
+  "lon": 30.44117,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1044421-mi-divom-vcilili-u-stolici-vnaslidok-rosijskoi-ataki-poskodzeni-kilka-gurtozitkiv-kiivskogo-aviacijnogo-institutu/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 57"
+ },
+ {
+  "date": "2025-06-17",
+  "weapon": "unknown",
+  "outcome": "debris",
+  "district": "Солом'янський",
+  "place": "падіння уламків на територію промислового підприємства",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12355",
+   "https://t.me/VA_Kyiv/12394"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-06-17",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Солом'янський",
+  "place": "пошкодження СТО",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12394"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-06-17",
+  "weapon": "missile",
+  "outcome": "hit",
+  "district": "Шевченківський",
+  "place": "вул. Салютна, 1-А — крилата ракета Х-101, пошкоджено гуртожиток № 3 НУОЗ ім. Шупика",
+  "lat": 50.47342,
+  "lon": 30.40119,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1044375-zagibli-ludi-desatki-postrazdalih-i-porujnovani-budivli-so-vidomo-pro-nicnu-masovanu-ataku-rf-na-kiiv/",
+   "https://suspilne.media/culture/1044595-vnaslidok-rosijskoi-ataki-postrazdala-knigarna-kavarna-bookua-u-kievi/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 58"
+ },
+ {
+  "date": "2025-06-17",
+  "weapon": "missile",
+  "outcome": "hit",
+  "district": "Шевченківський",
+  "place": "вул. Я. Корчака, 25 — крилата ракета Х-69 з касетною БЧ, часткова руйнація 10–12 поверхів 15-поверхового будинку",
+  "lat": 50.46706,
+  "lon": 30.41653,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1044375-zagibli-ludi-desatki-postrazdalih-i-porujnovani-budivli-so-vidomo-pro-nicnu-masovanu-ataku-rf-na-kiiv/",
+   "https://suspilne.media/kyiv/1044497-u-kievi-pisla-raketnogo-udaru-znajsli-subboepripasi/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 59"
+ },
+ {
+  "date": "2025-06-23",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Голосіївський",
+  "place": "пошкодження 2 авто та бізнес-центру",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12520"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-06-23",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "пошкоджено 2-поверховий житловий будинок",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12520"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-06-23",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Деснянський",
+  "place": "вирва у дворі житлового будинку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12520"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-06-23",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Подільський",
+  "place": "вул. І. Виговського, 3 — займання автівок, пошкоджено офісну будівлю та автомийку",
+  "lat": 50.48653,
+  "lon": 30.40561,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1049427-barotravma-i-stres-dvoe-ditej-zi-svatosinskogo-rajonu-pisla-rosijskoi-ataki-znahodatsa-u-likarni/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 60"
+ },
+ {
+  "date": "2025-06-23",
+  "weapon": "unknown",
+  "outcome": "debris",
+  "district": "Святошинський",
+  "place": "падіння уламків на території стадіону",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12520"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-06-23",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Святошинський",
+  "place": "пл. Чорнобаївська — знищено павільйон зупинки біля станції метро «Святошин»",
+  "lat": 50.45794,
+  "lon": 30.38822,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1049039-ataka-rf-na-kiiv-poskodzeno-stanciu-metro-svatosin-zmineno-ruh-gromadskogo-transportu/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 61"
+ },
+ {
+  "date": "2025-06-23",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Святошинський",
+  "place": "пожежа поруч з житловим будинком",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12520"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-06-23",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Святошинський",
+  "place": "пошкодження нежитлового приміщення",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12520"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-06-23",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Солом'янський",
+  "place": "вул. Дашавська — майстерні художників НСХУ, вибито скло",
+  "lat": 50.44407,
+  "lon": 30.44717,
+  "geo_precision": "neighborhood",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://vechirniy.kyiv.ua/news/114073/"
+  ],
+  "notes": "За «Вечірнім Києвом»; ймовірно, ударна хвиля"
+ },
+ {
+  "date": "2025-06-23",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Солом'янський",
+  "place": "вул. Польова, 24 — пошкоджено бізнес-центр та спорткомплекс КПІ",
+  "lat": 50.44386,
+  "lon": 30.45017,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1049075-kpi-im-sikorskogo-zaznav-uskodzen-vnaslidok-nicnoi-rosijskoi-ataki-na-kiiv/",
+   "https://vechirniy.kyiv.ua/news/114073/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 62"
+ },
+ {
+  "date": "2025-06-23",
+  "weapon": "missile",
+  "outcome": "hit",
+  "district": "Шевченківський",
+  "place": "вул. І. Гонти, 5 — балістична ракета зруйнувала секцію житлового будинку",
+  "lat": 50.465,
+  "lon": 30.44194,
+  "geo_precision": "address",
+  "killed": 9,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1048973-u-kievi-ogolosena-povitrana-trivoga-lunaut-vibuhi-so-vidomo-2/",
+   "https://suspilne.media/kyiv/1048989-u-sevcenkivskomu-rajoni-kieva-zrujnovanij-pidizd-bagatopoverhivki-e-zagibli-pid-zavalami-zalisautsa-ludi/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 64"
+ },
+ {
+  "date": "2025-06-23",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "просп. Берестейський — постраждали КНЕУ та складські будівлі ПКМЗ",
+  "lat": 50.45611,
+  "lon": 30.43631,
+  "geo_precision": "neighborhood",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 63"
+ },
+ {
+  "date": "2025-07-04",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Дніпровський",
+  "place": "незначні пошкодження (падіння уламків збитого БпЛА)",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12673",
+   "https://t.me/VA_Kyiv/12702"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-07-04",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Оболонський",
+  "place": "займання на даху житлової 16-поверхівки (ввечері 3 липня, початок атаки)",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12671",
+   "https://t.me/VA_Kyiv/12702"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-07-04",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Святошинський",
+  "place": "вул. Жмеринська — зруйновано промислові будівлі",
+  "lat": 50.44256,
+  "lon": 30.38861,
+  "geo_precision": "neighborhood",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://vechirniy.kyiv.ua/news/114517/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 65"
+ },
+ {
+  "date": "2025-07-04",
+  "weapon": "missile",
+  "outcome": "hit",
+  "district": "Святошинський",
+  "place": "вул. Пшенична, 2 — руйнування та займання складських будівель, пошкоджено ДПРЧ-18",
+  "lat": 50.43056,
+  "lon": 30.39939,
+  "geo_precision": "address",
+  "killed": 1,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1062495-volonteri-pribiraut-poskodzenij-sklad-pen-ukraine-de-zberigalisa-knizki-dla-bibliotek/",
+   "https://vechirniy.kyiv.ua/news/114532/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 67"
+ },
+ {
+  "date": "2025-07-04",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Святошинський",
+  "place": "пожежа у дворі житлового будинку, займання автомобілів",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12684",
+   "https://t.me/VA_Kyiv/12702"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-07-04",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Святошинський",
+  "place": "просп. Л. Курбаса, 3-А — пошкоджено 2-й та 3-й поверхи 14-поверхового житлового будинку",
+  "lat": 50.43161,
+  "lon": 30.39622,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://vechirniy.kyiv.ua/news/114517/",
+   "https://suspilne.media/kyiv/1059009-poskodzeno-9-budinkiv-vibito-ponad-1200-vikon-naslidki-nicnoi-ataki-rf-u-svatosinskomu-rajoni/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 66"
+ },
+ {
+  "date": "2025-07-04",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Солом'янський",
+  "place": "Солом'янський р-н",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://www.bbc.com/ukrainian/articles/cvgwqdwd1nko",
+   "https://forbes.ua/news/rosiya-vdarila-po-zaliznitsi-u-kievi-poizdi-kursuyut-iz-zatrimkami-uz-04072025-31044"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 70"
+ },
+ {
+  "date": "2025-07-04",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Солом'янський",
+  "place": "займання на даху приватного будинку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12688",
+   "https://t.me/VA_Kyiv/12702"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-07-04",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Солом'янський",
+  "place": "пожежа у дворі, горять авто",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12689",
+   "https://t.me/VA_Kyiv/12702"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-07-04",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Солом'янський",
+  "place": "пошкоджено СТО",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12702"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-07-04",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Солом'янський",
+  "place": "пошкоджено гаражний кооператив",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12702"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-07-04",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Солом'янський",
+  "place": "пошкоджено кафе",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12702"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-07-04",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Солом'янський",
+  "place": "просп. Відрадний, 36-В — уламки ракети, пошкоджено ліцей № 22 та автомобілі",
+  "lat": 50.41864,
+  "lon": 30.42247,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://vechirniy.kyiv.ua/news/114517/",
+   "https://suspilne.media/kyiv/1058263-silnij-udar-udarna-hvila-mi-ne-postrazdali-ale-kvartira-postrazdala-naslidki-ataki-u-solomanskomu-rajoni-kieva/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 68"
+ },
+ {
+  "date": "2025-07-04",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Солом'янський",
+  "place": "просп. Відрадний, 40 — уламки ракети, пошкоджено житловий будинок",
+  "lat": 50.41697,
+  "lon": 30.42369,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://vechirniy.kyiv.ua/news/114517/",
+   "https://suspilne.media/kyiv/1058263-silnij-udar-udarna-hvila-mi-ne-postrazdali-ale-kvartira-postrazdala-naslidki-ataki-u-solomanskomu-rajoni-kieva/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 69"
+ },
+ {
+  "date": "2025-07-04",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "вул. Дегтярівська, 25-А — пошкоджено житловий будинок ЖК «Poetica»",
+  "lat": 50.46008,
+  "lon": 30.45214,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://nerukhomi.ua/ukr/news/obektyi/u-kievi-pid-vorozhij-obstril-potrapiv-chergovij-zhk.htm"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 71"
+ },
+ {
+  "date": "2025-07-04",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "вул. Салютна, 2 — пошкоджено житловий будинок ЖК «Файна Таун»",
+  "lat": 50.46783,
+  "lon": 30.39989,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 72"
+ },
+ {
+  "date": "2025-07-04",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "пожежа на відкритій території поруч зі школою",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12702"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-07-07",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Деснянський",
+  "place": "внаслідок падіння уламків БпЛА пошкоджено вікна в нежитловій будівлі",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12771"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-07-07",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Солом'янський",
+  "place": "вул. І. Федорова — Пошкоджено наземну тепломережу та автівки",
+  "lat": 50.42489,
+  "lon": 30.51044,
+  "geo_precision": "neighborhood",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1060103-armia-rf-atakuvala-kiiv-bezpilotnikami-so-vidomo-2/",
+   "https://suspilne.media/kyiv/1060859-ataka-rf-na-kiiv-zalisila-bez-garacoi-vodi-piv-tisaci-budivel-koli-vidremontuut-poskodzenu-teplomerezu/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 73"
+ },
+ {
+  "date": "2025-07-10",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Голосіївський",
+  "place": "вул. Академіка Заболотного — Пошкоджено огорожу Олімпійської кінно-спортивної бази «Динамо» та сідловий автопоїзд",
+  "lat": 50.3585,
+  "lon": 30.47392,
+  "geo_precision": "neighborhood",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 74"
+ },
+ {
+  "date": "2025-07-10",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "займання на території гаражного кооперативу",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12838"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-07-10",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Дарницький",
+  "place": "падіння уламків БпЛА на подвір'ї житлового будинку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12838"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-07-10",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Деснянський",
+  "place": "займання нежитлової споруди",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12838"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-07-10",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Оболонський",
+  "place": "падіння уламків БпЛА на території торгового центру",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12838"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-07-10",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Подільський",
+  "place": "вул. Електриків — зруйновано амбулаторію КНП «ЦПМСД № 1» Подільського району, пошкоджено офіс «5 каналу»",
+  "lat": 50.47699,
+  "lon": 30.53294,
+  "geo_precision": "neighborhood",
+  "killed": 2,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1062885-kiiv-zaznav-udariv-droniv-i-raket-e-zagibli-i-poraneni-rujnuvanna-u-kilkoh-rajonah/",
+   "https://suspilne.media/kyiv/1063027-primisenna-5-kanalu-bulo-poskodzene-vnaslidok-ataki-na-kiiv/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 75"
+ },
+ {
+  "date": "2025-07-10",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Подільський",
+  "place": "пошкодження скління вікон у житловому будинку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12838"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-07-10",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Подільський",
+  "place": "часткова руйнація нежитлових приміщень з пожежею",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12838"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-07-10",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Подільський",
+  "place": "ще одна окрема локація: горіння нежитлової будівлі (КМВА: три такі локації в районі)",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12838"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-07-10",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Солом'янський",
+  "place": "вул. О. Тихого — пожежі в адміністративних та складських будівлях",
+  "lat": 50.45203,
+  "lon": 30.42589,
+  "geo_precision": "neighborhood",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/culture/1064591-u-kievi-vnaslidok-rosijskoi-ataki-zgorila-studia-v-akij-znimali-klipi-zena-galic-ta-dorofeeva-z-positiff/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 76"
+ },
+ {
+  "date": "2025-07-10",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Солом'янський",
+  "place": "пожежа в житловому будинку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12838"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-07-10",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "вул. Деревлянська, 14 — пожежа у житловому будинку",
+  "lat": 50.46597,
+  "lon": 30.46936,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1062963-zvuk-nibi-letit-u-mene-ziteli-sevcenkivskogo-rajonu-pro-nicnu-ataku-na-kiiv/",
+   "https://vechirniy.kyiv.ua/news/114798/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 77"
+ },
+ {
+  "date": "2025-07-10",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "вул. Павлівська, 18 — пошкоджено житлові будинки та ліцей № 38",
+  "lat": 50.45283,
+  "lon": 30.49039,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1063941-posolstvo-vatikanu-zaznalo-uskodzen-vnaslidok-rosijskoi-ataki-na-kiiv/",
+   "https://vechirniy.kyiv.ua/news/114766/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 78"
+ },
+ {
+  "date": "2025-07-10",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "вул. Січових Стрільців, 70 — пошкодження та займання на верхньому поверсі житлової 9-поверхівки",
+  "lat": 50.45725,
+  "lon": 30.48867,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://vechirniy.kyiv.ua/news/114746/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 79"
+ },
+ {
+  "date": "2025-07-10",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "друга адреса: бізнес-приміщення частково пошкоджені (КМВА — дві офісні будівлі за різними адресами)",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12838"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-07-10",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "загорання на даху 12-поверхового житлового будинку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12838"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-07-10",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "займання в гаражному кооперативі",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12838"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-07-10",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "падіння решток БпЛА на дах багатоповерхівки",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12838"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-07-10",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "перетин вул. Білоруської та вул. Дегтярівської — пошкоджено дорожнє покриття, трамвайну колію та прилеглі будівлі",
+  "lat": 50.46172,
+  "lon": 30.48092,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1062963-zvuk-nibi-letit-u-mene-ziteli-sevcenkivskogo-rajonu-pro-nicnu-ataku-na-kiiv/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 80"
+ },
+ {
+  "date": "2025-07-10",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "пошкоджено офісну будівлю",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12838"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-07-10",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "просп. Берестейський — Пошкоджене дорожнє покриття",
+  "lat": 50.4595,
+  "lon": 30.41647,
+  "geo_precision": "neighborhood",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 77"
+ },
+ {
+  "date": "2025-07-18",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Дарницький",
+  "place": "падіння уламків ворожого БпЛА в приватному секторі",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12914"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-07-21",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "вул. Бориспільська — пошкоджено дах нежитлової будівлі, пожежа у Велмарті",
+  "lat": 50.42969,
+  "lon": 30.66492,
+  "geo_precision": "neighborhood",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://vechirniy.kyiv.ua/news/115183/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 81"
+ },
+ {
+  "date": "2025-07-21",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "вул. Ю. Литвинського, 21 — пошкоджено дитячий садок № 706",
+  "lat": 50.42419,
+  "lon": 30.65414,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 82"
+ },
+ {
+  "date": "2025-07-21",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "загорання на даху багатоповерхівки",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12944",
+   "https://t.me/VA_Kyiv/12937"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-07-21",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "пожежа на території гаражного кооперативу",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12944",
+   "https://t.me/VA_Kyiv/12937"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-07-21",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "спалахнули складські приміщення",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12944",
+   "https://t.me/VA_Kyiv/12937"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-07-21",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Дніпровський",
+  "place": "падіння уламків на територію дитячого садочка",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12944",
+   "https://t.me/VA_Kyiv/12937"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-07-21",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дніпровський",
+  "place": "пожежа в складському приміщенні",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12944",
+   "https://t.me/VA_Kyiv/12937"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-07-21",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дніпровський",
+  "place": "просп. Броварський — пожежа в торгових павільйонах",
+  "lat": 50.45669,
+  "lon": 30.61381,
+  "geo_precision": "neighborhood",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1071381-odna-ludina-zaginula-sered-postrazdalih-e-ditina-naslidki-rosijskoi-ataki-kieva/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 83"
+ },
+ {
+  "date": "2025-07-21",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Оболонський",
+  "place": "вул. Луківська — нездетонована бойова частина ракети Х-69 у ЖК «Італійський квартал»",
+  "lat": 50.53992,
+  "lon": 30.49008,
+  "geo_precision": "neighborhood",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1072087-u-kievi-bila-zitlovogo-budinku-znajsli-ulamok-raketi-pisla-ataki-rf/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 84"
+ },
+ {
+  "date": "2025-07-21",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Святошинський",
+  "place": "вул. Ґалаґанівська — руйнування в ГБК «Веркон-Авто»",
+  "lat": 50.45489,
+  "lon": 30.40322,
+  "geo_precision": "neighborhood",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://vechirniy.kyiv.ua/news/115147/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 85"
+ },
+ {
+  "date": "2025-07-21",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Солом'янський",
+  "place": "часткове руйнування адмінбудівлі, загоряння складського приміщення",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 1,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1071381-odna-ludina-zaginula-sered-postrazdalih-e-ditina-naslidki-rosijskoi-ataki-kieva/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 86"
+ },
+ {
+  "date": "2025-07-21",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "вул. Глибочицька, 13 — займання балконів на трьох поверхах житлової 10-поверхівки ЖК «Львівський квартал»",
+  "lat": 50.46203,
+  "lon": 30.48875,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1071381-odna-ludina-zaginula-sered-postrazdalih-e-ditina-naslidki-rosijskoi-ataki-kieva/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 87"
+ },
+ {
+  "date": "2025-07-21",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "вул. Ю. Іллєнка, 1 — пошкоджено наземний вестибюль станції метро «Лук'янівська»",
+  "lat": 50.46233,
+  "lon": 30.48244,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1071381-odna-ludina-zaginula-sered-postrazdalih-e-ditina-naslidki-rosijskoi-ataki-kieva/",
+   "https://vechirniy.kyiv.ua/news/115141/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 88"
+ },
+ {
+  "date": "2025-07-21",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "пожежа на даху нежитлової споруди (друга з двох)",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12944",
+   "https://t.me/VA_Kyiv/12937"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-07-28",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "вул. Є. Чавдар, 1 — Пошкоджена житлова 25-поверхівка",
+  "lat": 50.39367,
+  "lon": 30.61811,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": 5,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1076937-poraneni-ludi-ta-uskodzena-bagatopoverhivka-naslidki-nicnoi-ataki-rf-na-kiiv/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 89"
+ },
+ {
+  "date": "2025-07-31",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Голосіївський",
+  "place": "вул. С. Павличко — пошкоджено скління вікон житлових будинків та ЖК «Республіка»",
+  "lat": 50.36942,
+  "lon": 30.45042,
+  "geo_precision": "neighborhood",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1079693-u-cotiroh-rajonah-kieva-rozgornuli-stabi-dla-dopomogi-postrazdalim-adresi/",
+   "https://suspilne.media/1080381-persi-hvilini-udaru-po-golosiivskomu-rajoni-obstril-bila-zk-respublika-suspilne-videonovini/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 90"
+ },
+ {
+  "date": "2025-07-31",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Голосіївський",
+  "place": "пошкоджено житлові будинки (44 у районі) та 4 заклади освіти",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/13101",
+   "https://t.me/VA_Kyiv/13154"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-07-31",
+  "weapon": "missile",
+  "outcome": "hit",
+  "district": "Святошинський",
+  "place": "вул. В. Кучера, 2-А — ракета зруйнувала секцію 9-поверхового житлового будинку",
+  "lat": 50.42192,
+  "lon": 30.38961,
+  "geo_precision": "address",
+  "killed": 28,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1079693-u-cotiroh-rajonah-kieva-rozgornuli-stabi-dla-dopomogi-postrazdalim-adresi/",
+   "https://suspilne.media/kyiv/1079521-armia-rf-zavdala-raketno-dronovogo-udaru-po-kievu-desatki-ludej-postrazdali/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 91"
+ },
+ {
+  "date": "2025-07-31",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Святошинський",
+  "place": "вул. Симиренка, 25-А — займання автомобілів, пошкоджено житловий будинок",
+  "lat": 50.40978,
+  "lon": 30.40917,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1079693-u-cotiroh-rajonah-kieva-rozgornuli-stabi-dla-dopomogi-postrazdalim-adresi/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 92"
+ },
+ {
+  "date": "2025-07-31",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Солом'янський",
+  "place": "вул. Академіка Стражеска — пошкоджено житлові будинки, амбулаторію № 8 та медичний коледж ім. Гавося",
+  "lat": 50.43178,
+  "lon": 30.41569,
+  "geo_precision": "neighborhood",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1079693-u-cotiroh-rajonah-kieva-rozgornuli-stabi-dla-dopomogi-postrazdalim-adresi/",
+   "https://suspilne.media/kyiv/1079903-tri-medicni-zakladi-buli-poskodzeni-vnaslidok-ataki-na-kiiv/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 98"
+ },
+ {
+  "date": "2025-07-31",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Солом'янський",
+  "place": "вул. Гарматна, 29 / вул. Машинобудівна, 31 — пошкоджено житловий будинок",
+  "lat": 50.44772,
+  "lon": 30.434,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://news.telegraf.com.ua/ukr/kiev/2025-07-31/5916486-ulamki-raket-diri-u-stinakh-i-rozpach-yaki-rayoni-kieva-postrazhdali-naybilshe-pislya-ataki-foto"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 96"
+ },
+ {
+  "date": "2025-07-31",
+  "weapon": "missile",
+  "outcome": "hit",
+  "district": "Солом'янський",
+  "place": "вул. Залісна, 1 / вул. Академіка Шалімова, 74 — ракета зруйнувала садибні житлові будинки",
+  "lat": 50.42692,
+  "lon": 30.43567,
+  "geo_precision": "address",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1079693-u-cotiroh-rajonah-kieva-rozgornuli-stabi-dla-dopomogi-postrazdalim-adresi/",
+   "https://vechirniy.kyiv.ua/news/115646/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 95"
+ },
+ {
+  "date": "2025-07-31",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Солом'янський",
+  "place": "вул. Л. Гузара, 38-А — загорання покрівлі житлового будинку",
+  "lat": 50.43708,
+  "lon": 30.41408,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1079505-armia-rf-atakuvala-kiiv-bezpilotnikami-zafiksovano-padinna-ulamkiv/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 97"
+ },
+ {
+  "date": "2025-07-31",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Солом'янський",
+  "place": "вул. М. Василенка, 7 — пошкоджено БЦ «Геліос»",
+  "lat": 50.44944,
+  "lon": 30.4195,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://news.telegraf.com.ua/ukr/kiev/2025-07-31/5916486-ulamki-raket-diri-u-stinakh-i-rozpach-yaki-rayoni-kieva-postrazhdali-naybilshe-pislya-ataki-foto"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 93"
+ },
+ {
+  "date": "2025-07-31",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Солом'янський",
+  "place": "падіння частин БпЛА біля будинку та на автомобіль",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/13101",
+   "https://t.me/VA_Kyiv/13154"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-07-31",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Солом'янський",
+  "place": "палають склади та нежитлові приміщення",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/13101",
+   "https://t.me/VA_Kyiv/13154"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-07-31",
+  "weapon": "drone",
+  "outcome": "hit",
+  "district": "Солом'янський",
+  "place": "просп. Відрадний, 28-Б — частково зруйновано дах та квартири на верхньому поверсі житлового будинку",
+  "lat": 50.42325,
+  "lon": 30.425,
+  "geo_precision": "address",
+  "killed": 3,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://www.radiosvoboda.org/a/ataka-na-kyyiv/33490608.html",
+   "https://suspilne.media/kyiv/1084073-kilkist-zagiblih-zrosla-do-32-vnaslidok-ataki-rf-na-kiiv-31-lipna-u-likarni-vid-otrimanih-poranen-pomer-colovik/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 94"
+ },
+ {
+  "date": "2025-07-31",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "Ісламський культурний центр (головна мечеть ДУМУ «Умма»), вул. Дегтярівська, 25-А — пошкоджено",
+  "lat": 50.46061,
+  "lon": 30.45558,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/culture/1079985-ataka-na-kiiv-poskodzena-kinostudia-dovzenka-ta-kvartira-zurnalistki-i-vikladaca-mogilanki/",
+   "https://suspilne.media/crimea/1079559-vnaslidok-ataki-rf-po-kievu-poskodzena-golovna-mecet-duhovnogo-upravlinna-musulman-ukraini-umma/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 99"
+ },
+ {
+  "date": "2025-07-31",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "Національна кіностудія імені Олександра Довженка, просп. Берестейський, 44 — пошкоджено",
+  "lat": 50.45693,
+  "lon": 30.44947,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/culture/1079985-ataka-na-kiiv-poskodzena-kinostudia-dovzenka-ta-kvartira-zurnalistki-i-vikladaca-mogilanki/",
+   "https://suspilne.media/crimea/1079559-vnaslidok-ataki-rf-po-kievu-poskodzena-golovna-mecet-duhovnogo-upravlinna-musulman-ukraini-umma/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 99"
+ },
+ {
+  "date": "2025-07-31",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "вул. В. Макуха — пошкоджено житловий будинок",
+  "lat": 50.46105,
+  "lon": 30.4369,
+  "geo_precision": "neighborhood",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1079693-u-cotiroh-rajonah-kieva-rozgornuli-stabi-dla-dopomogi-postrazdalim-adresi/",
+   "https://suspilne.media/kyiv/1080359-pisla-rosijskogo-udaru-rujnuvanna-fiksuut-u-cotiroh-rajonah-stolici/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 100"
+ },
+ {
+  "date": "2025-08-28",
+  "weapon": "missile",
+  "outcome": "unknown",
+  "district": "Голосіївський",
+  "place": "вул. Жилянська — пошкоджено офісну будівлю (дві ракети)",
+  "lat": 50.43428,
+  "lon": 30.51047,
+  "geo_precision": "neighborhood",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/1101142-maternova-u-kievi-budivla-predstavnictva-es-serjozno-poskodzena-vibuhovou-hvileu/",
+   "https://www.pravda.com.ua/news/2025/08/28/7528181/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 101"
+ },
+ {
+  "date": "2025-08-28",
+  "weapon": "missile",
+  "outcome": "unknown",
+  "district": "Голосіївський",
+  "place": "вул. М. Максимовича / вул. Юнацька — пошкоджено ЖК «Нова Англія» та ЖК «Паркленд»",
+  "lat": 50.39542,
+  "lon": 30.47261,
+  "geo_precision": "neighborhood",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://kyiv24.news/news/rosijskyj-obstril-poshkodyv-zhytlovyj-kompleks-nova-angliya-v-kyyevi",
+   "https://kyiv.novyny.live/ataka-na-solomianskii-raion-kiieva-foto-naslidkiv-277197.html"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 102"
+ },
+ {
+  "date": "2025-08-28",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Голосіївський",
+  "place": "пошкоджено лікарню «Феофанія»",
+  "lat": 50.35996,
+  "lon": 30.48864,
+  "geo_precision": "neighborhood",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/13823",
+   "https://t.me/VA_Kyiv/13780",
+   "https://t.me/VA_Kyiv/13773"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-08-28",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "Харківське шосе, 56 — пошкоджено житловий будинок",
+  "lat": 50.42436,
+  "lon": 30.64328,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 104"
+ },
+ {
+  "date": "2025-08-28",
+  "weapon": "missile",
+  "outcome": "hit",
+  "district": "Дарницький",
+  "place": "вул. Бориспільська, 3/3 — ракета зруйнувала п'ятиповерховий житловий будинок",
+  "lat": 50.43228,
+  "lon": 30.65606,
+  "geo_precision": "address",
+  "killed": 22,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1102874-u-kievi-usunuli-naslidki-nicnogo-rosijskogo-obstrilu-dsns/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 103"
+ },
+ {
+  "date": "2025-08-28",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "пожежа в дитячому садочку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/13766",
+   "https://t.me/VA_Kyiv/13780",
+   "https://t.me/VA_Kyiv/13773"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-08-28",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "пошкоджено 9-поверховий житловий будинок",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/13780",
+   "https://t.me/VA_Kyiv/13773"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-08-28",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "пошкоджено парковку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/13780",
+   "https://t.me/VA_Kyiv/13773"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-08-28",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "пошкоджено приватний житловий будинок",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/13780",
+   "https://t.me/VA_Kyiv/13773"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-08-28",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Деснянський",
+  "place": "наслідки атаки в нежитловій зоні",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/13780",
+   "https://t.me/VA_Kyiv/13773"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-08-28",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дніпровський",
+  "place": "вул. Сиваська, 12/2 — пошкоджено ЖК «Lego House»",
+  "lat": 50.43331,
+  "lon": 30.64042,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 105"
+ },
+ {
+  "date": "2025-08-28",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дніпровський",
+  "place": "вул. Ю. Шумського, 4-А — пошкоджено житловий будинок",
+  "lat": 50.42603,
+  "lon": 30.60111,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 106"
+ },
+ {
+  "date": "2025-08-28",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Дніпровський",
+  "place": "горять автівки у дворах (друга локація із загоряннями авто)",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/13777",
+   "https://t.me/VA_Kyiv/13780",
+   "https://t.me/VA_Kyiv/13773"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-08-28",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Дніпровський",
+  "place": "пожежа в офісній будівлі",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/13780",
+   "https://t.me/VA_Kyiv/13773"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-08-28",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Оболонський",
+  "place": "пошкодження (деталі не повідомлялися)",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/13780",
+   "https://t.me/VA_Kyiv/13773"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-08-28",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Подільський",
+  "place": "пошкоджено обласну лікарню",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/13823",
+   "https://t.me/VA_Kyiv/13780",
+   "https://t.me/VA_Kyiv/13773"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-08-28",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Солом'янський",
+  "place": "пожежа у приватному житловому будинку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/13780",
+   "https://t.me/VA_Kyiv/13773"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-08-28",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "вул. Глибочицька, 16 — пошкоджено АЗС",
+  "lat": 50.46078,
+  "lon": 30.48883,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 107"
+ },
+ {
+  "date": "2025-08-28",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "вул. Дегтярівська, 8-А — пошкоджено торгово-офісну будівлю",
+  "lat": 50.46228,
+  "lon": 30.47603,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 108"
+ },
+ {
+  "date": "2025-08-28",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "вул. Нагірна, 22 — пошкоджено будівлю Київського інституту автоматики",
+  "lat": 50.47161,
+  "lon": 30.48436,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 109"
+ },
+ {
+  "date": "2025-08-28",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "пошкоджено посольство Азербайджанської Республіки, вул. Глибочицька, 24",
+  "lat": 50.46085,
+  "lon": 30.49068,
+  "geo_precision": "address",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/13851",
+   "https://t.me/VA_Kyiv/13780",
+   "https://t.me/VA_Kyiv/13773"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-09-07",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Голосіївський",
+  "place": "вибиті вікна, окремі уламки на відкритій місцевості",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/14088"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-09-07",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "вул. Ялтинська, 24 / вул. Ю. Литвинського, 23 — пошкодження 2-х останніх поверхів 4-поверхової «сталінки»",
+  "lat": 50.42458,
+  "lon": 30.65472,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1109184-rizko-spalahuv-vogon-navkolo-posipalisa-iskri-ta-ulamki-meskanci-darnici-pro-vlucanna-rf-u-zitlovij-budinok/",
+   "https://gp.gov.ua/ua/posts/zinka-ta-dvomisyacnii-xlopcik-zaginuli-shhonaimense-17-lyudei-postrazdali-u-kijevi-fiksuyut-naslidki-cergovoyi-ataki-rf"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 110"
+ },
+ {
+  "date": "2025-09-07",
+  "weapon": "missile",
+  "outcome": "hit",
+  "district": "Печерський",
+  "place": "вул. М. Грушевського, 12/2 — Будинок уряду (Кабінет Міністрів), загоряння у будівлі",
+  "lat": 50.44822,
+  "lon": 30.53336,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1108982-u-kievi-vnaslidok-ataki-rf-stalasa-pozeza-v-budivli-kabminu/",
+   "https://suspilne.media/kyiv/1118856-udar-po-kabminu-pogodili-persocergovi-protiavarijni-ta-konservacijni-roboti/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 115"
+ },
+ {
+  "date": "2025-09-07",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Святошинський",
+  "place": "б-р М. Руденка, 18 — пошкоджено 3-й поверх 9-поверхівки",
+  "lat": 50.42325,
+  "lon": 30.37914,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1108942-kiiv-pid-masovanou-atakou-rf-e-zagibli-ta-poraneni-gorit-budivla-kabminu/",
+   "https://gp.gov.ua/ua/posts/zinka-ta-dvomisyacnii-xlopcik-zaginuli-shhonaimense-17-lyudei-postrazdali-u-kijevi-fiksuyut-naslidki-cergovoyi-ataki-rf"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 112"
+ },
+ {
+  "date": "2025-09-07",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Святошинський",
+  "place": "вул. А. Петрицького, 15-А — пожежа на 3-х верхніх поверхах 16-поверхівки ЖК «Відпочинок»",
+  "lat": 50.44719,
+  "lon": 30.38242,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://gp.gov.ua/ua/posts/zinka-ta-dvomisyacnii-xlopcik-zaginuli-shhonaimense-17-lyudei-postrazdali-u-kijevi-fiksuyut-naslidki-cergovoyi-ataki-rf",
+   "https://www.obozrevatel.com/ukr/sport-oboz/u-kievi-shahed-priletiv-u-budinok-de-zhive-lider-zbirnoi-ukraini-z-futbolu-georgij-sudakov-video-ta-foto-naslidkiv.htm"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 113"
+ },
+ {
+  "date": "2025-09-07",
+  "weapon": "missile",
+  "outcome": "hit",
+  "district": "Святошинський",
+  "place": "вул. Авіаконструктора П. Балабуєва — зруйновано виробничі потужності пекарні «Василеві пироги», кондитерської «Кремова», склади «РОМСАТ»",
+  "lat": 50.45,
+  "lon": 30.39417,
+  "geo_precision": "neighborhood",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://vechirniy.kyiv.ua/news/117525/",
+   "https://forbes.ua/news/rosiyska-raketa-znishchila-virobnitstvo-konditerskoi-kremova-u-kievi-08092025-32467"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 111"
+ },
+ {
+  "date": "2025-09-07",
+  "weapon": "drone",
+  "outcome": "hit",
+  "district": "Святошинський",
+  "place": "вул. Я. Коласа, 29 — Часткове руйнування з 4 по 8 поверхи житлової 9-поверхівки 111-96",
+  "lat": 50.43756,
+  "lon": 30.38403,
+  "geo_precision": "address",
+  "killed": 5,
+  "injured": 11,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://gp.gov.ua/ua/posts/zinka-ta-dvomisyacnii-xlopcik-zaginuli-shhonaimense-17-lyudei-postrazdali-u-kijevi-fiksuyut-naslidki-cergovoyi-ataki-rf",
+   "https://suspilne.media/kyiv/1109028-u-kievi-na-svatosini-pisla-ataki-rf-pid-ruinami-zalisautsa-ludi-so-rozpovili-miscevi-pro-vlucanna/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 114"
+ },
+ {
+  "date": "2025-09-07",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Святошинський",
+  "place": "займання автомобілів на парковці",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/14072",
+   "https://t.me/VA_Kyiv/14088"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-09-07",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Святошинський",
+  "place": "пошкоджено дах дитячого садочка, невелике займання",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/14088"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-09-19",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "просп. Берестейський — пошкоджено об'єкти транспортної інфраструктури",
+  "lat": 50.45456,
+  "lon": 30.44706,
+  "geo_precision": "neighborhood",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://vechirniy.kyiv.ua/news/117575/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 116"
+ },
+ {
+  "date": "2025-09-28",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Голосіївський",
+  "place": "Пошкоджено садибний будинок",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 117"
+ },
+ {
+  "date": "2025-09-28",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Голосіївський",
+  "place": "падіння уламків БпЛА в приватній забудові (друга з двох локацій у районі)",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/14544"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-09-28",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "вул. Ю. Литвинського — пошкодження фасадів дитсадка № 706 та церкви ЄХБ",
+  "lat": 50.42375,
+  "lon": 30.65381,
+  "geo_precision": "neighborhood",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 119"
+ },
+ {
+  "date": "2025-09-28",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "просп. П. Григоренка — пошкодження скління торговельного павільйону",
+  "lat": 50.40172,
+  "lon": 30.63267,
+  "geo_precision": "neighborhood",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 118"
+ },
+ {
+  "date": "2025-09-28",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Дніпровський",
+  "place": "просп. П. Тичини, 16 / вул. Ю. Шумського, 2 — згоріли дві автівки",
+  "lat": 50.42675,
+  "lon": 30.60172,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 120"
+ },
+ {
+  "date": "2025-09-28",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Святошинський",
+  "place": "пошкодження двоповерхової нежитлової будівлі, пожежа",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": 1,
+  "sources": [
+   "https://t.me/VA_Kyiv/14544"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-09-28",
+  "weapon": "unknown",
+  "outcome": "hit",
+  "district": "Солом'янський",
+  "place": "вул. Гарматна, 30 — пошкоджено житлову п'ятиповерхівку, загинула 12-річна дівчинка",
+  "lat": 50.44492,
+  "lon": 30.43083,
+  "geo_precision": "address",
+  "killed": 1,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1125449-poraneni-ludi-kiiv-pid-masovanou-atakou-rf/",
+   "https://vechirniy.kyiv.ua/news/117894/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 121"
+ },
+ {
+  "date": "2025-09-28",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Солом'янський",
+  "place": "вул. Святослава Хороброго, 5 — пошкоджено будівлю Інституту кардіології ім. Стражеска",
+  "lat": 50.4205,
+  "lon": 30.45894,
+  "geo_precision": "address",
+  "killed": 2,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/vinnytsia/1126909-cerez-rosijskij-udar-po-kievu-zaginula-vipusknica-medicnogo-koledzu-z-vinniccini/",
+   "https://suspilne.media/kyiv/1130168-ne-vidhodila-vid-pacientiv-ta-lubila-kviti-kolegi-pro-zagiblu-pid-cas-ataki-na-kiiv-medsestru-oksanu-katerusu/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 122"
+ },
+ {
+  "date": "2025-09-28",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Солом'янський",
+  "place": "падіння уламків ворожого БпЛА на приватну житлову будівлю",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/14544"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-10-10",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Голосіївський",
+  "place": "пошкоджено фасади двох житлових будинків та два автомобілі",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/14770"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-10-10",
+  "weapon": "drone",
+  "outcome": "hit",
+  "district": "Печерський",
+  "place": "б-р Лесі Українки, 36-Б — пожежа на 6–7 поверхах житлової 17-поверхівки",
+  "lat": 50.41972,
+  "lon": 30.54664,
+  "geo_precision": "address",
+  "killed": 1,
+  "injured": 11,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1135462-gorili-tri-poverhi-use-u-vogni-meskanci-pecersku-pro-nicnij-udar-po-kievu/",
+   "https://suspilne.media/kyiv/1135330-masovanij-udar-rf-po-kievu-poraneni-ludi-castina-mista-bez-svitla-pereboi-v-roboti-metro/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 123"
+ },
+ {
+  "date": "2025-10-22",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "Харківське шосе, 49 — пожежа між 6 та 13 поверхами 16-поверхового будинку",
+  "lat": 50.42283,
+  "lon": 30.65069,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://corp.suspilne.media/novyny/54392-ulamok-bezpilotnyka-vluchyv-u-kvartyru-pratsivnyka-suspilnogo-pid-chas-nichnoyi-ataky-na-kyyiv/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 126"
+ },
+ {
+  "date": "2025-10-22",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "вул. Сімферопольська, 15 / вул. Новодарницька, 3 — пошкоджено житловий будинок «сталінка»",
+  "lat": 50.42461,
+  "lon": 30.64875,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1144938-obstril-kieva-vnoci-22-zovtna-spalahnuli-pozezi-e-zagibli/",
+   "https://vechirniy.kyiv.ua/news/119317/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 125"
+ },
+ {
+  "date": "2025-10-22",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Деснянський",
+  "place": "вул. В. Іваниса, 4 — пошкоджено Олімпійський фаховий коледж ім. І. Піддубного",
+  "lat": 50.47017,
+  "lon": 30.64233,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://vechirniy.kyiv.ua/news/118871/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 127"
+ },
+ {
+  "date": "2025-10-22",
+  "weapon": "drone",
+  "outcome": "hit",
+  "district": "Деснянський",
+  "place": "вул. К. Данькевича, 10 — на балкон 22-поверхівки впав БпЛА без детонації",
+  "lat": 50.52172,
+  "lon": 30.61519,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1146120-ne-zdetonuvali-u-kievi-saperi-vilucili-z-kvartiri-ta-balkonu-nerozirvani-bpla/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 133"
+ },
+ {
+  "date": "2025-10-22",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Деснянський",
+  "place": "вул. Сержа Лифаря, 18-А — загорання на 8-му поверсі житлового будинку та автомобіля у дворі",
+  "lat": 50.51597,
+  "lon": 30.6085,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1145448-obstril-kieva-v-desnanskomu-rajoni-sahed-poskodiv-desatipoverhovij-budinok/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 128"
+ },
+ {
+  "date": "2025-10-22",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Дніпровський",
+  "place": "Русанівський канал — падіння уламків у лісосмузі на березі, пошкоджено ліцей № 137",
+  "lat": 50.44297,
+  "lon": 30.60292,
+  "geo_precision": "neighborhood",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1145242-u-kievi-ulamok-vluciv-u-budinok-deputatki-olgi-stefanisinoi/",
+   "https://vechirniy.kyiv.ua/news/118844/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 130"
+ },
+ {
+  "date": "2025-10-22",
+  "weapon": "drone",
+  "outcome": "hit",
+  "district": "Дніпровський",
+  "place": "вул. В. Черчилля, 18-Б — пошкодження на рівні 6 поверху 16-поверхового житлового будинку, пожежа",
+  "lat": 50.45128,
+  "lon": 30.62206,
+  "geo_precision": "address",
+  "killed": 2,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1145112-dvoe-zagiblih-i-poskodzeni-budinki-naslidki-nicnoi-ataki-rf-u-dniprovskomu-ta-darnickomu-rajonah-kieva/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 129"
+ },
+ {
+  "date": "2025-10-22",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Печерський",
+  "place": "вул. Є. Коновальця, 36-В — пошкодження верхніх поверхів житлового будинку",
+  "lat": 50.42517,
+  "lon": 30.53253,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1144938-obstril-kieva-vnoci-22-zovtna-spalahnuli-pozezi-e-zagibli/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 131"
+ },
+ {
+  "date": "2025-10-22",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Печерський",
+  "place": "вул. Товарна, 37 — пошкоджено резиденцію Посла Нігерії",
+  "lat": 50.409,
+  "lon": 30.53869,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1144992-naslidki-rosijskoi-ataki-fiksuut-u-sesti-rajonah-kieva/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 132"
+ },
+ {
+  "date": "2025-10-22",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Печерський",
+  "place": "пошкодження у дворі житлового будинку, займання автомобілів (вночі, ~01:55)",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/14947",
+   "https://t.me/VA_Kyiv/14962"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-10-22",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Подільський",
+  "place": "вул. Волоська, 32/34 — пошкоджено житлові будинки, автівки",
+  "lat": 50.46986,
+  "lon": 30.51606,
+  "geo_precision": "address",
+  "killed": 1,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1146034-zitlovi-i-ofisni-budivli-ta-sinagoga-najbilse-poskodzen-pisla-rosijskih-obstriliv-u-podilskomu-rajoni-kieva/",
+   "https://nv.ua/ukr/socium/ataka-22-zhovtnya-alla-hitra-pomerla-pislya-poranennya-vnaslidok-raketnogo-obstrilu-podolu-v-kiyevi-50556160.html"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 134"
+ },
+ {
+  "date": "2025-10-22",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Подільський",
+  "place": "вул. Г. Сковороди, 9-Б — пошкоджено Музей гетьманства та інші будівлі",
+  "lat": 50.46706,
+  "lon": 30.52114,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://vechirniy.kyiv.ua/news/118932/",
+   "https://sud.ua/uk/news/ukraine/344450-v-kieve-povrezhdeny-dva-otdela-gosudarstvennoy-registratsii-aktov-grazhdanskogo-sostoyaniya-iz-za-ataki-rf"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 137"
+ },
+ {
+  "date": "2025-10-22",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Подільський",
+  "place": "вул. Заводська — пожежа складських будівель",
+  "lat": 50.47475,
+  "lon": 30.49658,
+  "geo_precision": "neighborhood",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 135"
+ },
+ {
+  "date": "2025-10-22",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Подільський",
+  "place": "вул. Нижній Вал, 51 — пошкоджено БЦ «Доміно»",
+  "lat": 50.47058,
+  "lon": 30.51817,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1145938-poskodzeni-budivli-i-postrazdali-ludi-naslidki-rosijskoi-nicnoi-ataki-kieva/",
+   "https://suspilne.media/kyiv/1146272-etnodim-zaznav-uskodzen-cerez-rosijsku-dronovu-ataku-na-kiiv/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 136"
+ },
+ {
+  "date": "2025-10-22",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Подільський",
+  "place": "вул. Щекавицька — пошкоджено офіс видання «Гордон»",
+  "lat": 50.47025,
+  "lon": 30.51314,
+  "geo_precision": "neighborhood",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 138"
+ },
+ {
+  "date": "2025-10-22",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Солом'янський",
+  "place": "пошкоджено гаражний кооператив",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/14947",
+   "https://t.me/VA_Kyiv/14962"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-10-25",
+  "weapon": "missile",
+  "outcome": "hit",
+  "district": "Дарницький",
+  "place": "вул. Бориспільська, 9-Ж — зруйновано фармацевтичний склад і офіс «Оптіма-Фарм»",
+  "lat": 50.42911,
+  "lon": 30.67183,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 139"
+ },
+ {
+  "date": "2025-10-25",
+  "weapon": "missile",
+  "outcome": "hit",
+  "district": "Деснянський",
+  "place": "вул. Героїв Енергетиків — пожежа складських приміщень на площі 13 тис. м²",
+  "lat": 50.52242,
+  "lon": 30.63564,
+  "geo_precision": "neighborhood",
+  "killed": 2,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://www.kyivpost.com/uk/post/62928"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 140"
+ },
+ {
+  "date": "2025-10-25",
+  "weapon": "missile",
+  "outcome": "unknown",
+  "district": "Дніпровський",
+  "place": "вул. Празька, 31-А — пошкоджено заклад дошкільної освіти № 455, житлові будинки навколо",
+  "lat": 50.43675,
+  "lon": 30.6445,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1147790-buv-spalah-a-potim-silnij-vibuh-kiani-pro-naslidki-nicnoi-raketnoi-ataki-rf/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 141"
+ },
+ {
+  "date": "2025-10-26",
+  "weapon": "drone",
+  "outcome": "hit",
+  "district": "Деснянський",
+  "place": "вул. Братиславська, 40 — Обвал перекриття будинку 1-КГ-480-52, пожежа з 1 по 7 поверх",
+  "lat": 50.47661,
+  "lon": 30.62044,
+  "geo_precision": "address",
+  "killed": 3,
+  "injured": 26,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1148246-silne-zadimlenna-bulo-vse-povilitalo-strasno-duze-pid-cas-nicnoi-dronovoi-ataki-rf-na-kiiv-zaginuli-ludi/",
+   "https://vechirniy.kyiv.ua/news/119074/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 142"
+ },
+ {
+  "date": "2025-10-26",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Деснянський",
+  "place": "вул. О. де Бальзака, 65 — Пошкоджено 10-поверховий житловий будинок КП",
+  "lat": 50.52181,
+  "lon": 30.60636,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": 5,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1148246-silne-zadimlenna-bulo-vse-povilitalo-strasno-duze-pid-cas-nicnoi-dronovoi-ataki-rf-na-kiiv-zaginuli-ludi/",
+   "https://vechirniy.kyiv.ua/news/119073/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 143"
+ },
+ {
+  "date": "2025-10-26",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Оболонський",
+  "place": "уламками пошкоджено дах багатоповерхівки",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/15055"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-11-08",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Печерський",
+  "place": "Військовий проїзд — загорання 4 вантажівок, пошкоджено 2 будівлі та авто",
+  "lat": 50.40586,
+  "lon": 30.549,
+  "geo_precision": "neighborhood",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1159352-ataka-bpla-v-kievi-ulamki-vpali-v-pecerskomu-rajoni/",
+   "https://vechirniy.kyiv.ua/news/119550/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 144"
+ },
+ {
+  "date": "2025-11-14",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Голосіївський",
+  "place": "пожежа на 3-му поверсі будинку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/15425"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-11-14",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Голосіївський",
+  "place": "уламки БпЛА впали на відкритій місцевості",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/15425"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-11-14",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "пожежа на території школи",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/15425"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-11-14",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Деснянський",
+  "place": "вул. О. де Бальзака, 14 — пошкоджено 18-поверховий житловий будинок",
+  "lat": 50.50611,
+  "lon": 30.58686,
+  "geo_precision": "address",
+  "killed": 1,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://focus.ua/uk/ukraine/733052-u-kiyevi-dron-zruynuvav-budinok-likvidatoriv-chaes-vazhko-postrazhdala-vdova-ryatuvalnika",
+   "https://suspilne.media/kyiv/1165286-u-likarni-pomerla-zinka-poranena-pid-cas-obstrilu-kieva-14-listopada/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 145"
+ },
+ {
+  "date": "2025-11-14",
+  "weapon": "drone",
+  "outcome": "hit",
+  "district": "Деснянський",
+  "place": "просп. Лісовий, 25-А — руйнація перекриттів та пожежа на 5–9 поверхах житлового будинку",
+  "lat": 50.48317,
+  "lon": 30.63111,
+  "geo_precision": "address",
+  "killed": 6,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1164510-ataka-na-kiiv-v-desnanskomu-rajoni-trivaut-avarijno-posukovi-roboti/",
+   "https://suspilne.media/kyiv/1164224-obstril-kieva-14-listopada-e-vlucanna-v-5-poverhivku/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 146"
+ },
+ {
+  "date": "2025-11-14",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дніпровський",
+  "place": "вул. Каунаська, 14 — загоряння двох квартир на першому поверсі п'ятиповерхівки",
+  "lat": 50.43331,
+  "lon": 30.62719,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 147"
+ },
+ {
+  "date": "2025-11-14",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дніпровський",
+  "place": "вул. Микільсько-Слобідська, 8 — пошкоджено ЖК «Русанівська Гавань»",
+  "lat": 50.45956,
+  "lon": 30.58392,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 148"
+ },
+ {
+  "date": "2025-11-14",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Дніпровський",
+  "place": "пожежа на території спортивної бази",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/15425"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-11-14",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Оболонський",
+  "place": "вул. Героїв Дніпра, 16-А — пожежа на трьох верхніх поверхах 9-поверхового житлового будинку",
+  "lat": 50.51822,
+  "lon": 30.4925,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 149"
+ },
+ {
+  "date": "2025-11-14",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Подільський",
+  "place": "вул. В. Некрасова, 12-А, корп. 2 — пошкоджено ЖК «Діброва Парк»",
+  "lat": 50.48997,
+  "lon": 30.42203,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 152"
+ },
+ {
+  "date": "2025-11-14",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Подільський",
+  "place": "вул. Вишгородська, 45 — пошкоджено ЖК «Паркове місто»",
+  "lat": 50.51117,
+  "lon": 30.44858,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 150"
+ },
+ {
+  "date": "2025-11-14",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Подільський",
+  "place": "вул. Кирилівська, 107 — пошкоджено амбулаторію № 4",
+  "lat": 50.48467,
+  "lon": 30.47358,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://vechirniy.kyiv.ua/news/119812/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 151"
+ },
+ {
+  "date": "2025-11-14",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Подільський",
+  "place": "пошкодження будівлі посольства однієї з країн",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/15425"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-11-14",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Подільський",
+  "place": "пошкодження житлового 5-поверхового будинку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/15425"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-11-14",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Подільський",
+  "place": "пошкодження фасаду 10-поверхового житлового будинку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/15425"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-11-14",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Святошинський",
+  "place": "займання уламків БпЛА на відкритій місцевості",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/15425"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-11-14",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Святошинський",
+  "place": "просп. Академіка Палладіна, 20 — займання на верхніх поверхах 23-поверхівки",
+  "lat": 50.46106,
+  "lon": 30.35714,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 153"
+ },
+ {
+  "date": "2025-11-14",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Святошинський",
+  "place": "у дворі житлового будинку впали уламки БпЛА, без горіння",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/15425"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-11-14",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Солом'янський",
+  "place": "пошкодження балкону житлового 9-поверхового будинку з подальшим загорянням",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/15425"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-11-14",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Солом'янський",
+  "place": "пошкодження житлового 5-поверхового будинку, пожежа, врятовано 20 осіб",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/15425"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-11-14",
+  "weapon": "missile",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "вул. Глибочицька, 13 — пошкоджено сквер ім. Гейдара Алієва та автомобілі у дворі ЖК «Львівський квартал»",
+  "lat": 50.46158,
+  "lon": 30.49017,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 154"
+ },
+ {
+  "date": "2025-11-14",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "вул. Зоологічна, 3 — пошкоджено два корпуси Інституту отоларингології",
+  "lat": 50.45586,
+  "lon": 30.46022,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1164746-ataka-rf-na-kiiv-14-listopada-poskodzenij-institut-otolaringologii/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 155"
+ },
+ {
+  "date": "2025-11-25",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "вул. Колекторна — пошкоджено типографію «Від А до Я»",
+  "lat": 50.39528,
+  "lon": 30.66825,
+  "geo_precision": "neighborhood",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/culture/1173510-unaslidok-nicnogo-udaru-rosii-u-kievi-poskodzeno-tipografiu-vid-a-do-a/",
+   "https://suspilne.media/kyiv/1172906-ratuvalniki-prodovzuut-rozbirati-zavali-naslidki-ataki-rf-u-dniprovskomu-rajoni-kieva/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 156"
+ },
+ {
+  "date": "2025-11-25",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "вул. Привокзальна, 1 — пошкоджено рухомий склад на залізничній станції «Дарниця»",
+  "lat": 50.43308,
+  "lon": 30.64839,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 157"
+ },
+ {
+  "date": "2025-11-25",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Дарницький",
+  "place": "уламки впали на відкритій території приватного сектору",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/15580"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-11-25",
+  "weapon": "drone",
+  "outcome": "hit",
+  "district": "Дніпровський",
+  "place": "влучання у 2-поверхову будівлю, без пожежі",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/15580"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-11-25",
+  "weapon": "drone",
+  "outcome": "hit",
+  "district": "Дніпровський",
+  "place": "вул. Ентузіастів, 41 — пожежа у житловому будинку на рівні 6–9 поверхів",
+  "lat": 50.44336,
+  "lon": 30.59617,
+  "geo_precision": "address",
+  "killed": 2,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1172906-ratuvalniki-prodovzuut-rozbirati-zavali-naslidki-ataki-rf-u-dniprovskomu-rajoni-kieva/",
+   "https://suspilne.media/culture/1173280-unaslidok-nicnogo-obstrilu-kieva-zaginuv-butafor-sou-dovgonosikiv-vadim-tupcij/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 159"
+ },
+ {
+  "date": "2025-11-25",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Дніпровський",
+  "place": "пошкоджено близько 70 маршрутних таксі, руйнування в гаражному кооперативі",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 1,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://www.slovoidilo.ua/2025/11/25/novyna/suspilstvo/kyyevi-znovu-zrosla-kilkist-zhertv-ta-postrazhdalyx-vnaslidok-rosijskoyi-ataky",
+   "https://suspilne.media/kyiv/1173234-vnaslidok-rosijskoi-ataki-u-kievi-poskodzeno-blizko-70-marsrutnih-taksi/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 158"
+ },
+ {
+  "date": "2025-11-25",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Печерський",
+  "place": "вул. Д. Маккейна, 7 — пошкодження 24-поверхового будинку ЖК «Централ Парк» на рівні 4–7 поверхів",
+  "lat": 50.41561,
+  "lon": 30.53028,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1173322-inozemci-dopomagaut-pribirati-ak-vigladae-zk-central-park-pisla-ataki-na-kiiv/",
+   "https://vechirniy.kyiv.ua/news/120204/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 160"
+ },
+ {
+  "date": "2025-11-25",
+  "weapon": "missile",
+  "outcome": "hit",
+  "district": "Святошинський",
+  "place": "вул. М. Трублаїні — пошкоджено логістичний центр «Novus» та сідлові автопоїзди",
+  "lat": 50.40364,
+  "lon": 30.42039,
+  "geo_precision": "neighborhood",
+  "killed": 4,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1173274-raketnij-udar-poskodiv-logisticnij-centr-novus-zaginuli-cetvero-vodiiv/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 161"
+ },
+ {
+  "date": "2025-11-29",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Голосіївський",
+  "place": "займання господарчих споруд та автомобілів",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/15695",
+   "https://t.me/VA_Kyiv/15676"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-11-29",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Голосіївський",
+  "place": "зруйновано склади",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/15695",
+   "https://t.me/VA_Kyiv/15676"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-11-29",
+  "weapon": "drone",
+  "outcome": "hit",
+  "district": "Дарницький",
+  "place": "Харківське шосе, 21 — загоряння на 6–9 поверхах житлової дев'ятиповерхівки",
+  "lat": 50.42678,
+  "lon": 30.63964,
+  "geo_precision": "address",
+  "killed": 1,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1176734-ataka-rf-na-kiiv-bula-najtrivalisou-ponad-10-godin-e-zagibli-ta-poraneni-castina-mista-bez-elektriki/",
+   "https://suspilne.media/kyiv/1176878-spustilasa-v-ukritta-i-za-piv-godini-prolunav-vibuh-ak-perezili-ataku-rf-meskanci-darnickogo-rajonu-kieva/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 164"
+ },
+ {
+  "date": "2025-11-29",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "вул. Регенераторна, 4 — пошкоджено ЖК «Комфорт Таун»",
+  "lat": 50.43414,
+  "lon": 30.62311,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://epravda.com.ua/biznes/u-kiyevi-vid-rosiyskogo-obstrilu-postrazhdav-zhk-komfort-taun-814813/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 163"
+ },
+ {
+  "date": "2025-11-29",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "вул. Тростянецька, 4 / вул. Архітектора Вербицького, 2 — пошкоджено приміщення студії «Артес»",
+  "lat": 50.41439,
+  "lon": 30.64953,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://taz.de/1387-Tage-Krieg-in-der-Ukraine/!6135533/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 162"
+ },
+ {
+  "date": "2025-11-29",
+  "weapon": "unknown",
+  "outcome": "hit",
+  "district": "Дніпровський",
+  "place": "влучання у 10-поверховий житловий будинок, руйнування 6–7 поверхів, пожежа",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/15695",
+   "https://t.me/VA_Kyiv/15676"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-11-29",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Оболонський",
+  "place": "загоряння в приватних будинках (кілька локацій)",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/15695",
+   "https://t.me/VA_Kyiv/15676"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-11-29",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Святошинський",
+  "place": "вул. Ґалаґанівська, 18 — пошкодження 3-поверхової «сталінки», павільйони СТБ",
+  "lat": 50.45289,
+  "lon": 30.39794,
+  "geo_precision": "address",
+  "killed": 2,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1176734-ataka-rf-na-kiiv-bula-najtrivalisou-ponad-10-godin-e-zagibli-ta-poraneni-castina-mista-bez-elektriki/",
+   "https://suspilne.media/kyiv/1176774-naslidki-ataki-rf-u-svatosinskomu-rajoni-kieva/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 165"
+ },
+ {
+  "date": "2025-11-29",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Святошинський",
+  "place": "падіння решток повітряної цілі на дах нежитлової споруди",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/15695",
+   "https://t.me/VA_Kyiv/15676"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-11-29",
+  "weapon": "unknown",
+  "outcome": "unknown",
+  "district": "Святошинський",
+  "place": "пожежа в приватному секторі",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/15695",
+   "https://t.me/VA_Kyiv/15676"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-11-29",
+  "weapon": "unknown",
+  "outcome": "hit",
+  "district": "Солом'янський",
+  "place": "влучання у гараж біля житлового будинку в приватному секторі, займання",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/15695",
+   "https://t.me/VA_Kyiv/15676"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-11-29",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Солом'янський",
+  "place": "просп. Повітряних Сил, 56 — частково зруйновано фасад з 1 по 3 поверх 25-поверхового ЖК «Ok'Land»",
+  "lat": 50.42358,
+  "lon": 30.45458,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1176856-ne-vstigli-vidciniti-dveri-ak-uze-prilit-meskanci-solomanskogo-rajonu-pro-nicnu-ataku-rf/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 166"
+ },
+ {
+  "date": "2025-11-29",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Солом'янський",
+  "place": "уламки впали на 17-поверховий житловий будинок, пошкоджено дах",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/15695",
+   "https://t.me/VA_Kyiv/15676"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-11-29",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "вул. Олександрівська, 1 — пошкоджено ЖК «Глорія Парк»",
+  "lat": 50.45944,
+  "lon": 30.40092,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 167"
+ },
+ {
+  "date": "2025-12-23",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Святошинський",
+  "place": "вул. Мрії, 11-А — Пошкоджено дах житлової 5-поверхівки 1-464А-1",
+  "lat": 50.48197,
+  "lon": 30.39428,
+  "geo_precision": "address",
+  "killed": 1,
+  "injured": 4,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1196010-ulamki-vpali-bila-budinku-v-svatosinskomu-rajoni-e-zablokovani-ludi/",
+   "https://suspilne.media/kyiv/1196134-so-rozpovili-meskanci-svatosinskogo-rajonu-kieva-pro-perezitu-ataku-rf/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 168"
+ },
+ {
+  "date": "2025-12-27",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Голосіївський",
+  "place": "Займання трьох автомобілів на території СТО",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://vechirniy.kyiv.ua/news/121456/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 169"
+ },
+ {
+  "date": "2025-12-27",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "вул. А. Галика — пошкоджено садові будинки",
+  "lat": 50.39144,
+  "lon": 30.60058,
+  "geo_precision": "neighborhood",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://vechirniy.kyiv.ua/news/121461/",
+   "https://vechirniy.kyiv.ua/news/121460/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 170"
+ },
+ {
+  "date": "2025-12-27",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "вул. Зарічна, 2 — пошкодження верхніх поверхів 12-поверхового будинку ЖК «Славутич»",
+  "lat": 50.39508,
+  "lon": 30.60547,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 171"
+ },
+ {
+  "date": "2025-12-27",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "вул. Колекторна — пошкодження високовольтної ПЛ",
+  "lat": 50.38464,
+  "lon": 30.62803,
+  "geo_precision": "neighborhood",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 172"
+ },
+ {
+  "date": "2025-12-27",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "вул. Урлівська, 34 — пошкодження скління та фасаду 25-поверхівки",
+  "lat": 50.41053,
+  "lon": 30.61792,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://vechirniy.kyiv.ua/news/121465/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 172"
+ },
+ {
+  "date": "2025-12-27",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Деснянський",
+  "place": "вул. Мілютенка — пошкодження 9-поверхівок",
+  "lat": 50.46933,
+  "lon": 30.63167,
+  "geo_precision": "neighborhood",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://vechirniy.kyiv.ua/news/121465/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 173"
+ },
+ {
+  "date": "2025-12-27",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Деснянський",
+  "place": "пожежа на території гаражного кооперативу",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/16173",
+   "https://t.me/VA_Kyiv/16180"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-12-27",
+  "weapon": "drone",
+  "outcome": "hit",
+  "district": "Дніпровський",
+  "place": "вул. Г. Хоткевича, 8 — руйнування перекриттів та стін 23-поверхівки на рівні 4–6 поверхів",
+  "lat": 50.45675,
+  "lon": 30.63175,
+  "geo_precision": "address",
+  "killed": 1,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1199544-rosia-zavdala-masovanogo-udaru-po-kievu-zaginula-ludina-desatki-poraneni/",
+   "https://vechirniy.kyiv.ua/news/121458/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 174"
+ },
+ {
+  "date": "2025-12-27",
+  "weapon": "drone",
+  "outcome": "hit",
+  "district": "Дніпровський",
+  "place": "вул. Каховська, 62-А — руйнування на 7–9 поверхах 26-поверхового будинку",
+  "lat": 50.46233,
+  "lon": 30.59311,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://uagolos.com/shahed-vluchyv-u-zhk-kahovska-postrazhdaly-11-osib/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 175"
+ },
+ {
+  "date": "2025-12-27",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дніпровський",
+  "place": "вул. П. Усенка, 6 — пошкоджено Дарницьке трамвайне депо, житловий комплекс",
+  "lat": 50.44389,
+  "lon": 30.63339,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://www.village.com.ua/village/city/city-news/369797-obstril-rf-poshkodiv-darnitske-tramvayne-depo-yak-kursue-gromadskiy-transport",
+   "https://vechirniy.kyiv.ua/news/121484/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 176"
+ },
+ {
+  "date": "2025-12-27",
+  "weapon": "missile",
+  "outcome": "unknown",
+  "district": "Дніпровський",
+  "place": "оз. Тельбин — падіння ракети",
+  "lat": 50.42475,
+  "lon": 30.61039,
+  "geo_precision": "neighborhood",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://vechirniy.kyiv.ua/news/121603/",
+   "https://www.obozrevatel.com/ukr/zhizn-stolitsyi/u-kievi-pislya-rosijskoi-ataki-lyudi-znahodyat-ulamki-shahediv-foto-ta-video.htm"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 177"
+ },
+ {
+  "date": "2025-12-27",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дніпровський",
+  "place": "пожежа на першому і другому поверхах 25-поверхового житлового будинку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/16173",
+   "https://t.me/VA_Kyiv/16180"
+  ],
+  "notes": "За повідомленням КМВА"
+ },
+ {
+  "date": "2025-12-27",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Оболонський",
+  "place": "Оболонський р-н",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://vechirniy.kyiv.ua/news/121456/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 178"
+ },
+ {
+  "date": "2025-12-27",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Солом'янський",
+  "place": "вул. Ніжинська, 29-Д — пошкоджено гуртожиток № 11 КАІ",
+  "lat": 50.43794,
+  "lon": 30.44,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1199886-gurtozitok-kiivskogo-aviacijnogo-institutu-zaznav-uskodzen-pid-cas-ataki-rf/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 179"
+ },
+ {
+  "date": "2025-12-27",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "вул. Зоологічна, 6-В — пошкоджено 10-поверховий житловий будинок",
+  "lat": 50.4595,
+  "lon": 30.46547,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://nv.ua/ukr/kyiv/obstril-kiyeva-27-grudnya-z-yavilisya-foto-zruynovanih-budinkiv-ta-pozhezh-novini-kiyeva-50571569.html"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 181"
+ },
+ {
+  "date": "2025-12-27",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "вул. О. Теліги, 7 — руйнування покрівлі житлової 5-поверхівки",
+  "lat": 50.46811,
+  "lon": 30.44639,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://suspilne.media/kyiv/1199754-zneslo-dah-i-zniseno-kvartiru-naslidki-vlucanna-drona-rf-u-patipoverhivku-u-sevcenkivskomu-rajoni-kieva/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 182"
+ },
+ {
+  "date": "2025-12-27",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "просп. Берестейський, 10 — пошкоджено адмінбудівлю МОН України",
+  "lat": 50.44917,
+  "lon": 30.48558,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": null,
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0_%282025%29",
+   "https://vechirniy.kyiv.ua/news/121481/"
+  ],
+  "notes": "Вікіпедія «Обстріли Києва (2025)», рядок 180"
+ }
+]
