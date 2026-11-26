@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Обстріли Києва 2022–2026</title>
+  <meta name="description" content="Теплова карта публічно відомих влучань і падінь уламків ракет та дронів у Києві з 24.02.2022 та порівняння районів.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <main class="map-wrap">
+      <div id="map" aria-label="Карта Києва"></div>
+
+      <div id="legend" class="legend" hidden>
+        <div class="legend-block" id="legend-heat">
+          <div class="legend-title">Щільність випадків</div>
+          <div class="legend-ramp legend-ramp-heat"></div>
+          <div class="legend-scale"><span>менше</span><span>більше</span></div>
+        </div>
+        <div class="legend-block" id="legend-districts">
+          <div class="legend-title" id="legend-districts-title">Райони</div>
+          <div class="legend-ramp legend-ramp-choro"></div>
+          <div class="legend-scale"><span>0</span><span id="legend-districts-max">—</span></div>
+        </div>
+        <div class="legend-block" id="legend-points">
+          <div class="legend-title">Точки (масштаб ≥ 14)</div>
+          <div class="legend-items">
+            <span><i class="dot dot-missile"></i>ракета</span>
+            <span><i class="dot dot-drone"></i>дрон</span>
+            <span><i class="dot dot-other"></i>змішано / невідомо</span>
+          </div>
+          <div class="legend-items">
+            <span><i class="dot dot-ring-hit"></i>влучання</span>
+            <span><i class="dot dot-ring-debris"></i>уламки</span>
+          </div>
+        </div>
+      </div>
+
+      <div id="key-card" class="key-card-backdrop" hidden>
+        <section class="key-card" role="dialog" aria-labelledby="key-card-title">
+          <h2 id="key-card-title">Потрібен ключ Google Maps</h2>
+          <p id="key-card-reason" class="key-card-reason" hidden></p>
+          <p>Карта використовує Google Maps JavaScript API. Для неї потрібен власний <b>API-ключ</b> — безкоштовний рядок, який Google видає у Cloud Console. Ключ зберігається лише у вашому локальному файлі <code>src/config.js</code> і нікуди не публікується.</p>
+          <ol>
+            <li>Відкрийте <a href="https://console.cloud.google.com/" target="_blank" rel="noopener">Google Cloud Console</a> і створіть (або оберіть) проєкт.</li>
+            <li>У розділі «APIs &amp; Services → Library» увімкніть <b>Maps JavaScript API</b>.</li>
+            <li>«APIs &amp; Services → Credentials» → <b>Create credentials → API key</b>.</li>
+            <li>Обмежте ключ: «Application restrictions → Websites (HTTP referrers)», додайте <code>http://localhost:8000/*</code>; у «API restrictions» залиште лише Maps JavaScript API.</li>
+            <li>Скопіюйте <code>src/config.example.js</code> у <code>src/config.js</code> і вставте ключ:<br><code>window.GMAPS_KEY = "ваш_ключ";</code></li>
+            <li>Оновіть цю сторінку.</li>
+          </ol>
+          <p class="key-card-alt">Без ключа: завантажте <a href="../data/kyiv_strikes.kml" download>kyiv_strikes.kml</a> і відкрийте його в Google My Maps (імпорт шару) або Google Earth. Фільтри й рейтинг районів у панелі працюють і без карти.</p>
+        </section>
+      </div>
+    </main>
+
+    <aside id="panel" class="panel" aria-label="Фільтри та рейтинг районів">
+      <header class="panel-head">
+        <button id="sheet-toggle" class="sheet-toggle" type="button" aria-expanded="false" aria-controls="panel-body">
+          <span class="sheet-handle" aria-hidden="true"></span>
+          <span class="visually-hidden">Показати або сховати панель</span>
+        </button>
+        <h1>Обстріли Києва 2022–2026</h1>
+        <p id="summary" class="summary">Завантаження даних…</p>
+      </header>
+
+      <div id="panel-body" class="panel-body">
+        <section class="block">
+          <h2 class="block-title">Метрика районів</h2>
+          <div class="segmented" role="radiogroup" aria-label="Метрика">
+            <label><input type="radio" name="metric" value="count" checked><span>кількість</span></label>
+            <label><input type="radio" name="metric" value="per_km2"><span>на км²</span></label>
+            <label><input type="radio" name="metric" value="per_100k"><span>на 100 тис.</span></label>
+          </div>
+        </section>
+
+        <section class="block">
+          <h2 class="block-title">Роки</h2>
+          <div class="chips" id="filter-years">
+            <label class="chip"><input type="checkbox" value="2022" checked><span>2022</span></label>
+            <label class="chip"><input type="checkbox" value="2023" checked><span>2023</span></label>
+            <label class="chip"><input type="checkbox" value="2024" checked><span>2024</span></label>
+            <label class="chip"><input type="checkbox" value="2025" checked><span>2025</span></label>
+            <label class="chip"><input type="checkbox" value="2026" checked><span>2026</span></label>
+          </div>
+        </section>
+
+        <section class="block">
+          <h2 class="block-title">Зброя</h2>
+          <div class="chips" id="filter-weapons">
+            <label class="chip"><input type="checkbox" value="missile" checked><span>ракети</span></label>
+            <label class="chip"><input type="checkbox" value="drone" checked><span>дрони</span></label>
+            <label class="chip"><input type="checkbox" value="other" checked><span>змішано / невідомо</span></label>
+          </div>
+        </section>
+
+        <section class="block">
+          <h2 class="block-title">Наслідок</h2>
+          <div class="chips" id="filter-outcomes">
+            <label class="chip"><input type="checkbox" value="hit" checked><span>влучання</span></label>
+            <label class="chip"><input type="checkbox" value="debris" checked><span>уламки</span></label>
+          </div>
+        </section>
+
+        <section class="block">
+          <h2 class="block-title">Шари</h2>
+          <div class="chips" id="layer-toggles">
+            <label class="chip"><input type="checkbox" value="heat" checked><span>тепло</span></label>
+            <label class="chip"><input type="checkbox" value="districts" checked><span>райони</span></label>
+            <label class="chip"><input type="checkbox" value="points" checked><span>точки</span></label>
+          </div>
+          <p class="hint">Точки з'являються при наближенні (масштаб ≥ 14).</p>
+        </section>
+
+        <section class="block">
+          <h2 class="block-title" id="ranking-title">Райони: від найменш до найбільш ураженого</h2>
+          <ol id="ranking" class="ranking"></ol>
+          <p id="ranking-note" class="hint" hidden></p>
+        </section>
+
+        <details class="block method">
+          <summary>Методика та обмеження</summary>
+          <p>Дані зібрано лише з публічних повідомлень (КМВА, ДСНС, міська влада, великі медіа). Кожен запис — одна локація з посиланням на джерело.</p>
+          <p>Влада часто не називає місць влучань, особливо енергетичних і військових об'єктів, тому багато випадків мають лише район або не мають координат. Такі записи не потрапляють на теплову карту й точки, але враховуються в статистиці району, якщо район відомий.</p>
+          <p>Удари здебільшого цілять в енергетику та інфраструктуру, а уламки збитих ракет і дронів падають будь-де. Тому рейтинг — це <b>відносне порівняння</b> районів за відомими випадками, а <b>не гарантія безпеки</b> жодного місця.</p>
+          <p><b>На км²</b> — кількість випадків, поділена на площу району: показує, наскільки щільно «лягають» удари на території. Великі райони з лісами й промзонами виглядають «тихішими». <b>На 100 тис. мешканців</b> — кількість випадків на довоєнне населення (оцінка на 01.01.2022): показує ризик у розрахунку на людину, але не враховує переміщення людей після 2022 року.</p>
+          <p>Усі фільтри перераховують карту та рейтинг у браузері.</p>
+          <p><a href="../data/kyiv_strikes.kml" download>Завантажити KML</a> для Google My Maps або Google Earth.</p>
+        </details>
+      </div>
+    </aside>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="https://unpkg.com/deck.gl@9.1.15/dist.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
