@@ -1,0 +1,293 @@
+{
+ "generated": "2026-11-26T12:49:09+00:00",
+ "period": {
+  "from": "2022-02-24",
+  "to": "2026-11-26"
+ },
+ "incident_count": 4,
+ "unassigned_count": 0,
+ "incidents": [
+  {
+   "id": "2023-05-16-1aef04",
+   "date": "2023-05-16",
+   "weapon": "missile",
+   "outcome": "hit",
+   "district": "Шевченківський",
+   "place": "TEST: вул. Тестова, 1",
+   "geo_precision": "address",
+   "sources": [
+    "https://example.org/test-sample/1"
+   ],
+   "lat": 50.4501,
+   "lon": 30.493,
+   "killed": 0,
+   "injured": 2,
+   "notes": "TEST SAMPLE"
+  },
+  {
+   "id": "2024-01-02-3cfea8",
+   "date": "2024-01-02",
+   "weapon": "drone",
+   "outcome": "debris",
+   "district": "Оболонський",
+   "place": "TEST: просп. Пробний, 5 (район не вказано, лише координати)",
+   "geo_precision": "address",
+   "sources": [
+    "https://example.org/test-sample/2"
+   ],
+   "lat": 50.51,
+   "lon": 30.498,
+   "killed": null,
+   "injured": null,
+   "notes": "TEST SAMPLE"
+  },
+  {
+   "id": "2025-04-24-9c905f",
+   "date": "2025-04-24",
+   "weapon": "drone",
+   "outcome": "hit",
+   "district": "Дарницький",
+   "place": "TEST: вул. Дублікатна, 10",
+   "geo_precision": "address",
+   "sources": [
+    "https://example.org/test-sample/3a",
+    "https://example.org/test-sample/3b"
+   ],
+   "lat": 50.425,
+   "lon": 30.65,
+   "killed": 2,
+   "injured": 3,
+   "notes": "TEST SAMPLE; TEST SAMPLE (duplicate of previous)",
+   "merged_from": 2
+  },
+  {
+   "id": "2026-02-10-67cf03",
+   "date": "2026-02-10",
+   "weapon": "missile",
+   "outcome": "debris",
+   "district": "Голосіївський",
+   "place": "TEST: житловий масив Пробний",
+   "geo_precision": "neighborhood",
+   "sources": [
+    "https://example.org/test-sample/4"
+   ],
+   "lat": 50.39,
+   "lon": 30.49,
+   "killed": 0,
+   "injured": 0,
+   "notes": "TEST SAMPLE"
+  }
+ ],
+ "district_stats": [
+  {
+   "name": "Голосіївський",
+   "count": 1,
+   "hits": 0,
+   "debris": 1,
+   "killed": 0,
+   "injured": 0,
+   "area_km2": 156.2,
+   "population": 253272,
+   "per_km2": 0.0064,
+   "per_100k": 0.395,
+   "by_year": {
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 0,
+    "2026": 1
+   },
+   "safety_score": 8.0,
+   "safety_rank": 8
+  },
+  {
+   "name": "Дарницький",
+   "count": 1,
+   "hits": 1,
+   "debris": 0,
+   "killed": 2,
+   "injured": 3,
+   "area_km2": 127.1,
+   "population": 347684,
+   "per_km2": 0.0079,
+   "per_100k": 0.288,
+   "by_year": {
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 1,
+    "2026": 0
+   },
+   "safety_score": 7.5,
+   "safety_rank": 7
+  },
+  {
+   "name": "Деснянський",
+   "count": 0,
+   "hits": 0,
+   "debris": 0,
+   "killed": 0,
+   "injured": 0,
+   "area_km2": 139.3,
+   "population": 365193,
+   "per_km2": 0.0,
+   "per_100k": 0.0,
+   "by_year": {
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 0,
+    "2026": 0
+   },
+   "safety_score": 3.5,
+   "safety_rank": 1
+  },
+  {
+   "name": "Дніпровський",
+   "count": 0,
+   "hits": 0,
+   "debris": 0,
+   "killed": 0,
+   "injured": 0,
+   "area_km2": 68.5,
+   "population": 356368,
+   "per_km2": 0.0,
+   "per_100k": 0.0,
+   "by_year": {
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 0,
+    "2026": 0
+   },
+   "safety_score": 3.5,
+   "safety_rank": 2
+  },
+  {
+   "name": "Оболонський",
+   "count": 1,
+   "hits": 0,
+   "debris": 1,
+   "killed": 0,
+   "injured": 0,
+   "area_km2": 110.8,
+   "population": 316242,
+   "per_km2": 0.009,
+   "per_100k": 0.316,
+   "by_year": {
+    "2022": 0,
+    "2023": 0,
+    "2024": 1,
+    "2025": 0,
+    "2026": 0
+   },
+   "safety_score": 8.5,
+   "safety_rank": 9
+  },
+  {
+   "name": "Печерський",
+   "count": 0,
+   "hits": 0,
+   "debris": 0,
+   "killed": 0,
+   "injured": 0,
+   "area_km2": 19.7,
+   "population": 165348,
+   "per_km2": 0.0,
+   "per_100k": 0.0,
+   "by_year": {
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 0,
+    "2026": 0
+   },
+   "safety_score": 3.5,
+   "safety_rank": 3
+  },
+  {
+   "name": "Подільський",
+   "count": 0,
+   "hits": 0,
+   "debris": 0,
+   "killed": 0,
+   "injured": 0,
+   "area_km2": 34.5,
+   "population": 210347,
+   "per_km2": 0.0,
+   "per_100k": 0.0,
+   "by_year": {
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 0,
+    "2026": 0
+   },
+   "safety_score": 3.5,
+   "safety_rank": 4
+  },
+  {
+   "name": "Святошинський",
+   "count": 0,
+   "hits": 0,
+   "debris": 0,
+   "killed": 0,
+   "injured": 0,
+   "area_km2": 100.5,
+   "population": 340580,
+   "per_km2": 0.0,
+   "per_100k": 0.0,
+   "by_year": {
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 0,
+    "2026": 0
+   },
+   "safety_score": 3.5,
+   "safety_rank": 5
+  },
+  {
+   "name": "Солом'янський",
+   "count": 0,
+   "hits": 0,
+   "debris": 0,
+   "killed": 0,
+   "injured": 0,
+   "area_km2": 40.5,
+   "population": 386647,
+   "per_km2": 0.0,
+   "per_100k": 0.0,
+   "by_year": {
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 0,
+    "2026": 0
+   },
+   "safety_score": 3.5,
+   "safety_rank": 6
+  },
+  {
+   "name": "Шевченківський",
+   "count": 1,
+   "hits": 1,
+   "debris": 0,
+   "killed": 0,
+   "injured": 2,
+   "area_km2": 26.1,
+   "population": 210620,
+   "per_km2": 0.0383,
+   "per_100k": 0.475,
+   "by_year": {
+    "2022": 0,
+    "2023": 1,
+    "2024": 0,
+    "2025": 0,
+    "2026": 0
+   },
+   "safety_score": 10.0,
+   "safety_rank": 10
+  }
+ ]
+}

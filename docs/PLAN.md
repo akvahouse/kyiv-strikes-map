@@ -2,7 +2,7 @@
 
 Статус: [ ] не почато, [~] в роботі, [x] прийнято.
 
-1. [ ] **Scaffold і межі районів** — Medium. Залежності: —.
+1. [x] **Scaffold і межі районів** — Medium. Залежності: —.
    Структура за SPEC, `data/geo/kyiv_districts.geojson` (10 районів Києва, з OSM/Overpass або відкритого репозиторію, властивість `name` = українська назва як у SPEC), `data/districts.json` (площа, населення з джерелом), `scripts/build_data.py` (валідація схеми raw, дедуплікація, присвоєння району за point-in-polygon якщо district=null але є координати, статистика, KML-експорт), `data/raw/sample.json` з 5 тестовими записами. Перевірка: `python scripts/build_data.py` створює `data/incidents.json`.
 
 2. [ ] **Дослідження 2022–2023** — Careful. Залежності: 1. → `data/raw/2022_2023.json`.

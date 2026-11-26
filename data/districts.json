@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Голосіївський",
+    "area_km2": 156.2,
+    "area_official_km2": 156,
+    "population": 253272,
+    "area_source": "area_km2: площа полігона з data/geo/kyiv_districts.geojson (OSM), сферична формула; area_official_km2: довідник КМДА / Вікіпедія «Райони Києва»",
+    "pop_source": "Оцінка наявного населення на 01.01.2022 (довоєнна), Головне управління статистики у м. Києві; районні цифри за https://kyivtime.co.ua/karta-rayoniv-kyieva-istoriia-mistsevostey-ta-nazv-rayoniv/ — сума 10 районів = 2 952 301, що збігається з офіційною оцінкою по місту на 01.01.2022 (Держстат: https://index.minfin.com.ua/ua/reference/people/kiev/)"
+  },
+  {
+    "name": "Дарницький",
+    "area_km2": 127.1,
+    "area_official_km2": 134,
+    "population": 347684,
+    "area_source": "area_km2: площа полігона з data/geo/kyiv_districts.geojson (OSM), сферична формула; area_official_km2: довідник КМДА / Вікіпедія «Райони Києва»",
+    "pop_source": "Оцінка наявного населення на 01.01.2022 (довоєнна), Головне управління статистики у м. Києві; районні цифри за https://kyivtime.co.ua/karta-rayoniv-kyieva-istoriia-mistsevostey-ta-nazv-rayoniv/ — сума 10 районів = 2 952 301, що збігається з офіційною оцінкою по місту на 01.01.2022 (Держстат: https://index.minfin.com.ua/ua/reference/people/kiev/)"
+  },
+  {
+    "name": "Деснянський",
+    "area_km2": 139.3,
+    "area_official_km2": 148,
+    "population": 365193,
+    "area_source": "area_km2: площа полігона з data/geo/kyiv_districts.geojson (OSM), сферична формула; area_official_km2: довідник КМДА / Вікіпедія «Райони Києва»",
+    "pop_source": "Оцінка наявного населення на 01.01.2022 (довоєнна), Головне управління статистики у м. Києві; районні цифри за https://kyivtime.co.ua/karta-rayoniv-kyieva-istoriia-mistsevostey-ta-nazv-rayoniv/ — сума 10 районів = 2 952 301, що збігається з офіційною оцінкою по місту на 01.01.2022 (Держстат: https://index.minfin.com.ua/ua/reference/people/kiev/)"
+  },
+  {
+    "name": "Дніпровський",
+    "area_km2": 68.5,
+    "area_official_km2": 67,
+    "population": 356368,
+    "area_source": "area_km2: площа полігона з data/geo/kyiv_districts.geojson (OSM), сферична формула; area_official_km2: довідник КМДА / Вікіпедія «Райони Києва»",
+    "pop_source": "Оцінка наявного населення на 01.01.2022 (довоєнна), Головне управління статистики у м. Києві; районні цифри за https://kyivtime.co.ua/karta-rayoniv-kyieva-istoriia-mistsevostey-ta-nazv-rayoniv/ — сума 10 районів = 2 952 301, що збігається з офіційною оцінкою по місту на 01.01.2022 (Держстат: https://index.minfin.com.ua/ua/reference/people/kiev/)"
+  },
+  {
+    "name": "Оболонський",
+    "area_km2": 110.8,
+    "area_official_km2": 110,
+    "population": 316242,
+    "area_source": "area_km2: площа полігона з data/geo/kyiv_districts.geojson (OSM), сферична формула; area_official_km2: довідник КМДА / Вікіпедія «Райони Києва»",
+    "pop_source": "Оцінка наявного населення на 01.01.2022 (довоєнна), Головне управління статистики у м. Києві; районні цифри за https://kyivtime.co.ua/karta-rayoniv-kyieva-istoriia-mistsevostey-ta-nazv-rayoniv/ — сума 10 районів = 2 952 301, що збігається з офіційною оцінкою по місту на 01.01.2022 (Держстат: https://index.minfin.com.ua/ua/reference/people/kiev/)"
+  },
+  {
+    "name": "Печерський",
+    "area_km2": 19.7,
+    "area_official_km2": 27,
+    "population": 165348,
+    "area_source": "area_km2: площа полігона з data/geo/kyiv_districts.geojson (OSM), сферична формула; area_official_km2: довідник КМДА / Вікіпедія «Райони Києва»",
+    "pop_source": "Оцінка наявного населення на 01.01.2022 (довоєнна), Головне управління статистики у м. Києві; районні цифри за https://kyivtime.co.ua/karta-rayoniv-kyieva-istoriia-mistsevostey-ta-nazv-rayoniv/ — сума 10 районів = 2 952 301, що збігається з офіційною оцінкою по місту на 01.01.2022 (Держстат: https://index.minfin.com.ua/ua/reference/people/kiev/)"
+  },
+  {
+    "name": "Подільський",
+    "area_km2": 34.5,
+    "area_official_km2": 34,
+    "population": 210347,
+    "area_source": "area_km2: площа полігона з data/geo/kyiv_districts.geojson (OSM), сферична формула; area_official_km2: довідник КМДА / Вікіпедія «Райони Києва»",
+    "pop_source": "Оцінка наявного населення на 01.01.2022 (довоєнна), Головне управління статистики у м. Києві; районні цифри за https://kyivtime.co.ua/karta-rayoniv-kyieva-istoriia-mistsevostey-ta-nazv-rayoniv/ — сума 10 районів = 2 952 301, що збігається з офіційною оцінкою по місту на 01.01.2022 (Держстат: https://index.minfin.com.ua/ua/reference/people/kiev/)"
+  },
+  {
+    "name": "Святошинський",
+    "area_km2": 100.5,
+    "area_official_km2": 110,
+    "population": 340580,
+    "area_source": "area_km2: площа полігона з data/geo/kyiv_districts.geojson (OSM), сферична формула; area_official_km2: довідник КМДА / Вікіпедія «Райони Києва»",
+    "pop_source": "Оцінка наявного населення на 01.01.2022 (довоєнна), Головне управління статистики у м. Києві; районні цифри за https://kyivtime.co.ua/karta-rayoniv-kyieva-istoriia-mistsevostey-ta-nazv-rayoniv/ — сума 10 районів = 2 952 301, що збігається з офіційною оцінкою по місту на 01.01.2022 (Держстат: https://index.minfin.com.ua/ua/reference/people/kiev/)"
+  },
+  {
+    "name": "Солом'янський",
+    "area_km2": 40.5,
+    "area_official_km2": 40,
+    "population": 386647,
+    "area_source": "area_km2: площа полігона з data/geo/kyiv_districts.geojson (OSM), сферична формула; area_official_km2: довідник КМДА / Вікіпедія «Райони Києва»",
+    "pop_source": "Оцінка наявного населення на 01.01.2022 (довоєнна), Головне управління статистики у м. Києві; районні цифри за https://kyivtime.co.ua/karta-rayoniv-kyieva-istoriia-mistsevostey-ta-nazv-rayoniv/ — сума 10 районів = 2 952 301, що збігається з офіційною оцінкою по місту на 01.01.2022 (Держстат: https://index.minfin.com.ua/ua/reference/people/kiev/)"
+  },
+  {
+    "name": "Шевченківський",
+    "area_km2": 26.1,
+    "area_official_km2": 26.6,
+    "population": 210620,
+    "area_source": "area_km2: площа полігона з data/geo/kyiv_districts.geojson (OSM), сферична формула; area_official_km2: довідник КМДА / Вікіпедія «Райони Києва»",
+    "pop_source": "Оцінка наявного населення на 01.01.2022 (довоєнна), Головне управління статистики у м. Києві; районні цифри за https://kyivtime.co.ua/karta-rayoniv-kyieva-istoriia-mistsevostey-ta-nazv-rayoniv/ — сума 10 районів = 2 952 301, що збігається з офіційною оцінкою по місту на 01.01.2022 (Держстат: https://index.minfin.com.ua/ua/reference/people/kiev/)"
+  }
+]

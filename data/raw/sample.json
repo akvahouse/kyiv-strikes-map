@@ -1,0 +1,62 @@
+[
+  {
+    "date": "2023-05-16",
+    "weapon": "missile",
+    "outcome": "hit",
+    "district": "Шевченківський",
+    "place": "TEST: вул. Тестова, 1",
+    "lat": 50.4501, "lon": 30.4930,
+    "geo_precision": "address",
+    "killed": 0, "injured": 2,
+    "sources": ["https://example.org/test-sample/1"],
+    "notes": "TEST SAMPLE"
+  },
+  {
+    "date": "2024-01-02",
+    "weapon": "drone",
+    "outcome": "debris",
+    "district": null,
+    "place": "TEST: просп. Пробний, 5 (район не вказано, лише координати)",
+    "lat": 50.5100, "lon": 30.4980,
+    "geo_precision": "address",
+    "killed": null, "injured": null,
+    "sources": ["https://example.org/test-sample/2"],
+    "notes": "TEST SAMPLE"
+  },
+  {
+    "date": "2025-04-24",
+    "weapon": "drone",
+    "outcome": "hit",
+    "district": "Дарницький",
+    "place": "TEST: вул. Дублікатна, 10",
+    "lat": 50.4250, "lon": 30.6500,
+    "geo_precision": "address",
+    "killed": 1, "injured": 3,
+    "sources": ["https://example.org/test-sample/3a"],
+    "notes": "TEST SAMPLE"
+  },
+  {
+    "date": "2025-04-24",
+    "weapon": "drone",
+    "outcome": "hit",
+    "district": "Дарницький",
+    "place": "TEST вулиця Дублікатна 10",
+    "lat": 50.4262, "lon": 30.6505,
+    "geo_precision": "neighborhood",
+    "killed": 2, "injured": 1,
+    "sources": ["https://example.org/test-sample/3b"],
+    "notes": "TEST SAMPLE (duplicate of previous)"
+  },
+  {
+    "date": "2026-02-10",
+    "weapon": "missile",
+    "outcome": "debris",
+    "district": "Голосіївський",
+    "place": "TEST: житловий масив Пробний",
+    "lat": 50.3900, "lon": 30.4900,
+    "geo_precision": "neighborhood",
+    "killed": 0, "injured": 0,
+    "sources": ["https://example.org/test-sample/4"],
+    "notes": "TEST SAMPLE"
+  }
+]

@@ -3,9 +3,12 @@
 - docs/SPEC.md — goals, data schema, methodology, UI spec
 - docs/PLAN.md — task list and status
 - data/raw/ — per-period researched incidents (input to build_data.py)
+- data/raw/sample.json — 5 fake TEST SAMPLE records (remove in task 7)
 - data/geo/kyiv_districts.geojson — 10 district boundaries
 - data/districts.json — district area/population
 - data/incidents.json — generated merged dataset + stats (do not edit by hand)
-- scripts/build_data.py — validate, dedupe, assign districts, compute stats
+- scripts/build_data.py — validate, dedupe, assign districts, compute stats, write incidents.json + KML
+- scripts/fetch_districts.py — re-download district boundaries from OSM Overpass → kyiv_districts.geojson
 - src/ — the map page (index.html, app.js, style.css, config.example.js; config.js holds the key, gitignored)
 - data/kyiv_strikes.kml — generated KML for Google My Maps / Earth
+- data/kml/ — generated per-year KML files (only when a year has >2000 points)
