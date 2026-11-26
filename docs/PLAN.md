@@ -3,7 +3,7 @@
 Статус: [ ] не почато, [~] в роботі, [x] прийнято.
 
 1. [ ] **Scaffold і межі районів** — Medium. Залежності: —.
-   Структура за SPEC, `data/geo/kyiv_districts.geojson` (10 районів Києва, з OSM/Overpass або відкритого репозиторію, властивість `name` = українська назва як у SPEC), `data/districts.json` (площа, населення з джерелом), `scripts/build_data.py` (валідація схеми raw, дедуплікація, присвоєння району за point-in-polygon якщо district=null але є координати, статистика), `data/raw/sample.json` з 5 тестовими записами. Перевірка: `python scripts/build_data.py` створює `data/incidents.json`.
+   Структура за SPEC, `data/geo/kyiv_districts.geojson` (10 районів Києва, з OSM/Overpass або відкритого репозиторію, властивість `name` = українська назва як у SPEC), `data/districts.json` (площа, населення з джерелом), `scripts/build_data.py` (валідація схеми raw, дедуплікація, присвоєння району за point-in-polygon якщо district=null але є координати, статистика, KML-експорт), `data/raw/sample.json` з 5 тестовими записами. Перевірка: `python scripts/build_data.py` створює `data/incidents.json`.
 
 2. [ ] **Дослідження 2022–2023** — Careful. Залежності: 1. → `data/raw/2022_2023.json`.
 3. [ ] **Дослідження 2024** — Careful. Залежності: 1. → `data/raw/2024.json`.
@@ -11,6 +11,6 @@
 5. [ ] **Дослідження 2026** — Careful. Залежності: 1. → `data/raw/2026.json`.
    Для 2–5: веб-пошук по кожній атаці на Київ у періоді (КМВА/Ткаченко, Кличко, ДСНС, Суспільне, Укрправда, Київ Вечірній, Вікіпедія «Список ракетних ударів по Києву»), один запис на локацію, джерело обов'язкове. Перевірка: build_data.py валідує файл.
 
-6. [ ] **Карта (UI)** — Medium. Залежності: 1. `src/index.html`, `app.js`, `style.css` за розділом UI у SPEC; працює на sample-даних.
+6. [ ] **Карта (UI)** — Medium. Залежності: 1. `src/index.html`, `app.js`, `style.css`, `config.example.js`: Google Maps + deck.gl за розділами Стек і UI у SPEC; працює на sample-даних; без ключа — інструкція.
 
 7. [ ] **Злиття і статистика** — Medium. Залежності: 2–5, 6. Прибрати sample, запустити build_data.py, вичистити дублікати/помилки районів, перевірити сторінку на повних даних.

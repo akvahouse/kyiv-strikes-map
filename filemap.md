@@ -7,4 +7,5 @@
 - data/districts.json — district area/population
 - data/incidents.json — generated merged dataset + stats (do not edit by hand)
 - scripts/build_data.py — validate, dedupe, assign districts, compute stats
-- src/ — the map page (index.html, app.js, style.css)
+- src/ — the map page (index.html, app.js, style.css, config.example.js; config.js holds the key, gitignored)
+- data/kyiv_strikes.kml — generated KML for Google My Maps / Earth
