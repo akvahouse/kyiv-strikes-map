@@ -1,0 +1,1975 @@
+[
+ {
+  "date": "2024-01-02",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Солом'янський",
+  "place": "багатоповерхівка на вул. Мокра, 7 (Солом'янка); пожежа у двох багатоповерхових будинках",
+  "lat": 50.43137,
+  "lon": 30.48847,
+  "geo_precision": "address",
+  "killed": 4,
+  "injured": 43,
+  "sources": [
+   "https://lb.ua/society/2024/01/02/591764_kiievi_pid_chas_raketnoi_ataki_ie.html",
+   "https://t.me/VA_Kyiv/4104",
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0"
+  ],
+  "notes": "Уламки ракет; КМВА на 12:40: 2 загиблих, 43 постраждалих у Солом'янському р-ні (два будинки); пізніше загиблих 4 (Вікіпедія, з померлим у лікарні)"
+ },
+ {
+  "date": "2024-01-02",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Оболонський",
+  "place": "автосалони та ТРЦ «Baltic Sky», перетин вул. С. Скляренка та пров. Балтійського",
+  "lat": 50.49622,
+  "lon": 30.46517,
+  "geo_precision": "address",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/4088",
+   "https://t.me/VA_Kyiv/4104",
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0"
+  ],
+  "notes": "Загоряння на території двох автосалонів; повністю згоріло 29 авто, ще 5 пошкоджено (КМВА; у звіті 12:58 віднесено до Подільського р-ну)"
+ },
+ {
+  "date": "2024-01-02",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Подільський",
+  "place": "Подільський р-н: ринок (пожежа 1000 м²), склади 2000 і 3000 м², газова труба, водогін, ~6 авто, часткове руйнування житлового будинку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/4088",
+   "https://lb.ua/society/2024/01/02/591764_kiievi_pid_chas_raketnoi_ataki_ie.html"
+  ],
+  "notes": "Адреси не оприлюднені"
+ },
+ {
+  "date": "2024-01-02",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Оболонський",
+  "place": "склад будматеріалів, вул. Сім'ї Кульженків (пожежа складських приміщень 250 м²)",
+  "lat": 50.50974,
+  "lon": 30.46877,
+  "geo_precision": "neighborhood",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/4088",
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0"
+  ],
+  "notes": "Вулиця за Вікіпедією; КМВА: падіння уламків на нежитлову забудову та склади з подальшим загорянням"
+ },
+ {
+  "date": "2024-01-02",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Оболонський",
+  "place": "Оболонський р-н: загоряння житлового будинку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/4088"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-01-02",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Печерський",
+  "place": "Печерський р-н: дах 25-поверхової нежитлової будівлі (недобудова), ще один багатоповерховий будинок і приватний будинок",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/4088",
+   "https://t.me/VA_Kyiv/4104"
+  ],
+  "notes": "Незначні займання у двох недобудовах"
+ },
+ {
+  "date": "2024-01-02",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Деснянський",
+  "place": "Деснянський р-н: загоряння на території житлової забудови (нічна атака БпЛА)",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/4067"
+  ],
+  "notes": "Близько 03:40, уламки Shahed"
+ },
+ {
+  "date": "2024-01-02",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Деснянський",
+  "place": "Деснянський р-н: загоряння будівлі супермаркету, пошкоджено оздоблення приватного будинку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/4088"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-01-02",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Дарницький",
+  "place": "Бортничі: 3-й пров. Дружби, 13 — храм ЄХБ «Вознесіння», приватні будинки, господарські споруди, авто",
+  "lat": 50.37867,
+  "lon": 30.69836,
+  "geo_precision": "neighborhood",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://vechirniy.kyiv.ua/news/93098/",
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0"
+  ],
+  "notes": "Адреса за Вікіпедією; джерело: мікрорайон Бортничі, постраждалих немає"
+ },
+ {
+  "date": "2024-01-02",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Дарницький",
+  "place": "вул. Автопаркова, 7 — складські та адміністративна будівлі, СТО, ~10 авто",
+  "lat": 50.39453,
+  "lon": 30.68403,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://vechirniy.kyiv.ua/news/93115/",
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0"
+  ],
+  "notes": "Адреса за Вікіпедією"
+ },
+ {
+  "date": "2024-01-02",
+  "weapon": "missile",
+  "outcome": "hit",
+  "district": "Шевченківський",
+  "place": "Бабин Яр — бойова частина ракети Х-47М2 «Кинджал» (знешкоджена саперами)",
+  "lat": 50.48006,
+  "lon": 30.45494,
+  "geo_precision": "neighborhood",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://suspilne.media/655236-u-kievi-saperi-zneskodili-bojovu-castinu-rosijskoi-giperzvukovoi-raketi-kindzal/",
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0"
+  ],
+  "notes": "Місце за Вікіпедією; КМВА: у Шевченківському р-ні падіння решток на відкриту територію"
+ },
+ {
+  "date": "2024-01-02",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Святошинський",
+  "place": "Святошинський р-н: падіння уламків на нежитлову забудову",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/4088"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-01-23",
+  "weapon": "missile",
+  "outcome": "hit",
+  "district": "Солом'янський",
+  "place": "спорткомплекс «Локомотив», пров. Стадіонний, 10/2 (руйнування 2-поверхової будівлі, 300 м²)",
+  "lat": 50.438,
+  "lon": 30.48177,
+  "geo_precision": "address",
+  "killed": 1,
+  "injured": 8,
+  "sources": [
+   "https://suspilne.media/sport/667438-kiivskij-stadion-lokomotiv-zaznav-poskodzen-vnaslidok-rosijskogo-raketnogo-obstrilu/",
+   "https://t.me/VA_Kyiv/4295",
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0"
+  ],
+  "notes": "Один постраждалий помер у лікарні (Вікіпедія)"
+ },
+ {
+  "date": "2024-01-23",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Солом'янський",
+  "place": "Солом'янський р-н: вибуховою хвилею пошкоджено житловий будинок",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/4295"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-01-23",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Святошинський",
+  "place": "вул. Івана Дзюби, 6 — загоряння квартири у багатоповерхівці",
+  "lat": 50.42416,
+  "lon": 30.39145,
+  "geo_precision": "address",
+  "killed": null,
+  "injured": 1,
+  "sources": [
+   "https://war.obozrevatel.com/ukr/u-kievi-progrimili-vibuhi-pratsyuyut-sili-ppo.htm",
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0"
+  ],
+  "notes": "Адреса за Вікіпедією"
+ },
+ {
+  "date": "2024-01-23",
+  "weapon": "missile",
+  "outcome": "hit",
+  "district": "Святошинський",
+  "place": "вул. Литвиненко-Вольгемут, 1-В — нездетонована бойова частина крилатої ракети, евакуація мешканців",
+  "lat": 50.42017,
+  "lon": 30.3783,
+  "geo_precision": "address",
+  "killed": null,
+  "injured": 3,
+  "sources": [
+   "https://t.me/VA_Kyiv/4294",
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0"
+  ],
+  "notes": "Адреса за Вікіпедією; КМВА: частина ракети в Святошинському р-ні"
+ },
+ {
+  "date": "2024-01-23",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Святошинський",
+  "place": "Святошинський р-н: 10 гаражів із займанням, горіли припарковані авто біля ДНЗ, пошкоджено нежитлову забудову",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/4295"
+  ],
+  "notes": "10 локацій у районі, адреси не оприлюднені"
+ },
+ {
+  "date": "2024-01-23",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Печерський",
+  "place": "Печерський р-н: нежитлова будівля з загорянням (150 м²), вікна у трьох житлових будинках",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/4295",
+   "https://war.obozrevatel.com/ukr/u-kievi-progrimili-vibuhi-pratsyuyut-sili-ppo.htm"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-01-23",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Шевченківський",
+  "place": "Шевченківський р-н: вибуховою хвилею пошкоджено вікна в житловому будинку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/4295"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-02-07",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Голосіївський",
+  "place": "18-поверховий житловий будинок, вул. Академіка Заболотного, 62 (пожежа 10–15 поверхів)",
+  "lat": 50.36385,
+  "lon": 30.46182,
+  "geo_precision": "address",
+  "killed": 6,
+  "injured": 32,
+  "sources": [
+   "https://suspilne.media/kyiv/678622-raketna-ataka-na-kiiv-postrazdali-ludi-poskodzena-infrastruktura/",
+   "https://t.me/VA_Kyiv/4539",
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0"
+  ],
+  "notes": "КМВА в день атаки: 4 загиблих; ще двоє померли згодом (Вікіпедія); 32 постраждалих у районі за Суспільним"
+ },
+ {
+  "date": "2024-02-07",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Голосіївський",
+  "place": "СТО/гаражі «Укрдорзв'язок», вул. Академіка Заболотного, 3 — пожежа 800 м², ~40 авто",
+  "lat": 50.36739,
+  "lon": 30.46489,
+  "geo_precision": "address",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/4539",
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0"
+  ],
+  "notes": "Адреса та координати за Вікіпедією"
+ },
+ {
+  "date": "2024-02-07",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Деснянський",
+  "place": "межа Дніпровського та Деснянського р-нів, вул. Гната Хоткевича — підземні ВВ-кабелі, трансформаторна підстанція",
+  "lat": 50.45656,
+  "lon": 30.63286,
+  "geo_precision": "neighborhood",
+  "killed": 0,
+  "injured": 2,
+  "sources": [
+   "https://t.me/VA_Kyiv/4539",
+   "https://vechirniy.kyiv.ua/news/94622/",
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0"
+  ],
+  "notes": "Вулиця та точка за Вікіпедією"
+ },
+ {
+  "date": "2024-03-21",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Шевченківський",
+  "place": "вул. Нагірна, 8/32 (будинок працівників «Укркабелю», загоряння квартири) та Свято-Миколаївський храм на Татарці",
+  "lat": 50.47458,
+  "lon": 30.4785,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": 7,
+  "sources": [
+   "https://vechirniy.kyiv.ua/news/96336/",
+   "https://t.me/VA_Kyiv/5158",
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0"
+  ],
+  "notes": "7 поранених у Шевченківському р-ні (КМВА); біля храму вирва від уламків балістичної ракети"
+ },
+ {
+  "date": "2024-03-21",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Шевченківський",
+  "place": "вул. Мрії (колишня Туполєва) — п'ятиповерхівка, уламок у квартирі, згоріли авто на парковці",
+  "lat": 50.47775,
+  "lon": 30.39584,
+  "geo_precision": "neighborhood",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://vechirniy.kyiv.ua/news/96344/",
+   "https://t.me/VA_Kyiv/5143",
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0"
+  ],
+  "notes": "Номер будинку не вказано (Вікіпедія: вул. Південна, 12-Г); Вечірній Київ відносить до Святошинського р-ну, ця ділянка вулиці — Шевченківський"
+ },
+ {
+  "date": "2024-03-21",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Святошинський",
+  "place": "вул. Академіка Доброхотова — уламки на 4-му поверсі 9-поверхівки, вирва у дворі, пошкоджені авто",
+  "lat": 50.46261,
+  "lon": 30.36709,
+  "geo_precision": "neighborhood",
+  "killed": 0,
+  "injured": 6,
+  "sources": [
+   "https://suspilne.media/kyiv/710452-v-odnomu-z-rajoniv-viavili-bojovu-castinu-raketi-u-kievi-likvidovuut-naslidki-ataki-rf/",
+   "https://t.me/VA_Kyiv/5143",
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0"
+  ],
+  "notes": "Вулиця за Вікіпедією"
+ },
+ {
+  "date": "2024-03-21",
+  "weapon": "missile",
+  "outcome": "hit",
+  "district": "Подільський",
+  "place": "склад «ROZETKA», вул. Кирилівська, 82",
+  "lat": 50.47659,
+  "lon": 30.49122,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://suspilne.media/710800-raketnij-obstril-kieva-rosiani-zrujnuvali-sklad-internet-magazinu-rozetka/",
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0"
+  ],
+  "notes": "Адреса за Вікіпедією; 99 працівників були в укритті"
+ },
+ {
+  "date": "2024-03-21",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Подільський",
+  "place": "Подільський р-н: загоряння трансформаторної підстанції (200 м²) і даху 2-поверхової нежитлової будівлі",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/5143"
+  ],
+  "notes": "Адреси не оприлюднені"
+ },
+ {
+  "date": "2024-03-21",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Шевченківський",
+  "place": "Шевченківський р-н: загоряння приватного житлового будинку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/5143"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-03-24",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Шевченківський",
+  "place": "Шевченківський р-н: пошкоджено фасад багатоповерхового житлового будинку (уламки в парковій зоні та житловій забудові)",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/5229"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-03-25",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Печерський",
+  "place": "Київська державна академія декоративно-прикладного мистецтва і дизайну ім. М. Бойчука, вул. М. Бойчука, 32",
+  "lat": 50.40904,
+  "lon": 30.5505,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": 10,
+  "sources": [
+   "https://suspilne.media/kyiv/713274-ludi-buli-v-50-metrah-vid-epicentru-vibuhu-akademia-bojcuka-postrazdala-cerez-raketnij-obstril-po-kievu/",
+   "https://t.me/VA_Kyiv/5312"
+  ],
+  "notes": "Ракети «Циркон»; руйнування ~100 м²"
+ },
+ {
+  "date": "2024-03-25",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Солом'янський",
+  "place": "Солом'янський р-н: пошкоджено два приватних будинки",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/5297"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-03-25",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Дарницький",
+  "place": "Дарницький р-н: приватна забудова — вікна приватного будинку, загоряння нежитлового приміщення",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/5297"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-05-31",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Голосіївський",
+  "place": "Голосіївський р-н: СТО, автомийка, складське приміщення, 6 авто (пожежа ~120 м²)",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/6150",
+   "https://t.me/VA_Kyiv/6151"
+  ],
+  "notes": "Іскандер-К за Повітряними силами; адреса не оприлюднена; ДТЕК повідомляв про зруйновану трансформаторну підстанцію в районі"
+ },
+ {
+  "date": "2024-06-30",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Оболонський",
+  "place": "14-поверховий житловий будинок, просп. В. Івасюка, 59-А (загоряння балконів, часткове руйнування на кількох поверхах)",
+  "lat": 50.52422,
+  "lon": 30.51324,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": 6,
+  "sources": [
+   "https://www.pravda.com.ua/news/2024/06/30/7463372/",
+   "https://t.me/VA_Kyiv/6600",
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0"
+  ],
+  "notes": "Адреса за Вікіпедією; джерела називають лише 14-поверхівку на Оболоні"
+ },
+ {
+  "date": "2024-07-08",
+  "weapon": "missile",
+  "outcome": "hit",
+  "district": "Шевченківський",
+  "place": "дитяча лікарня «Охматдит», вул. В. Чорновола, 28/1",
+  "lat": 50.45058,
+  "lon": 30.48186,
+  "geo_precision": "address",
+  "killed": 2,
+  "injured": 32,
+  "sources": [
+   "https://vechirniy.kyiv.ua/news/100327/",
+   "https://t.me/VA_Kyiv/6787",
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0"
+  ],
+  "notes": "Крилата ракета Х-101; КМВА 8.07: 10 постраждалих, Вікіпедія — 32"
+ },
+ {
+  "date": "2024-07-08",
+  "weapon": "missile",
+  "outcome": "hit",
+  "district": "Шевченківський",
+  "place": "житловий будинок, вул. В. Сальського, 19 (біля ст. м. «Сирець»), зруйновано під'їзд",
+  "lat": 50.47865,
+  "lon": 30.4366,
+  "geo_precision": "address",
+  "killed": 13,
+  "injured": 25,
+  "sources": [
+   "https://vechirniy.kyiv.ua/news/100359/",
+   "https://t.me/VA_Kyiv/6787",
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0"
+  ],
+  "notes": "Адреса за Вікіпедією; загиблі з урахуванням знайдених пізніше (Кличко 9.07: 12)"
+ },
+ {
+  "date": "2024-07-08",
+  "weapon": "missile",
+  "outcome": "hit",
+  "district": "Шевченківський",
+  "place": "район ст. м. «Лук'янівська»: БЦ «Лук'янівський», ДАХК «Артем», КБ «Луч», вул. Ю. Іллєнка, 2/10",
+  "lat": 50.46295,
+  "lon": 30.48255,
+  "geo_precision": "address",
+  "killed": 2,
+  "injured": 3,
+  "sources": [
+   "https://hmarochos.kiev.ua/2024/07/08/yak-vyglyadaye-rajon-metro-lukyanivskoyi-pislya-raketnogo-obstrilu-foto/",
+   "https://t.me/VA_Kyiv/6787",
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0"
+  ],
+  "notes": "КМВА: пошкоджено промисловий об'єкт, 2 загиблих, 3 постраждалих"
+ },
+ {
+  "date": "2024-07-08",
+  "weapon": "missile",
+  "outcome": "hit",
+  "district": "Солом'янський",
+  "place": "бізнес-парк «Домініон», вул. Ушинського, 40",
+  "lat": 50.42258,
+  "lon": 30.44046,
+  "geo_precision": "address",
+  "killed": 7,
+  "injured": 9,
+  "sources": [
+   "https://vechirniy.kyiv.ua/news/100326/",
+   "https://t.me/VA_Kyiv/6787",
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0"
+  ],
+  "notes": "Руйнування двох поверхів, 1500 м²"
+ },
+ {
+  "date": "2024-07-08",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Дніпровський",
+  "place": "медичний центр «Адоніс» / клініка «Ісіда» біля ст. м. «Лівобережна», вул. Р. Окіпної, 8-В",
+  "lat": 50.44892,
+  "lon": 30.58908,
+  "geo_precision": "address",
+  "killed": 9,
+  "injured": 5,
+  "sources": [
+   "https://suspilne.media/kyiv/785809-poskodzena-budivla-med-zakladu-e-zagibli-rf-zavdala-povtornogo-udaru-po-kievu/",
+   "https://t.me/VA_Kyiv/6787",
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0"
+  ],
+  "notes": "Повторний удар близько 13:10; адреса та точка за Вікіпедією"
+ },
+ {
+  "date": "2024-07-08",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Голосіївський",
+  "place": "пров. Л. Ященка — частково зруйнована 5-поверхівка, ДНЗ № 440, гаражі, 10 авто",
+  "lat": 50.39242,
+  "lon": 30.49473,
+  "geo_precision": "neighborhood",
+  "killed": 0,
+  "injured": 22,
+  "sources": [
+   "https://lb.ua/society/2024/07/10/623423_vigorili_vshchent_kvartiri_i.html",
+   "https://t.me/VA_Kyiv/6787",
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0"
+  ],
+  "notes": "Вулиця за Вікіпедією"
+ },
+ {
+  "date": "2024-07-08",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Дарницький",
+  "place": "Дарницький р-н: пошкоджено приватний будинок",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": 1,
+  "sources": [
+   "https://t.me/VA_Kyiv/6787"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-07-08",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Деснянський",
+  "place": "Деснянський р-н: пожежа у двоповерховому приватному будинку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/6787"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-07-08",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Святошинський",
+  "place": "Святошинський р-н: загоряння промислової будівлі (40 м²)",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/6787"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-07-08",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Святошинський",
+  "place": "Святошинський р-н: пошкоджено приватні будинки та будівлю фахового економічного коледжу",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": 5,
+  "sources": [
+   "https://t.me/VA_Kyiv/6787"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-08-26",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Голосіївський",
+  "place": "траса Київ–Обухів на межі Голосіївського р-ну — загорівся автомобіль",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 1,
+  "sources": [
+   "https://t.me/VA_Kyiv/7586"
+  ],
+  "notes": "Точне місце не вказано"
+ },
+ {
+  "date": "2024-08-27",
+  "weapon": "mixed",
+  "outcome": "debris",
+  "district": "Дніпровський",
+  "place": "Дніпровський р-н: лісопаркова зона — пожежа лісової підстилки до 50 м²",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/7607",
+   "https://t.me/VA_Kyiv/7610"
+  ],
+  "notes": "Комбінована ракетно-дронова атака"
+ },
+ {
+  "date": "2024-08-27",
+  "weapon": "mixed",
+  "outcome": "debris",
+  "district": "Деснянський",
+  "place": "Деснянський р-н: лісопаркова зона — займання лісової підстилки",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/7610"
+  ],
+  "notes": "Комбінована ракетно-дронова атака"
+ },
+ {
+  "date": "2024-08-29",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Голосіївський",
+  "place": "Голосіївський р-н: пошкоджено вікна та двері в багатоквартирному будинку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/7649",
+   "https://t.me/VA_Kyiv/7652"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-08-29",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Деснянський",
+  "place": "Деснянський р-н: приватне домогосподарство — пожежа в нежитловій будові",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/7650",
+   "https://t.me/VA_Kyiv/7652"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-09-02",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Голосіївський",
+  "place": "МАУП, вул. Фрометівська, 2 — часткова руйнація котельні та спортзалу, складські приміщення",
+  "lat": 50.4102,
+  "lon": 30.51127,
+  "geo_precision": "address",
+  "killed": null,
+  "injured": 3,
+  "sources": [
+   "https://suspilne.media/kyiv/826659-raketna-ataka-na-kiiv-so-vidomo-3/",
+   "https://vechirniy.kyiv.ua/news/102291/",
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0"
+  ],
+  "notes": "3 постраждалих — загальна кількість по місту (КМВА), Вікіпедія відносить їх до цієї адреси"
+ },
+ {
+  "date": "2024-09-02",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Святошинський",
+  "place": "Берестейський просп., 67 — нежитлова будівля та ісламський культурний центр",
+  "lat": 50.4562,
+  "lon": 30.40609,
+  "geo_precision": "address",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://suspilne.media/kyiv/826659-raketna-ataka-na-kiiv-so-vidomo-3/",
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0"
+  ],
+  "notes": "Адреса за Вікіпедією"
+ },
+ {
+  "date": "2024-09-02",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Святошинський",
+  "place": "ст. м. «Святошин» — пошкоджено вхід і скління, МАФи, загоряння 4 авто",
+  "lat": 50.45782,
+  "lon": 30.3908,
+  "geo_precision": "address",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://incident.obozrevatel.com/ukr/kiyany/crime/pobiti-vikna-u-mafah-ta-poshkodzhenij-vhid-u-metro-naslidki-rosijskoi-ataki-na-svyatoshino-v-kievi-foto-i-video.htm",
+   "https://t.me/VA_Kyiv/7774"
+  ],
+  "notes": "Авто могли горіти поруч, точне місце не вказано"
+ },
+ {
+  "date": "2024-09-02",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Шевченківський",
+  "place": "Шевченківський р-н: пожежа на території підприємства (~400 м²), вікна школи",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/7774",
+   "https://suspilne.media/kyiv/826659-raketna-ataka-na-kiiv-so-vidomo-3/"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-09-07",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Печерський",
+  "place": "Печерський р-н: уламки за чотирма адресами, загоряння на відкритій місцевості (50 м²)",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/7884",
+   "https://t.me/VA_Kyiv/7885"
+  ],
+  "notes": "Адреси не оприлюднені"
+ },
+ {
+  "date": "2024-09-26",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Печерський",
+  "place": "Печерський р-н: п'ятиповерхівка — розгерметизація газової труби, загоряння; ~20 авто; уламки на території дитсадка",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/8204",
+   "https://armyinform.com.ua/2024/09/26/povitryana-ataka-u-kyyevi-na-pechersku-goryt-budynok-poshkodzheno-gazopostachannya/"
+  ],
+  "notes": "Адреса не оприлюднена; дані про постраждалу дитину суперечливі"
+ },
+ {
+  "date": "2024-09-28",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Оболонський",
+  "place": "Оболонський р-н: пошкоджено нежитлове приміщення",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/8256"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-10-04",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Дарницький",
+  "place": "Дарницький р-н: 16-поверхівка — вибито балконні вікна та раму квартири на 8-му поверсі",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://suspilne.media/kyiv/850509-nicna-ataka-armii-rf-na-kiiv-ulamki-droniv-vpali-na-bagatopoverhivku-so-vidomo/"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-10-07",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Солом'янський",
+  "place": "Солом'янський р-н: уламки пошкодили покрівлю багатоповерхового житлового будинку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/8476",
+   "https://t.me/VA_Kyiv/8477"
+  ],
+  "notes": "Х-47М2 «Кинджал»; адреса не оприлюднена"
+ },
+ {
+  "date": "2024-10-07",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Солом'янський",
+  "place": "Солом'янський р-н: уламок упав на дах супермаркету",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/8476",
+   "https://t.me/VA_Kyiv/8477"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-10-07",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Голосіївський",
+  "place": "Голосіївський р-н: уламок пошкодив дах автомобіля",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/8476"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-10-17",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Деснянський",
+  "place": "Деснянський р-н: багатоквартирний будинок — скління та оздоблення на трьох поверхах",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/8606",
+   "https://armyinform.com.ua/2024/10/17/ataka-droniv-na-kyyiv-pid-udarom-opynyvsya-bagatokvartyrnyj-budynok/"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-10-19",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Дарницький",
+  "place": "Дніпровська набережна, 19 — фасад, балкон і вікна квартири",
+  "lat": 50.40765,
+  "lon": 30.61124,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": 1,
+  "sources": [
+   "https://vechirniy.kyiv.ua/news/103927/",
+   "https://t.me/VA_Kyiv/8661",
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0"
+  ],
+  "notes": "Адреса за Вікіпедією; КМВА вказала Дніпровський р-н, районна адміністрація — Дарницький; поранена жінка"
+ },
+ {
+  "date": "2024-10-19",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Дарницький",
+  "place": "Дарницький р-н: пошкоджено припарковані авто та покрівлю закладу харчування",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://vechirniy.kyiv.ua/news/103927/",
+   "https://t.me/VA_Kyiv/8661"
+  ],
+  "notes": "Різні мікрорайони, адреси не оприлюднені"
+ },
+ {
+  "date": "2024-10-21",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Дніпровський",
+  "place": "Дніпровський р-н: пошкоджено електричний кабель",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/8701"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-10-21",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Голосіївський",
+  "place": "Голосіївський р-н: багатоквартирний будинок — оздоблення стін, вибиті вікна",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/8701"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-10-21",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Солом'янський",
+  "place": "Солом'янський р-н: пожежа на даху одноповерхового житлового будинку (30 м²)",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": 1,
+  "sources": [
+   "https://t.me/VA_Kyiv/8701",
+   "https://vechirniy.kyiv.ua/news/103979/",
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0"
+  ],
+  "notes": "1 постраждалий за Вікіпедією"
+ },
+ {
+  "date": "2024-10-25",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Дарницький",
+  "place": "Дарницький р-н: загоряння дерев і трави на відкритій території",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/8778",
+   "https://t.me/VA_Kyiv/8780"
+  ],
+  "notes": "Нічна атака"
+ },
+ {
+  "date": "2024-10-25",
+  "weapon": "drone",
+  "outcome": "hit",
+  "district": "Солом'янський",
+  "place": "ЖК «Гарматна-Західна», вул. Західна, 12 — пошкоджено квартири 17–21 поверхів, пожежа на 20-му",
+  "lat": 50.44359,
+  "lon": 30.43315,
+  "geo_precision": "address",
+  "killed": 1,
+  "injured": 6,
+  "sources": [
+   "https://vechirniy.kyiv.ua/news/104197/",
+   "https://t.me/VA_Kyiv/8832",
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0"
+  ],
+  "notes": "Вечірня атака Shahed; загинула 14-річна дівчина; адреса за Вікіпедією"
+ },
+ {
+  "date": "2024-10-29",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Солом'янський",
+  "place": "Чоколівський б-р, 3 — розгерметизація газової труби на фасаді 9-поверхівки, займання магазину, 3 авто",
+  "lat": 50.42679,
+  "lon": 30.45808,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": 6,
+  "sources": [
+   "https://www.radiosvoboda.org/a/photo-obstril-kyeva-291024/33178182.html",
+   "https://t.me/VA_Kyiv/8914",
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0"
+  ],
+  "notes": "Адреса за Вікіпедією"
+ },
+ {
+  "date": "2024-10-29",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Святошинський",
+  "place": "Святошинський р-н: вибито шибки в триповерховій адміністративній будівлі",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/8914"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-10-30",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Солом'янський",
+  "place": "вул. Ушинського, 18 — пожежа у кількох квартирах, пошкоджено єврейську школу-садок «Перлина»",
+  "lat": 50.43218,
+  "lon": 30.44743,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": 9,
+  "sources": [
+   "https://vechirniy.kyiv.ua/news/104380/",
+   "https://t.me/VA_Kyiv/8963",
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0"
+  ],
+  "notes": "Адреса за Вікіпедією"
+ },
+ {
+  "date": "2024-10-30",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Солом'янський",
+  "place": "Солом'янський р-н: займання адміністративної будівлі, розгерметизація ГРП",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/8963"
+  ],
+  "notes": "Інша адреса в районі, не оприлюднена"
+ },
+ {
+  "date": "2024-10-31",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Подільський",
+  "place": "вул. В. Некрасова — пожежа на відкритій місцевості, вікна двох житлових і адмінбудівлі, опора ЛЕП",
+  "lat": 50.48905,
+  "lon": 30.42252,
+  "geo_precision": "neighborhood",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://suspilne.media/kyiv/869545-20-ataka-rf-na-kiiv-uprodovz-zovtna-ulamki-zbitih-droniv-spricinili-pozezu-poskodzeni-vikna-u-budinkah/",
+   "https://t.me/VA_Kyiv/9022",
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0"
+  ],
+  "notes": "Вулиця за Вікіпедією"
+ },
+ {
+  "date": "2024-11-02",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Солом'янський",
+  "place": "Солом'янський р-н: скління та оздоблення кількох житлових будинків, 5 авто",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/9083",
+   "https://vechirniy.kyiv.ua/news/104492/"
+  ],
+  "notes": "Адреси не оприлюднені"
+ },
+ {
+  "date": "2024-11-02",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Святошинський",
+  "place": "вул. Якуба Коласа, 4-А — пожежа на 15–16 поверхах 16-поверхівки",
+  "lat": 50.43363,
+  "lon": 30.37557,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": 2,
+  "sources": [
+   "https://vechirniy.kyiv.ua/news/104492/",
+   "https://t.me/VA_Kyiv/9083",
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0"
+  ],
+  "notes": "Адреса за Вікіпедією; постраждав патрульний поліцейський"
+ },
+ {
+  "date": "2024-11-02",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Святошинський",
+  "place": "Святошинський р-н: пошкоджено нежитлове приміщення на території приватної забудови",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/9083"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-11-02",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Голосіївський",
+  "place": "Голосіївський р-н: 22-поверховий житловий будинок — скління кількох квартир",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/9083"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-11-02",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Дніпровський",
+  "place": "Дніпровський р-н: 9-поверховий житловий будинок — загорання балкону",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/9069",
+   "https://t.me/VA_Kyiv/9083"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-11-02",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Дніпровський",
+  "place": "Дніпровський р-н: житлова забудова — пошкоджено два легкові авто",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/9099"
+  ],
+  "notes": "Повідомлено о 12:06, адреса не оприлюднена"
+ },
+ {
+  "date": "2024-11-02",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Шевченківський",
+  "place": "вул. Митрофана Довнар-Запольського, 7/9 — загоряння в недіючій офісній будівлі",
+  "lat": 50.45944,
+  "lon": 30.47288,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://vechirniy.kyiv.ua/news/104492/",
+   "https://t.me/VA_Kyiv/9083",
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0"
+  ],
+  "notes": "Номер будинку за Вікіпедією"
+ },
+ {
+  "date": "2024-11-02",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Печерський",
+  "place": "Печерський р-н: 8-поверховий житловий будинок — пошкоджено балкон",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/9083"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-11-03",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Шевченківський",
+  "place": "вул. Юрія Іллєнка — дорожнє покриття, опора освітлення, електромережі, вікна щонайменше п'яти будівель",
+  "lat": 50.46795,
+  "lon": 30.47127,
+  "geo_precision": "neighborhood",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://www.pravda.com.ua/news/2024/11/3/7482695/",
+   "https://t.me/VA_Kyiv/9137",
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0"
+  ],
+  "notes": "Вулиця за Вікіпедією"
+ },
+ {
+  "date": "2024-11-03",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Голосіївський",
+  "place": "Голосіївський р-н: пожежі на відкритій місцевості",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/9118"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-11-04",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Деснянський",
+  "place": "Деснянський р-н: локальні пожежі трави на відкритій території",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/9164"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-11-07",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Голосіївський",
+  "place": "Голосіївський р-н: суттєво пошкоджено квартиру в житловому будинку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 1,
+  "sources": [
+   "https://t.me/VA_Kyiv/9216",
+   "https://t.me/VA_Kyiv/9245"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-11-07",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Голосіївський",
+  "place": "просп. Науки — пожежа на території гаражів та КК «Київавтодор» (200 м²), 4 авто",
+  "lat": 50.38139,
+  "lon": 30.53567,
+  "geo_precision": "neighborhood",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/9245",
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0"
+  ],
+  "notes": "Вулиця та точка за Вікіпедією"
+ },
+ {
+  "date": "2024-11-07",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Печерський",
+  "place": "ЖК Jack House, вул. Л. Первомайського, 7-В — пожежа ресторану на 33-му поверсі",
+  "lat": 50.4345,
+  "lon": 30.53214,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/9245",
+   "https://www.pravda.com.ua/news/2024/11/8/7483553/",
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0"
+  ],
+  "notes": "Адреса та точка за Вікіпедією"
+ },
+ {
+  "date": "2024-11-07",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Солом'янський",
+  "place": "Волинська оптова база, вул. Волинська, 34/1 — пожежа складських будівель (600 м²)",
+  "lat": 50.42211,
+  "lon": 30.44456,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": 1,
+  "sources": [
+   "https://t.me/VA_Kyiv/9245",
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0"
+  ],
+  "notes": "Адреса за Вікіпедією"
+ },
+ {
+  "date": "2024-11-07",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Солом'янський",
+  "place": "клініка клітинної терапії, вул. Мокра, 9 — пожежа 20 м²",
+  "lat": 50.42985,
+  "lon": 30.48867,
+  "geo_precision": "address",
+  "killed": null,
+  "injured": 1,
+  "sources": [
+   "https://t.me/VA_Kyiv/9245",
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0"
+  ],
+  "notes": "Адреса за Вікіпедією"
+ },
+ {
+  "date": "2024-11-07",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Солом'янський",
+  "place": "Солом'янський р-н: уламки на нежитлову споруду, пожежа",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/9245"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-11-07",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Подільський",
+  "place": "Подільський р-н: загорання житлового будинку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/9245"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-11-07",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Оболонський",
+  "place": "Оболонський р-н: загорання на покрівлі 6-поверхового бізнес-центру (10 м²)",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/9245"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-11-07",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Дарницький",
+  "place": "Дарницький р-н: падіння уламків на житловий будинок",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/9245"
+  ],
+  "notes": "Без пожежі"
+ },
+ {
+  "date": "2024-11-16",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Оболонський",
+  "place": "вул. Героїв Дніпра, 42 — пошкоджено балкони та вікна багатоповерхівки",
+  "lat": 50.52195,
+  "lon": 30.50965,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://www.pravda.com.ua/news/2024/11/16/7484789/",
+   "https://t.me/VA_Kyiv/9433",
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0"
+  ],
+  "notes": "Адреса за Вікіпедією"
+ },
+ {
+  "date": "2024-11-17",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Печерський",
+  "place": "вул. М. Бойчука, 18 — загоряння і часткове руйнування покрівлі 5-поверхівки, пошкоджено квартиру",
+  "lat": 50.4131,
+  "lon": 30.54858,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": 1,
+  "sources": [
+   "https://suspilne.media/kyiv/881863-poculi-takij-garnij-svist-i-odrazu-vibuh-meskanci-poskodzenogo-budinku-rozpovili-pro-raketno-dronovu-ataku/",
+   "https://t.me/VA_Kyiv/9472",
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0"
+  ],
+  "notes": "Уламок ракети пробив дах; адреса за Вікіпедією (там 2 постраждалих)"
+ },
+ {
+  "date": "2024-11-17",
+  "weapon": "mixed",
+  "outcome": "debris",
+  "district": "Голосіївський",
+  "place": "Голосіївський р-н: уламки на відкритій території в житловій забудові та нежитлові приміщення",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/9467",
+   "https://t.me/VA_Kyiv/9472"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-11-17",
+  "weapon": "mixed",
+  "outcome": "debris",
+  "district": "Деснянський",
+  "place": "Деснянський р-н: уламки на дах недобудови",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/9467"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-11-17",
+  "weapon": "mixed",
+  "outcome": "debris",
+  "district": "Дніпровський",
+  "place": "Дніпровський р-н: уламки на нежитлові приміщення",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/9472"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-11-20",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Подільський",
+  "place": "Подільський р-н: уламки впали на автомобіль",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/9545"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-11-20",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Подільський",
+  "place": "Подільський р-н: вибуховою хвилею пошкоджено вікна нежитлового приміщення",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/9545"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-11-25",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Дніпровський",
+  "place": "Дніпровський р-н: загоряння балкону на 9-му поверсі 9-поверхівки",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/9659"
+  ],
+  "notes": "Атака в ніч на 25.11; адреса не оприлюднена"
+ },
+ {
+  "date": "2024-11-25",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Дніпровський",
+  "place": "Дніпровський р-н: уламки пробили автівки",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/9659"
+  ],
+  "notes": "Інша локація, адреса не оприлюднена"
+ },
+ {
+  "date": "2024-11-25",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Дарницький",
+  "place": "Дарницький р-н: падіння уламків на приватну забудову",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/9659"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-11-27",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Дніпровський",
+  "place": "плавучий будинок, Венеційська протока (Гідропарк)",
+  "lat": 50.44736,
+  "lon": 30.57028,
+  "geo_precision": "neighborhood",
+  "killed": 0,
+  "injured": 2,
+  "sources": [
+   "https://suspilne.media/kyiv/889023-u-kievi-vnaslidok-ataki-bezpilotnikiv-dvoe-ludej-poraneni/",
+   "https://t.me/VA_Kyiv/9702",
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0"
+  ],
+  "notes": "Місце за Вікіпедією; Суспільне: будинок на воді в Дніпровському р-ні"
+ },
+ {
+  "date": "2024-11-28",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Дарницький",
+  "place": "Дарницький р-н: територія підприємства — вибиті двері, вікна, пошкоджено господарчі будівлі й вантажне авто",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/9734",
+   "https://t.me/VA_Kyiv/9732"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-11-28",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Дніпровський",
+  "place": "амбулаторія ЗПСМ № 2, вул. Ентузіастів, 13-А — фасад, вхід, вікна, пожежа; вікна трьох сусідніх будинків",
+  "lat": 50.43857,
+  "lon": 30.60305,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": 2,
+  "sources": [
+   "https://vechirniy.kyiv.ua/news/105636/",
+   "https://t.me/VA_Kyiv/9745",
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0"
+  ],
+  "notes": "Близько 23:15; адреса за Вікіпедією"
+ },
+ {
+  "date": "2024-12-01",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Голосіївський",
+  "place": "Голосіївський р-н: вибиті вікна в житловому будинку, пошкоджено 6 авто",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/9790",
+   "https://t.me/VA_Kyiv/9792"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-12-06",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Голосіївський",
+  "place": "Голосіївський р-н: пошкоджені вікна нежитлового приміщення",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/9892"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-12-17",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Солом'янський",
+  "place": "Солом'янський р-н: пошкоджено легковий автомобіль",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/10059"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-12-17",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Печерський",
+  "place": "Печерський р-н: уламок пошкодив вікно в житловому будинку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/10059"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-12-17",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Дніпровський",
+  "place": "Дніпровський р-н: уламки пошкодили скління вікон житлового будинку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/10059"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-12-20",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Деснянський",
+  "place": "Деснянський р-н: пошкоджено фасад складського приміщення (нічна атака БпЛА)",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/10116",
+   "https://t.me/VA_Kyiv/10117"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-12-20",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Голосіївський",
+  "place": "БФК «Торонто-Київ» (вул. Велика Васильківська, 100) та пров. Б. Шахліна / вул. Антоновича, 70 — руйнація на 15-му поверсі, офісна будівля, дорога, газова труба, 5 авто",
+  "lat": 50.42633,
+  "lon": 30.51622,
+  "geo_precision": "address",
+  "killed": 1,
+  "injured": 3,
+  "sources": [
+   "https://suspilne.media/kyiv/906855-udar-po-kievu-postrazdali-biznes-centr-restorani-ta-kostel/",
+   "https://t.me/VA_Kyiv/10148",
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0"
+  ],
+  "notes": "Балістичні ракети; дві сусідні адреси (за КМВА 1 загиблий і 1 поранений + 2 госпіталізовані); загалом по місту 13 постраждалих"
+ },
+ {
+  "date": "2024-12-20",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Печерський",
+  "place": "костел святого Миколая, вул. Велика Васильківська — вибиті вікна веж, пошкоджені вітражі",
+  "lat": 50.42691,
+  "lon": 30.51757,
+  "geo_precision": "address",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://vechirniy.kyiv.ua/news/106452/",
+   "https://suspilne.media/kyiv/906855-udar-po-kievu-postrazdali-biznes-centr-restorani-ta-kostel/"
+  ],
+  "notes": "Пошкодження вибуховою хвилею поруч із місцем удару; ЗМІ відносять до Голосіївського р-ну, за межами районів — Печерський"
+ },
+ {
+  "date": "2024-12-20",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Солом'янський",
+  "place": "Солом'янський р-н: пожежа в нежитловій будівлі",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/10148"
+  ],
+  "notes": "Адреса не оприлюднена"
+ },
+ {
+  "date": "2024-12-20",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Шевченківський",
+  "place": "Шевченківський р-н: пожежа на території нежитлової забудови",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/10148",
+   "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D0%B8_%D0%9A%D0%B8%D1%94%D0%B2%D0%B0"
+  ],
+  "notes": "Адреса не оприлюднена (Вікіпедія з посиланням на Telegram: БЦ «Лук'янівський»)"
+ },
+ {
+  "date": "2024-12-31",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Дарницький",
+  "place": "Дарницький р-н: пошкоджено 3 приватні будівлі та 2 автомобілі",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/10341",
+   "https://t.me/VA_Kyiv/10343"
+  ],
+  "notes": "Адреса не оприлюднена"
+ }
+]
