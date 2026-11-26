@@ -36,7 +36,7 @@ PRECISION_RANK = {"address": 0, "neighborhood": 1, "district": 2}
 REQUIRED = ["date", "weapon", "outcome", "district", "place", "geo_precision", "sources"]
 OPTIONAL = ["lat", "lon", "killed", "injured", "notes"]
 DEDUPE_SIMILARITY = 0.8
-DEDUPE_DISTANCE_M = 300.0
+DEDUPE_DISTANCE_M = 150.0
 KML_LAYER_LIMIT = 2000
 
 WEAPON_UK = {"missile": "ракета", "drone": "дрон", "mixed": "ракети й дрони", "unknown": "невідомо"}

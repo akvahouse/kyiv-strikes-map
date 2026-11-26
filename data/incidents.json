@@ -1,10 +1,10 @@
 {
- "generated": "2026-11-26T13:12:06+00:00",
+ "generated": "2026-11-26T13:13:08+00:00",
  "period": {
   "from": "2022-02-24",
   "to": "2026-11-26"
  },
- "incident_count": 254,
+ "incident_count": 257,
  "unassigned_count": 0,
  "incidents": [
   {
@@ -592,6 +592,24 @@
    "notes": ""
   },
   {
+   "id": "2022-10-10-6ff202",
+   "date": "2022-10-10",
+   "weapon": "missile",
+   "outcome": "hit",
+   "district": "Шевченківський",
+   "place": "дитячий майданчик у парку ім. Тараса Шевченка",
+   "geo_precision": "address",
+   "sources": [
+    "https://uk.wikipedia.org/wiki/%D0%A0%D0%B0%D0%BA%D0%B5%D1%82%D0%BD%D0%B8%D0%B9_%D1%83%D0%B4%D0%B0%D1%80_%D0%BF%D0%BE_%D0%9A%D0%B8%D1%94%D0%B2%D1%83_10_%D0%B6%D0%BE%D0%B2%D1%82%D0%BD%D1%8F_2022",
+    "https://www.radiosvoboda.org/a/naslidky-masovanogo-obstrilu-tsentru-stolutsi/32074171.html"
+   ],
+   "lat": 50.44174,
+   "lon": 30.51396,
+   "killed": null,
+   "injured": null,
+   "notes": ""
+  },
+  {
    "id": "2022-10-10-e660ce",
    "date": "2022-10-10",
    "weapon": "missile",
@@ -601,15 +619,13 @@
    "geo_precision": "address",
    "sources": [
     "https://vechirniy.kyiv.ua/news/72557/",
-    "https://uk.wikipedia.org/wiki/%D0%A0%D0%B0%D0%BA%D0%B5%D1%82%D0%BD%D0%B8%D0%B9_%D1%83%D0%B4%D0%B0%D1%80_%D0%BF%D0%BE_%D0%9A%D0%B8%D1%94%D0%B2%D1%83_10_%D0%B6%D0%BE%D0%B2%D1%82%D0%BD%D1%8F_2022",
-    "https://www.radiosvoboda.org/a/naslidky-masovanogo-obstrilu-tsentru-stolutsi/32074171.html"
+    "https://uk.wikipedia.org/wiki/%D0%A0%D0%B0%D0%BA%D0%B5%D1%82%D0%BD%D0%B8%D0%B9_%D1%83%D0%B4%D0%B0%D1%80_%D0%BF%D0%BE_%D0%9A%D0%B8%D1%94%D0%B2%D1%83_10_%D0%B6%D0%BE%D0%B2%D1%82%D0%BD%D1%8F_2022"
    ],
    "lat": 50.44367,
    "lon": 30.51251,
    "killed": 6,
    "injured": 31,
-   "notes": "Горіли 6 авто, 15 пошкоджено; Вікіпедія — 7 загиблих",
-   "merged_from": 2
+   "notes": "Горіли 6 авто, 15 пошкоджено; Вікіпедія — 7 загиблих"
   },
   {
    "id": "2022-10-17-33dc5a",
@@ -1835,6 +1851,41 @@
    "killed": null,
    "injured": null,
    "notes": "Адреса — за Вікіпедією"
+  },
+  {
+   "id": "2023-06-06-827a4e",
+   "date": "2023-06-06",
+   "weapon": "missile",
+   "outcome": "debris",
+   "district": "Деснянський",
+   "place": "уламки на проїжджій частині — пошкоджено покриття, тролейбусні лінії, вікна магазину",
+   "geo_precision": "district",
+   "sources": [
+    "https://news.liga.net/ua/politics/news/nochnaya-ataka-na-kiev-unichtojeno-bolee-20-tseley-vraga-oblomki-upali-na-gorod-kmva",
+    "https://suspilne.media/kyiv/498109-nicna-ataka-na-kiiv-ta-oblast-so-vidomo/"
+   ],
+   "lat": null,
+   "lon": null,
+   "killed": null,
+   "injured": null,
+   "notes": ""
+  },
+  {
+   "id": "2023-06-06-ca7e65",
+   "date": "2023-06-06",
+   "weapon": "missile",
+   "outcome": "debris",
+   "district": "Дніпровський",
+   "place": "садове товариство «Воскресенські сади» — уламки ракети на даху приватної будівлі",
+   "geo_precision": "neighborhood",
+   "sources": [
+    "https://suspilne.media/kyiv/498109-nicna-ataka-na-kiiv-ta-oblast-so-vidomo/"
+   ],
+   "lat": 50.48712,
+   "lon": 30.57282,
+   "killed": 0,
+   "injured": 0,
+   "notes": ""
   },
   {
    "id": "2023-06-24-2cd712",
@@ -4566,39 +4617,39 @@
   },
   {
    "name": "Деснянський",
-   "count": 17,
+   "count": 18,
    "hits": 4,
-   "debris": 13,
+   "debris": 14,
    "killed": 6,
    "injured": 4,
    "area_km2": 139.3,
    "population": 365193,
-   "per_km2": 0.122,
-   "per_100k": 4.655,
+   "per_km2": 0.1292,
+   "per_100k": 4.929,
    "by_year": {
     "2022": 4,
-    "2023": 3,
+    "2023": 4,
     "2024": 10,
     "2025": 0,
     "2026": 0
    },
-   "safety_score": 1.5,
-   "safety_rank": 1
+   "safety_score": 2.0,
+   "safety_rank": 2
   },
   {
    "name": "Дніпровський",
-   "count": 21,
+   "count": 22,
    "hits": 1,
-   "debris": 16,
+   "debris": 17,
    "killed": 9,
    "injured": 10,
    "area_km2": 68.5,
    "population": 356368,
-   "per_km2": 0.3066,
-   "per_100k": 5.893,
+   "per_km2": 0.3212,
+   "per_100k": 6.173,
    "by_year": {
     "2022": 4,
-    "2023": 6,
+    "2023": 7,
     "2024": 11,
     "2025": 0,
     "2026": 0
@@ -4624,8 +4675,8 @@
     "2025": 0,
     "2026": 0
    },
-   "safety_score": 1.5,
-   "safety_rank": 2
+   "safety_score": 1.0,
+   "safety_rank": 1
   },
   {
    "name": "Печерський",
@@ -4713,17 +4764,17 @@
   },
   {
    "name": "Шевченківський",
-   "count": 36,
-   "hits": 16,
+   "count": 37,
+   "hits": 17,
    "debris": 19,
    "killed": 65,
    "injured": 123,
    "area_km2": 26.1,
    "population": 210620,
-   "per_km2": 1.3793,
-   "per_100k": 17.092,
+   "per_km2": 1.4176,
+   "per_100k": 17.567,
    "by_year": {
-    "2022": 12,
+    "2022": 13,
     "2023": 11,
     "2024": 13,
     "2025": 0,
