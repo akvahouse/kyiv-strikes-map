@@ -1,11 +1,18 @@
 """Validate, merge and summarise researched incidents (Python stdlib only).
 
-Reads  data/raw/*.json, data/districts.json, data/geo/kyiv_districts.geojson
+Reads  data/raw/*.json (raw incidents), data/raw/enrich_*.json (enrichments of existing incidents),
+       data/districts.json, data/geo/kyiv_districts.geojson
 Writes data/incidents.json, data/kyiv_strikes.kml (+ data/kml/kyiv_strikes_<year>.kml if a year > 2000 points)
 
 Usage: python scripts/build_data.py [--lenient]
   --lenient  skip invalid records with a warning instead of failing
-See docs/SPEC.md ("Модель даних", "Методика").
+See docs/SPEC.md ("Модель даних", "Методика", "Telegram-джерела (етап 2)").
+
+Enrichment files data/raw/enrich_*.json are arrays of
+  {"match_id", "sources", optional "lat", "lon", "geo_precision", "place", "killed", "injured", "notes"}
+applied after ids are assigned (ids never depend on enrichments): sources are unioned; location
+(lat/lon/geo_precision/place) is replaced only if geo_precision is strictly more precise, then the
+district is re-derived from the polygons; casualties take the max; notes are appended.
 """
 import argparse
 import datetime as dt
@@ -17,6 +24,7 @@ import re
 import sys
 from html import escape
 from pathlib import Path
+from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -38,6 +46,16 @@ OPTIONAL = ["lat", "lon", "killed", "injured", "notes"]
 DEDUPE_SIMILARITY = 0.8
 DEDUPE_DISTANCE_M = 60.0
 KML_LAYER_LIMIT = 2000
+ENRICH_PREFIX = "enrich_"
+ENRICH_REQUIRED = ["match_id", "sources"]
+ENRICH_OPTIONAL = ["lat", "lon", "geo_precision", "place", "killed", "injured", "notes"]
+
+# Source classification (SPEC "Telegram-джерела"): official / aggregator / media.
+OFFICIAL_TG = {"vitaliy_klitschko", "va_kyiv"}
+OFFICIAL_DOMAINS = ("kyivcity.gov.ua", "kmda.gov.ua", "kmva.gov.ua", "gp.gov.ua", "dsns.gov.ua", "mvs.gov.ua",
+                    "npu.gov.ua", "police.gov.ua")
+TG_HOSTS = {"t.me", "telegram.me", "telegram.dog"}
+SOURCE_KINDS = ("official", "media", "aggregator")
 
 WEAPON_UK = {"missile": "ракета", "drone": "дрон", "mixed": "ракети й дрони", "unknown": "невідомо"}
 OUTCOME_UK = {"hit": "влучання", "debris": "уламки", "unknown": "невідомо"}
@@ -169,7 +187,7 @@ def validate(rec, names, today):
 
 
 def load_raw(names, today, lenient):
-    files = sorted(RAW_DIR.glob("*.json"))
+    files = sorted(f for f in RAW_DIR.glob("*.json") if not f.name.startswith(ENRICH_PREFIX))
     if not files:
         raise SystemExit("ERROR: no files in %s" % RAW_DIR)
     records, n_errors = [], 0
@@ -204,6 +222,166 @@ def load_raw(names, today, lenient):
     if n_errors:
         warn("%d invalid record(s) skipped" % n_errors)
     return records
+
+
+def valid_sources(src):
+    if not isinstance(src, list) or not src:
+        return "sources must be a non-empty list"
+    bad = [s for s in src if not (isinstance(s, str) and re.match(r"^https?://\S+$", s))]
+    if bad:
+        return "invalid source URL(s): %s" % bad
+    return None
+
+
+def validate_enrichment(rec):
+    """Return a list of error strings for one enrichment record (match_id existence checked later)."""
+    if not isinstance(rec, dict):
+        return ["record is not an object"]
+    errs = []
+    for k in ENRICH_REQUIRED:
+        if k not in rec:
+            errs.append("missing field '%s'" % k)
+    unknown = set(rec) - set(ENRICH_REQUIRED) - set(ENRICH_OPTIONAL)
+    if unknown:
+        errs.append("unknown field(s): %s" % ", ".join(sorted(unknown)))
+    if "match_id" in rec and not (isinstance(rec["match_id"], str) and rec["match_id"].strip()):
+        errs.append("match_id must be a non-empty string")
+    if "sources" in rec:
+        e = valid_sources(rec["sources"])
+        if e:
+            errs.append(e)
+    lat, lon, gp = rec.get("lat"), rec.get("lon"), rec.get("geo_precision")
+    if (lat is None) != (lon is None):
+        errs.append("lat and lon must both be set or both absent/null")
+    elif lat is not None:
+        if not (is_num(lat) and is_num(lon)):
+            errs.append("lat/lon must be numbers")
+        elif not (BBOX["lat"][0] <= lat <= BBOX["lat"][1] and BBOX["lon"][0] <= lon <= BBOX["lon"][1]):
+            errs.append("lat/lon %s,%s outside Kyiv bbox" % (lat, lon))
+        if gp is None:
+            errs.append("lat/lon given without geo_precision")
+    if gp is not None:
+        if gp not in PRECISIONS:
+            errs.append("geo_precision %r not in %s" % (gp, sorted(PRECISIONS)))
+        if lat is None:
+            errs.append("geo_precision given without lat/lon")
+    if rec.get("place") is not None and (not isinstance(rec["place"], str) or not rec["place"].strip()):
+        errs.append("place must be a non-empty string")
+    for k in ("killed", "injured"):
+        v = rec.get(k)
+        if v is not None and not (isinstance(v, int) and not isinstance(v, bool) and v >= 0):
+            errs.append("%s must be a non-negative integer or null" % k)
+    if rec.get("notes") is not None and not isinstance(rec["notes"], str):
+        errs.append("notes must be a string")
+    return errs
+
+
+def load_enrichments(lenient):
+    """Read and validate data/raw/enrich_*.json; return a list of valid enrichment dicts."""
+    out, n_errors = [], 0
+    for f in sorted(RAW_DIR.glob(ENRICH_PREFIX + "*.json")):
+        rel = f.relative_to(ROOT).as_posix()
+        try:
+            arr = json.loads(f.read_text(encoding="utf-8"))
+        except json.JSONDecodeError as e:
+            print("ERROR: %s: invalid JSON: %s" % (rel, e))
+            n_errors += 1
+            continue
+        if not isinstance(arr, list):
+            print("ERROR: %s: top level must be an array" % rel)
+            n_errors += 1
+            continue
+        for i, rec in enumerate(arr):
+            errs = validate_enrichment(rec)
+            if errs:
+                n_errors += 1
+                for e in errs:
+                    print("%s: %s[%d]: %s" % ("WARNING (skipped)" if lenient else "ERROR", rel, i, e))
+                continue
+            e = {k: rec.get(k) for k in ENRICH_REQUIRED + ENRICH_OPTIONAL}
+            if e["lat"] is not None:
+                e["lat"], e["lon"] = round(e["lat"], 5), round(e["lon"], 5)
+            e["_src"] = "%s[%d]" % (rel, i)
+            out.append(e)
+        print("read %s: %d enrichment(s)" % (rel, len(arr)))
+    if n_errors and not lenient:
+        raise SystemExit("ERROR: %d invalid enrichment record(s); fix them or run with --lenient" % n_errors)
+    if n_errors:
+        warn("%d invalid enrichment record(s) skipped" % n_errors)
+    return out
+
+
+def apply_enrichments(incidents, enrichments, geo, lenient):
+    """Apply enrichments in place to incidents (after assign_ids; ids are not recomputed)."""
+    by_id = {r["id"]: r for r in incidents}
+    unknown = [e for e in enrichments if e["match_id"] not in by_id]
+    for e in unknown:
+        print("%s: %s: match_id %r not found in incidents" % (
+            "WARNING (skipped)" if lenient else "ERROR", e["_src"], e["match_id"]))
+    if unknown and not lenient:
+        raise SystemExit("ERROR: %d enrichment(s) with unknown match_id; fix them or run with --lenient"
+                         % len(unknown))
+    n_src = n_loc = 0
+    for e in enrichments:
+        r = by_id.get(e["match_id"])
+        if r is None:
+            continue
+        added = [s for s in e["sources"] if s not in r["sources"]]
+        if added:
+            r["sources"] = r["sources"] + added
+            n_src += len(added)
+        if e["geo_precision"] is not None:
+            if PRECISION_RANK[e["geo_precision"]] < PRECISION_RANK[r["geo_precision"]]:
+                r["lat"], r["lon"], r["geo_precision"] = e["lat"], e["lon"], e["geo_precision"]
+                if e["place"]:
+                    r["place"] = e["place"]
+                n_loc += 1
+                found = district_of(r["lat"], r["lon"], geo)
+                if found and found != r["district"]:
+                    print("info: %s: enrichment %s moved district '%s' -> '%s' (point %s,%s)" % (
+                        r["id"], e["_src"], r["district"], found, r["lat"], r["lon"]))
+                    r["district"] = found
+                elif not found:
+                    warn("%s: enrichment %s point %s,%s is not inside any Kyiv district; district '%s' kept"
+                         % (r["id"], e["_src"], r["lat"], r["lon"], r["district"]))
+            elif e["place"]:
+                print("info: %s: enrichment %s location not more precise (%s vs %s); place/coords ignored" % (
+                    r["id"], e["_src"], e["geo_precision"], r["geo_precision"]))
+        elif e["place"]:
+            warn("%s: enrichment %s has place but no geo_precision/lat/lon; place ignored" % (r["id"], e["_src"]))
+        for k in ("killed", "injured"):
+            vals = [v for v in (r[k], e[k]) if v is not None]
+            r[k] = max(vals) if vals else None
+        if e["notes"] and e["notes"] not in r["notes"]:
+            r["notes"] = (r["notes"] + "; " + e["notes"]).strip("; ")
+        r.setdefault("_enriched", []).append(e["_src"])
+    if enrichments:
+        print("applied %d enrichment(s): %d source(s) added, %d location upgrade(s), %d skipped" % (
+            len(enrichments) - len(unknown), n_src, n_loc, len(unknown)))
+
+
+def source_kind(url):
+    """Classify a source URL as official / aggregator / media (SPEC "Telegram-джерела")."""
+    parts = urlsplit(url)
+    host = (parts.hostname or "").lower()
+    if host.startswith("www."):
+        host = host[4:]
+    if host in TG_HOSTS:
+        segs = [p for p in parts.path.split("/") if p]
+        if segs and segs[0] == "s":  # t.me/s/<channel>/<id> web preview
+            segs = segs[1:]
+        channel = segs[0].lower() if segs else ""
+        return "official" if channel in OFFICIAL_TG else "aggregator"
+    if any(host == d or host.endswith("." + d) for d in OFFICIAL_DOMAINS):
+        return "official"
+    return "media"
+
+
+def classify_sources(incidents):
+    for r in incidents:
+        kinds = {source_kind(s) for s in r["sources"]}
+        r["source_kinds"] = sorted(kinds)
+        r["confirmed"] = bool(kinds & {"official", "media"})
 
 
 # ---------------------------------------------------------------- processing
@@ -360,6 +538,7 @@ def district_stats(incidents, districts, today):
         stats.append({
             "name": d["name"],
             "count": len(own),
+            "confirmed": sum(bool(r["confirmed"]) for r in own),
             "hits": sum(r["outcome"] == "hit" for r in own),
             "debris": sum(r["outcome"] == "debris" for r in own),
             "killed": sum(r["killed"] or 0 for r in own),
@@ -399,14 +578,18 @@ def placemark(r):
         cas.append("поранені: %d" % r["injured"])
     links = "<br>".join('<a href="%s">%s</a>' % (escape(s), escape(s)) for s in r["sources"])
     desc = ("<b>%s</b><br>Тип: %s<br>Наслідок: %s<br>Район: %s<br>Жертви: %s<br>Точність: %s<br>%s"
-            "Джерела:<br>%s") % (
+            "%sДжерела:<br>%s") % (
         escape(r["place"]), WEAPON_UK[r["weapon"]], OUTCOME_UK[r["outcome"]], escape(r["district"] or "—"),
         ", ".join(cas) or "невідомо", PRECISION_UK[r["geo_precision"]],
-        ("Примітки: %s<br>" % escape(r["notes"])) if r["notes"] else "", links)
-    style = "#%s-%s" % (r["weapon"], r["outcome"])
+        ("Примітки: %s<br>" % escape(r["notes"])) if r["notes"] else "",
+        "" if r["confirmed"] else "<i>Непідтверджено: лише агрегатори</i><br>", links)
+    style = "#%s-%s%s" % (r["weapon"], r["outcome"], "" if r["confirmed"] else "-unconfirmed")
+    name = "%s — %s" % (r["date"], r["place"])
+    if not r["confirmed"]:
+        name += " (непідтверджено)"
     return ("<Placemark><name>%s</name><description>%s</description><TimeStamp><when>%s</when></TimeStamp>"
             "<styleUrl>%s</styleUrl><Point><coordinates>%.5f,%.5f,0</coordinates></Point></Placemark>") % (
-        escape("%s — %s" % (r["date"], r["place"])), cdata(desc), r["date"], style, r["lon"], r["lat"])
+        escape(name), cdata(desc), r["date"], style, r["lon"], r["lat"])
 
 
 def point_styles():
@@ -415,10 +598,13 @@ def point_styles():
              "debris": "http://maps.google.com/mapfiles/kml/shapes/open-diamond.png",
              "unknown": "http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png"}
     out = []
+    hollow = "http://maps.google.com/mapfiles/kml/shapes/donut.png"  # unconfirmed (aggregator-only) sources
     for w, c in colors.items():
         for o, icon in icons.items():
             out.append('<Style id="%s-%s"><IconStyle><color>%s</color><scale>1.0</scale><Icon><href>%s</href>'
                        '</Icon></IconStyle></Style>' % (w, o, c, icon))
+            out.append('<Style id="%s-%s-unconfirmed"><IconStyle><color>%s</color><scale>0.9</scale><Icon><href>%s'
+                       '</href></Icon></IconStyle></Style>' % (w, o, c, hollow))
     return "".join(out)
 
 
@@ -494,38 +680,47 @@ def main():
     today = dt.date.today()
     districts, geo = load_reference()
     records = load_raw([d["name"] for d in districts], today, args.lenient)
+    enrichments = load_enrichments(args.lenient)
     n_raw = len(records)
     records = assign_districts(records, geo)
     if len(records) < n_raw:
         warn("%d record(s) dropped: no district and no coordinates" % (n_raw - len(records)))
     incidents = dedupe(records)
-    assign_ids(incidents)
+    assign_ids(incidents)  # ids from pre-enrichment records -> stable for enrich_*.json match_id
+    apply_enrichments(incidents, enrichments, geo, args.lenient)
+    classify_sources(incidents)
     stats = district_stats(incidents, districts, today)
 
     out_incidents = []
     for r in incidents:
         o = {"id": r["id"]}
         o.update({k: r[k] for k in REQUIRED + OPTIONAL})
+        o["source_kinds"] = r["source_kinds"]
+        o["confirmed"] = r["confirmed"]
         if len(r.get("_merged", [])) > 1:
             o["merged_from"] = len(r["_merged"])
         out_incidents.append(o)
     unassigned = sum(r["district"] is None for r in incidents)
+    n_confirmed = sum(r["confirmed"] for r in incidents)
     result = {
         "generated": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat(),
         "period": {"from": START_DATE.isoformat(), "to": today.isoformat()},
         "incident_count": len(out_incidents),
         "unassigned_count": unassigned,
+        "confirmed_count": n_confirmed,
         "incidents": out_incidents,
         "district_stats": stats,
     }
     OUT_JSON.write_text(json.dumps(result, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print("wrote %s: %d incidents from %d raw records (%d without district)" % (
         OUT_JSON.relative_to(ROOT).as_posix(), len(out_incidents), n_raw, unassigned))
+    print("confirmed (official/media source): %d, unconfirmed (aggregators only): %d" % (
+        n_confirmed, len(out_incidents) - n_confirmed))
     write_kml(incidents, stats, geo)
     print("district ranking (1 = lowest combined density):")
     for s in sorted(stats, key=lambda s: s["safety_rank"]):
-        print("  %2d. %-15s count=%-4d per_km2=%.3f per_100k=%.2f" % (
-            s["safety_rank"], s["name"], s["count"], s["per_km2"], s["per_100k"]))
+        print("  %2d. %-15s count=%-4d confirmed=%-4d per_km2=%.3f per_100k=%.2f" % (
+            s["safety_rank"], s["name"], s["count"], s["confirmed"], s["per_km2"], s["per_100k"]))
 
 
 if __name__ == "__main__":
