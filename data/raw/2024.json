@@ -1309,23 +1309,6 @@
   "weapon": "drone",
   "outcome": "debris",
   "district": "Дніпровський",
-  "place": "Дніпровський р-н: 9-поверховий житловий будинок — загорання балкону",
-  "lat": null,
-  "lon": null,
-  "geo_precision": "district",
-  "killed": 0,
-  "injured": 0,
-  "sources": [
-   "https://t.me/VA_Kyiv/9069",
-   "https://t.me/VA_Kyiv/9083"
-  ],
-  "notes": "Адреса не оприлюднена"
- },
- {
-  "date": "2024-11-02",
-  "weapon": "drone",
-  "outcome": "debris",
-  "district": "Дніпровський",
   "place": "Дніпровський р-н: житлова забудова — пошкоджено два легкові авто",
   "lat": null,
   "lon": null,
@@ -1687,22 +1670,6 @@
    "https://t.me/VA_Kyiv/9545"
   ],
   "notes": "Адреса не оприлюднена"
- },
- {
-  "date": "2024-11-25",
-  "weapon": "drone",
-  "outcome": "debris",
-  "district": "Дніпровський",
-  "place": "Дніпровський р-н: загоряння балкону на 9-му поверсі 9-поверхівки",
-  "lat": null,
-  "lon": null,
-  "geo_precision": "district",
-  "killed": null,
-  "injured": null,
-  "sources": [
-   "https://t.me/VA_Kyiv/9659"
-  ],
-  "notes": "Атака в ніч на 25.11; адреса не оприлюднена"
  },
  {
   "date": "2024-11-25",

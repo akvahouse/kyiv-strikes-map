@@ -1,0 +1,101 @@
+[
+ {
+  "date": "2024-02-07",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Дніпровський",
+  "place": "Дніпровський р-н: пошкоджено магістраль теплопостачання (без опалення 355 житлових будинків)",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/4545",
+   "https://t.me/vitaliy_klitschko/2813",
+   "https://t.me/VA_Kyiv/4560"
+  ],
+  "notes": "Наслідок ракетного удару 07.02; місце в районі не назване; відновлено 08.02"
+ },
+ {
+  "date": "2024-08-05",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Деснянський",
+  "place": "Деснянський р-н: уламки ракети пошкодили автостоянку (без загоряння, будівлі не пошкоджено)",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/3346"
+  ],
+  "notes": "Балістичний удар близько 23:00 05.08 (КМВА VA/7188: руйнувань не зафіксовано); мер повідомив про пошкоджену стоянку вранці 06.08"
+ },
+ {
+  "date": "2024-08-17",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Деснянський",
+  "place": "Деснянський р-н: Дарницьке лісопаркове господарство — загоряння трав'яного настилу на невеликій площі",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/3404"
+  ],
+  "notes": "Уламки БпЛА виявлено вдень 17.08; загоряння ліквідували працівники лісгоспу"
+ },
+ {
+  "date": "2024-10-07",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Солом'янський",
+  "place": "Солом'янський р-н: пожежа в гаражі на приватній території",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/3589",
+   "https://t.me/vitaliy_klitschko/3590"
+  ],
+  "notes": "Уламок ракети після ранкової атаки «Кинджалами»; пожежу ліквідовано, потерпілих немає"
+ },
+ {
+  "date": "2024-10-17",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Деснянський",
+  "place": "Деснянський р-н: уламок БпЛА на території дитячого садочка — розбита шибка",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/3621"
+  ],
+  "notes": "Нічна атака БпЛА; окремо від пошкодженого багатоквартирного будинку (VA/8606)"
+ },
+ {
+  "date": "2024-11-03",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Деснянський",
+  "place": "Деснянський р-н: уламки на відкритій місцевості з пожежею",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/9120"
+  ],
+  "notes": "Нічна атака БпЛА (01:58 за Києвом); руйнувань і постраждалих не повідомлено"
+ }
+]
