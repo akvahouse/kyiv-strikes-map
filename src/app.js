@@ -18,7 +18,8 @@
     [255, 255, 178], [254, 217, 118], [254, 178, 76],
     [253, 141, 60], [240, 59, 32], [189, 0, 38],
   ];
-  const CHORO_ALPHA = Math.round(0.35 * 255);
+  // Choropleth fill fades out as the user zooms in so the base map stays readable.
+  const CHORO_FILL = { zoomLo: 11, zoomHi: 14, alphaLo: 0.30, alphaHi: 0.06 };
   const WEAPON_COLORS = {
     missile: [214, 48, 49],
     drone: [240, 165, 0],
@@ -33,7 +34,7 @@
   const WEAPON_LABEL = { missile: 'ракета', drone: 'дрон', mixed: 'змішана атака', unknown: 'невідомо' };
   const OUTCOME_LABEL = { hit: 'влучання', debris: 'уламки', unknown: 'невідомо' };
   const PRECISION_LABEL = { address: 'адреса', neighborhood: 'вулиця / мікрорайон', district: 'район' };
-  const METRIC_LABEL = { count: 'кількість випадків', per_km2: 'випадків на км²', per_100k: 'випадків на 100 тис. мешканців' };
+  const METRIC_LABEL = { index: 'індекс (ранг щільності на км² і на мешканця)', count: 'кількість випадків', per_km2: 'випадків на км²', per_100k: 'випадків на 100 тис. мешканців' };
 
   // Google "night" style for dark mode (roadmap only; satellite tiles are unaffected).
   const DARK_STYLE = [
@@ -59,7 +60,7 @@
 
   // ---------- State ----------
   const state = {
-    metric: 'count',
+    metric: 'index',
     years: new Set(YEARS),
     weapons: new Set(['missile', 'drone', 'other']),
     outcomes: new Set(['hit', 'debris']),
@@ -110,6 +111,18 @@
     return m ? `${m[3]}.${m[2]}.${m[1]}` : String(iso);
   }
 
+  // Build timestamp (ISO with offset) shown as the calendar date in Kyiv.
+  function fmtGenerated(iso) {
+    if (!iso) return '—';
+    const d = new Date(iso);
+    if (isNaN(d)) return fmtDate(String(iso).slice(0, 10));
+    try {
+      return new Intl.DateTimeFormat('uk-UA', { timeZone: 'Europe/Kyiv', day: '2-digit', month: '2-digit', year: 'numeric' }).format(d);
+    } catch (e) {
+      return fmtDate(String(iso).slice(0, 10));
+    }
+  }
+
   // Ukrainian plural: 1 випадок, 2 випадки, 5 випадків
   function plural(n, one, few, many) {
     const n10 = n % 10, n100 = n % 100;
@@ -119,6 +132,7 @@
   }
 
   function fmtNum(v, metric) {
+    if (metric === 'index') return (Math.round(v * 10) / 10).toLocaleString('uk-UA', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
     if (metric === 'count') return Math.round(v).toLocaleString('uk-UA');
     if (!v) return '0';
     if (v < 1) return v.toLocaleString('uk-UA', { maximumSignificantDigits: 2 });
@@ -142,14 +156,50 @@
     return [0, 1, 2].map((k) => Math.round(a[k] + (b[k] - a[k]) * f));
   }
 
+  // 0..1 position of a district value on the choropleth scale (index scale starts at rank 1).
+  function metricShare(v) {
+    if (state.metric === 'index') return metricMax > 1 ? (v - 1) / (metricMax - 1) : 0;
+    return metricMax > 0 ? v / metricMax : 0;
+  }
+
   function heatWeight(i) {
     const base = i.outcome === 'hit' ? 1 : i.outcome === 'debris' ? 0.6 : 0.8;
     const cas = (Number(i.killed) || 0) + (Number(i.injured) || 0);
     return base + Math.min(0.5, cas * 0.05);
   }
 
+  // Large kernel at city zoom so the field reads as continuous; tighter as the user zooms in.
+  // Stops: z≤11 → 45 px, 12 → 35, 13 → 28, ≥14 → 22 (linear in between).
+  const HEAT_RADIUS_STOPS = [[11, 45], [12, 35], [13, 28], [14, 22]];
   function heatRadius(zoom) {
-    return Math.round(Math.max(12, Math.min(90, 22 * Math.pow(1.4, zoom - 11))));
+    const st = HEAT_RADIUS_STOPS;
+    if (zoom <= st[0][0]) return st[0][1];
+    for (let k = 1; k < st.length; k++) {
+      if (zoom <= st[k][0]) {
+        const [z0, r0] = st[k - 1], [z1, r1] = st[k];
+        return Math.round(r0 + ((r1 - r0) * (zoom - z0)) / (z1 - z0));
+      }
+    }
+    return st[st.length - 1][1];
+  }
+
+  function choroAlpha(zoom) {
+    const c = CHORO_FILL;
+    const t = Math.max(0, Math.min(1, (zoom - c.zoomLo) / (c.zoomHi - c.zoomLo)));
+    return Math.round((c.alphaLo + (c.alphaHi - c.alphaLo) * t) * 255);
+  }
+
+  // Ascending ranks (lowest value = 1); ties share the average of their positions.
+  function assignRanks(rows, key, out) {
+    const sorted = [...rows].sort((a, b) => a[key] - b[key]);
+    let k = 0;
+    while (k < sorted.length) {
+      let j = k;
+      while (j + 1 < sorted.length && sorted[j + 1][key] === sorted[k][key]) j++;
+      const r = (k + j) / 2 + 1;
+      for (let q = k; q <= j; q++) sorted[q][out] = r;
+      k = j + 1;
+    }
   }
 
   // ---------- Data ----------
@@ -206,6 +256,11 @@
       s.per_km2 = s.area > 0 ? s.count / s.area : 0;
       s.per_100k = s.pop > 0 ? (s.count / s.pop) * 1e5 : 0;
     }
+    // Index: mean of the district's ranks by per_km2 and per_100k (1 = lowest density).
+    const rows = [...stats.values()];
+    assignRanks(rows, 'per_km2', 'rank_km2');
+    assignRanks(rows, 'per_100k', 'rank_100k');
+    for (const s of rows) s.index = (s.rank_km2 + s.rank_100k) / 2;
     metricMax = Math.max(0, ...[...stats.values()].map((s) => s[state.metric]));
     statsVersion++;
 
@@ -219,7 +274,7 @@
   function renderSummary() {
     const n = filtered.length;
     const locs = new Set(located.map((i) => `${i.lat.toFixed(4)},${i.lon.toFixed(4)}`)).size;
-    const genDate = generated ? fmtDate(generated.slice(0, 10)) : '—';
+    const genDate = fmtGenerated(generated);
     $('#summary').textContent =
       `${n.toLocaleString('uk-UA')} ${plural(n, 'випадок', 'випадки', 'випадків')} ` +
       `у ${locs.toLocaleString('uk-UA')} ${plural(locs, 'локації', 'локаціях', 'локаціях')} · дані на ${genDate}`;
@@ -265,6 +320,7 @@
     $('#legend-districts').hidden = !state.layers.districts;
     $('#legend-points').hidden = !pointsShown;
     $('#legend-districts-title').textContent = 'Райони: ' + METRIC_LABEL[state.metric];
+    $('#legend-districts-min').textContent = state.metric === 'index' ? fmtNum(1, 'index') : '0';
     $('#legend-districts-max').textContent = fmtNum(metricMax, state.metric);
   }
 
@@ -346,6 +402,10 @@
     const deckNs = window.deck;
 
     if (state.layers.districts && geo) {
+      const fillAlpha = choroAlpha(state.zoom);
+      const strong = state.zoom >= CHORO_FILL.zoomHi;
+      const lineAlpha = strong ? 210 : 170;
+      const lineWidth = strong ? 1.5 : 1;
       layers.push(new deckNs.GeoJsonLayer({
         id: 'districts',
         data: geo,
@@ -355,15 +415,19 @@
         getFillColor: (f) => {
           const s = stats.get(f.properties.name);
           const v = s ? s[state.metric] : 0;
-          const c = rampColor(metricMax > 0 ? v / metricMax : 0);
-          return [c[0], c[1], c[2], CHORO_ALPHA];
+          const c = rampColor(metricShare(v));
+          return [c[0], c[1], c[2], fillAlpha];
         },
-        getLineColor: darkQuery && darkQuery.matches ? [230, 230, 230, 170] : [80, 80, 80, 170],
+        getLineColor: darkQuery && darkQuery.matches ? [230, 230, 230, lineAlpha] : [80, 80, 80, lineAlpha],
         lineWidthUnits: 'pixels',
-        getLineWidth: 1,
+        getLineWidth: lineWidth,
         autoHighlight: true,
         highlightColor: [255, 255, 255, 50],
-        updateTriggers: { getFillColor: [statsVersion, state.metric], getLineColor: [darkQuery && darkQuery.matches] },
+        updateTriggers: {
+          getFillColor: [statsVersion, state.metric, fillAlpha],
+          getLineColor: [darkQuery && darkQuery.matches, lineAlpha],
+          getLineWidth: [lineWidth],
+        },
       }));
     }
 
@@ -374,8 +438,8 @@
         getPosition: (i) => [i.lon, i.lat],
         getWeight: heatWeight,
         radiusPixels: heatRadius(state.zoom),
-        intensity: 1,
-        threshold: 0.04,
+        intensity: state.zoom <= 12 ? 1.6 : 1.2,
+        threshold: 0.02,
         colorRange: RAMP,
         aggregation: 'SUM',
         updateTriggers: { getWeight: statsVersion },

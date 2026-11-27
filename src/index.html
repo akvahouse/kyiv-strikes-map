@@ -22,7 +22,7 @@
         <div class="legend-block" id="legend-districts">
           <div class="legend-title" id="legend-districts-title">Райони</div>
           <div class="legend-ramp legend-ramp-choro"></div>
-          <div class="legend-scale"><span>0</span><span id="legend-districts-max">—</span></div>
+          <div class="legend-scale"><span id="legend-districts-min">0</span><span id="legend-districts-max">—</span></div>
         </div>
         <div class="legend-block" id="legend-points">
           <div class="legend-title">Точки (масштаб ≥ 14)</div>
@@ -70,9 +70,10 @@
         <section class="block">
           <h2 class="block-title">Метрика районів</h2>
           <div class="segmented" role="radiogroup" aria-label="Метрика">
-            <label><input type="radio" name="metric" value="count" checked><span>кількість</span></label>
+            <label><input type="radio" name="metric" value="index" checked><span>індекс</span></label>
             <label><input type="radio" name="metric" value="per_km2"><span>на км²</span></label>
             <label><input type="radio" name="metric" value="per_100k"><span>на 100 тис.</span></label>
+            <label><input type="radio" name="metric" value="count"><span>кількість</span></label>
           </div>
         </section>
 
@@ -126,6 +127,7 @@
           <p>Влада часто не називає місць влучань, особливо енергетичних і військових об'єктів, тому багато випадків мають лише район або не мають координат. Такі записи не потрапляють на теплову карту й точки, але враховуються в статистиці району, якщо район відомий.</p>
           <p>Удари здебільшого цілять в енергетику та інфраструктуру, а уламки збитих ракет і дронів падають будь-де. Тому рейтинг — це <b>відносне порівняння</b> районів за відомими випадками, а <b>не гарантія безпеки</b> жодного місця.</p>
           <p><b>На км²</b> — кількість випадків, поділена на площу району: показує, наскільки щільно «лягають» удари на території. Великі райони з лісами й промзонами виглядають «тихішими». <b>На 100 тис. мешканців</b> — кількість випадків на довоєнне населення (оцінка на 01.01.2022): показує ризик у розрахунку на людину, але не враховує переміщення людей після 2022 року.</p>
+          <p><b>Індекс</b> (типовий рейтинг) — середнє двох рангів району серед 10: за щільністю на км² і на 100 тис. мешканців (1 — найнижча щільність), тож район має бути «тихим» і за площею, і за населенням, щоб опинитися вгорі.</p>
           <p>Усі фільтри перераховують карту та рейтинг у браузері.</p>
           <p><a href="../data/kyiv_strikes.kml" download>Завантажити KML</a> для Google My Maps або Google Earth.</p>
         </details>
