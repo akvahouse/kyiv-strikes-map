@@ -148,6 +148,7 @@ code {
 .dot-other { background: rgb(128, 128, 128); }
 .dot-ring-hit { background: var(--surface-2); border: 2px solid #212121; }
 .dot-ring-debris { background: #9a9a95; border: 2px solid #ffffff; }
+.dot-hollow { background: transparent; border: 2px solid var(--text-2); }
 
 /* ---------- Key instruction card ---------- */
 .key-card-backdrop {
@@ -433,6 +434,7 @@ code {
 .iw dt { color: #6b6b66; }
 .iw dd { margin: 0; }
 .iw a { color: #c2410c; }
+.iw-muted { color: #6b6b66; }
 
 .iw-sources {
   margin: 0;

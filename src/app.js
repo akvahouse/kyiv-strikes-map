@@ -33,6 +33,7 @@
 
   const WEAPON_LABEL = { missile: 'ракета', drone: 'дрон', mixed: 'змішана атака', unknown: 'невідомо' };
   const OUTCOME_LABEL = { hit: 'влучання', debris: 'уламки', unknown: 'невідомо' };
+  const SOURCE_KIND_LABEL = { official: 'офіційні', media: 'медіа', aggregator: 'агрегатори' };
   const PRECISION_LABEL = { address: 'адреса', neighborhood: 'вулиця / мікрорайон', district: 'район' };
   const METRIC_LABEL = { index: 'індекс (ранг щільності на км² і на мешканця)', count: 'кількість випадків', per_km2: 'випадків на км²', per_100k: 'випадків на 100 тис. мешканців' };
 
@@ -64,6 +65,7 @@
     years: new Set(YEARS),
     weapons: new Set(['missile', 'drone', 'other']),
     outcomes: new Set(['hit', 'debris']),
+    confirmed: new Set(['confirmed', 'unconfirmed']),
     layers: { heat: true, districts: true, points: true },
     zoom: 11,
   };
@@ -144,6 +146,11 @@
     return w === 'missile' || w === 'drone' ? w : 'other';
   }
 
+  // Missing `confirmed` counts as confirmed (records built before source kinds existed).
+  function isConfirmed(i) {
+    return i.confirmed !== false;
+  }
+
   function hasCoords(i) {
     return typeof i.lat === 'number' && typeof i.lon === 'number' && isFinite(i.lat) && isFinite(i.lon);
   }
@@ -165,7 +172,7 @@
   function heatWeight(i) {
     const base = i.outcome === 'hit' ? 1 : i.outcome === 'debris' ? 0.6 : 0.8;
     const cas = (Number(i.killed) || 0) + (Number(i.injured) || 0);
-    return base + Math.min(0.5, cas * 0.05);
+    return (base + Math.min(0.5, cas * 0.05)) * (isConfirmed(i) ? 1 : 0.5);
   }
 
   // Large kernel at city zoom so the field reads as continuous; tighter as the user zooms in.
@@ -228,6 +235,7 @@
     const year = String(i.date || '').slice(0, 4);
     if (!state.years.has(year)) return false;
     if (!state.weapons.has(weaponGroup(i.weapon))) return false;
+    if (!state.confirmed.has(isConfirmed(i) ? 'confirmed' : 'unconfirmed')) return false;
     if (i.outcome === 'hit' || i.outcome === 'debris') return state.outcomes.has(i.outcome);
     // Unknown outcome: shown only while the outcome filter is not restricting (both boxes on).
     return state.outcomes.has('hit') && state.outcomes.has('debris');
@@ -341,6 +349,7 @@
     bindSet('#filter-years', state.years);
     bindSet('#filter-weapons', state.weapons);
     bindSet('#filter-outcomes', state.outcomes);
+    bindSet('#filter-confirmed', state.confirmed);
     document.querySelectorAll('#layer-toggles input[type="checkbox"]').forEach((el) => {
       el.addEventListener('change', () => {
         state.layers[el.value] = el.checked;
@@ -458,8 +467,14 @@
         lineWidthUnits: 'pixels',
         getLineWidth: 2,
         getPosition: (i) => [i.lon, i.lat],
-        getFillColor: (i) => WEAPON_COLORS[weaponGroup(i.weapon)],
-        getLineColor: (i) => OUTCOME_STROKE[i.outcome] || OUTCOME_STROKE.unknown,
+        // Unconfirmed (aggregator-only) incidents are hollow: no fill, ring in the weapon colour.
+        getFillColor: (i) => {
+          const c = WEAPON_COLORS[weaponGroup(i.weapon)];
+          return isConfirmed(i) ? c : [c[0], c[1], c[2], 0];
+        },
+        getLineColor: (i) => (isConfirmed(i)
+          ? OUTCOME_STROKE[i.outcome] || OUTCOME_STROKE.unknown
+          : WEAPON_COLORS[weaponGroup(i.weapon)]),
         autoHighlight: true,
         highlightColor: [255, 255, 255, 90],
         updateTriggers: { getFillColor: statsVersion, getLineColor: statsVersion },
@@ -484,6 +499,12 @@
         return `<li><a href="${esc(href)}" target="_blank" rel="noopener">${esc(host)}${(i.sources.length > 1) ? ` (${k + 1})` : ''}</a></li>`;
       })
       .join('');
+    const kinds = new Set(Array.isArray(i.source_kinds) ? i.source_kinds : []);
+    const kindText = ['official', 'media', 'aggregator'].filter((k) => kinds.has(k)).map((k) => SOURCE_KIND_LABEL[k]).join(' / ');
+    const unconfirmedNote = isConfirmed(i) ? '' : '<span class="iw-muted">Лише з Telegram-агрегаторів, не підтверджено офіційно</span>';
+    const kindRow = kindText || unconfirmedNote
+      ? `<dt>Джерела</dt><dd>${esc(kindText || '—')}${unconfirmedNote ? `<br>${unconfirmedNote}` : ''}</dd>`
+      : '';
     return (
       `<div class="iw">` +
       `<div class="iw-date">${esc(fmtDate(i.date))}</div>` +
@@ -494,6 +515,7 @@
       `<dt>Загиблі</dt><dd>${esc(cas(i.killed))}</dd>` +
       `<dt>Поранені</dt><dd>${esc(cas(i.injured))}</dd>` +
       `<dt>Точність</dt><dd>${esc(PRECISION_LABEL[i.geo_precision] || i.geo_precision || '—')}</dd>` +
+      kindRow +
       `</dl>` +
       (links ? `<div>Джерела:</div><ul class="iw-sources">${links}</ul>` : '') +
       `</div>`
