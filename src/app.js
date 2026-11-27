@@ -572,7 +572,7 @@
     window.gm_authFailure = () => {
       const el = document.getElementById('map');
       if (el) el.style.visibility = 'hidden';
-      showKeyCard('Google відхилив ключ із src/config.js. Перевірте, що увімкнено Maps JavaScript API, а обмеження HTTP referrer містить http://localhost:8000/*.');
+      showKeyCard('Google відхилив ключ із src/config.js. Перевірте, що увімкнено Maps JavaScript API, а обмеження HTTP referrer містить ' + location.origin + '/*. Після зміни обмежень Google застосовує їх до 5 хвилин.');
     };
     try {
       await loadGoogleMaps(key);
