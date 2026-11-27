@@ -1,0 +1,1398 @@
+[
+ {
+  "date": "2025-01-01",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Печерський",
+  "place": "нежитлова будівля, пожежа покрівлі (окремо від житлового будинку)",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/10351",
+   "https://t.me/vitaliy_klitschko/3964",
+   "https://t.me/vitaliy_klitschko/3965",
+   "https://t.me/VA_Kyiv/10353",
+   "https://t.me/VA_Kyiv/10360"
+  ],
+  "notes": "Telegram (офіційні канали): КМВА: уламки впали на нежитлову забудову, пожежа покрівлі 80 м²; місце не назване"
+ },
+ {
+  "date": "2025-01-03",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Голосіївський",
+  "place": "падіння уламків БпЛА біля приватного будинку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/3981",
+   "https://t.me/vitaliy_klitschko/3982",
+   "https://t.me/VA_Kyiv/10380"
+  ],
+  "notes": "Telegram (офіційні канали): без пожежі та постраждалих"
+ },
+ {
+  "date": "2025-01-16",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Голосіївський",
+  "place": "падіння частин збитого БпЛА",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/10484"
+  ],
+  "notes": "Telegram (офіційні канали): без пожеж та потерпілих; місце не назване"
+ },
+ {
+  "date": "2025-01-16",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Дарницький",
+  "place": "падіння частин збитого БпЛА",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/10484"
+  ],
+  "notes": "Telegram (офіційні канали): без пожеж та потерпілих; місце не назване"
+ },
+ {
+  "date": "2025-01-16",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Печерський",
+  "place": "падіння частин збитого БпЛА",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/10484"
+  ],
+  "notes": "Telegram (офіційні канали): без пожеж та потерпілих; місце не назване"
+ },
+ {
+  "date": "2025-01-18",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Деснянський",
+  "place": "падіння уламків",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/10499"
+  ],
+  "notes": "Telegram (офіційні канали): місце не назване"
+ },
+ {
+  "date": "2025-02-10",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Солом'янський",
+  "place": "одноповерхова нежитлова будівля, пожежа, займання на території поруч",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/4106"
+  ],
+  "notes": "Telegram (офіційні канали): попередньо через падіння уламків БпЛА"
+ },
+ {
+  "date": "2025-02-12",
+  "weapon": "missile",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "пожежа на території приватного підприємства",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/4115"
+  ],
+  "notes": "Telegram (офіційні канали): мер; у підсумку КМВА район не згаданий"
+ },
+ {
+  "date": "2025-02-19",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Голосіївський",
+  "place": "падіння збитого БпЛА на територію без житлової забудови",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/10784",
+   "https://t.me/vitaliy_klitschko/4187"
+  ],
+  "notes": "Telegram (офіційні канали): без постраждалих та руйнувань"
+ },
+ {
+  "date": "2025-04-05",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Деснянський",
+  "place": "падіння уламків збитого дрона неподалік межі міста, займання",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11276",
+   "https://t.me/VA_Kyiv/11278"
+  ],
+  "notes": "Telegram (офіційні канали): пожежу ліквідовано, без даних про постраждалих"
+ },
+ {
+  "date": "2025-04-05",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Дніпровський",
+  "place": "влучання уламків БпЛА",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/4402"
+  ],
+  "notes": "Telegram (офіційні канали): деталі не повідомлялися"
+ },
+ {
+  "date": "2025-04-10",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Голосіївський",
+  "place": "залишки збитого БпЛА на відкритій місцевості: пошкоджено дерева, сліди горіння трав'яного настилу",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11363"
+  ],
+  "notes": "Telegram (офіційні канали)"
+ },
+ {
+  "date": "2025-04-24",
+  "weapon": "mixed",
+  "outcome": "unknown",
+  "district": "Святошинський",
+  "place": "загорання на території нежитлового приміщення (ліквідовано)",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11571",
+   "https://t.me/VA_Kyiv/11576"
+  ],
+  "notes": "Telegram (офіційні канали): сьома локація району у переліку КМВА"
+ },
+ {
+  "date": "2025-04-24",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Подільський",
+  "place": "падіння уламків, загорання в нежитловій забудові, є руйнування",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/4498",
+   "https://t.me/vitaliy_klitschko/4506"
+  ],
+  "notes": "Telegram (офіційні канали): мер; у підсумку КМВА район не згаданий"
+ },
+ {
+  "date": "2025-05-01",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Дарницький",
+  "place": "вибух на даху житлового будинку (детонація вибухонебезпечних елементів після атаки БпЛА), частково пошкоджено покрівлю",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11632",
+   "https://t.me/vitaliy_klitschko/4543"
+  ],
+  "notes": "Telegram (офіційні канали): ймовірно касетні елементи або бойова частина збитого дрона, що спрацювала із затримкою; одна постраждала в районі"
+ },
+ {
+  "date": "2025-05-01",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Дарницький",
+  "place": "близько 10 вибухів у лісопарковій зоні (детонація вибухонебезпечних елементів)",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11632"
+  ],
+  "notes": "Telegram (офіційні канали): ймовірно касетні боєприпаси, розкинуті з БпЛА"
+ },
+ {
+  "date": "2025-05-04",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Оболонський",
+  "place": "пошкодження будівлі дитячого садочка",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11659",
+   "https://t.me/vitaliy_klitschko/4570"
+  ],
+  "notes": "Telegram (офіційні канали)"
+ },
+ {
+  "date": "2025-05-07",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Солом'янський",
+  "place": "падіння дрона на відкритій території поблизу нежитлової забудови, пожежа на відкритій території",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11702",
+   "https://t.me/VA_Kyiv/11705",
+   "https://t.me/vitaliy_klitschko/4589",
+   "https://t.me/VA_Kyiv/11711"
+  ],
+  "notes": "Telegram (офіційні канали): окремо від падіння балістичної ракети"
+ },
+ {
+  "date": "2025-05-22",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Дарницький",
+  "place": "падіння уламків БпЛА на території школи",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11867"
+  ],
+  "notes": "Telegram (офіційні канали): без постраждалих і займання"
+ },
+ {
+  "date": "2025-05-24",
+  "weapon": "mixed",
+  "outcome": "unknown",
+  "district": "Солом'янський",
+  "place": "пошкоджено ЛЕП",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/11936"
+  ],
+  "notes": "Telegram (офіційні канали)"
+ },
+ {
+  "date": "2025-05-25",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Деснянський",
+  "place": "постраждали двоє людей (місце не назване)",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": 2,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/4681",
+   "https://t.me/vitaliy_klitschko/4683"
+  ],
+  "notes": "Telegram (офіційні канали): мер: допомога на місці в Деснянському районі; у переліку КМВА район не згаданий"
+ },
+ {
+  "date": "2025-06-10",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "палають автомобілі",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/4780"
+  ],
+  "notes": "Telegram (офіційні канали): мер; КМВА: щонайменше 9 локацій у районі"
+ },
+ {
+  "date": "2025-06-10",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Оболонський",
+  "place": "падіння уламків БпЛА на територію школи",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/4780"
+  ],
+  "notes": "Telegram (офіційні канали)"
+ },
+ {
+  "date": "2025-06-10",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Дарницький",
+  "place": "уламки збитих засобів нападу на кількох локаціях: пошкоджено автомобілі та багатоповерхові житлові будинки",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12268"
+  ],
+  "notes": "Telegram (офіційні канали): уточнення КМВА о 10:50"
+ },
+ {
+  "date": "2025-06-10",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дніпровський",
+  "place": "задимлення/пошкодження нежитлової інфраструктури, вибиті вікна в закладі освіти",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/4781",
+   "https://t.me/VA_Kyiv/12268"
+  ],
+  "notes": "Telegram (офіційні канали)"
+ },
+ {
+  "date": "2025-06-10",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Дніпровський",
+  "place": "загоряння трави на відкритій місцевості",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12268"
+  ],
+  "notes": "Telegram (офіційні канали): займання ліквідовано"
+ },
+ {
+  "date": "2025-06-10",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "Софійський собор: через вибухову хвилю обвалилася частина фасаду",
+  "lat": 50.45291,
+  "lon": 30.51425,
+  "geo_precision": "address",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12287"
+  ],
+  "notes": "Telegram (офіційні канали): Президент (репост КМВА)"
+ },
+ {
+  "date": "2025-06-17",
+  "weapon": "mixed",
+  "outcome": "unknown",
+  "district": "Солом'янський",
+  "place": "пошкодження ліцею-інтернату",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12394"
+  ],
+  "notes": "Telegram (офіційні канали)"
+ },
+ {
+  "date": "2025-06-17",
+  "weapon": "mixed",
+  "outcome": "unknown",
+  "district": "Солом'янський",
+  "place": "пожежа в нежитловій забудові",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/4826",
+   "https://t.me/vitaliy_klitschko/4835"
+  ],
+  "notes": "Telegram (офіційні канали): мер; КМВА: падіння цілей і уламків у зоні нежитлової забудови на кількох локаціях"
+ },
+ {
+  "date": "2025-06-23",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Солом'янський",
+  "place": "займання даху нежитлової будівлі внаслідок падіння уламків БпЛА",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/4874",
+   "https://t.me/VA_Kyiv/12509",
+   "https://t.me/vitaliy_klitschko/4877"
+  ],
+  "notes": "Telegram (офіційні канали)"
+ },
+ {
+  "date": "2025-06-23",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Солом'янський",
+  "place": "загоряння в приватному секторі",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/4876",
+   "https://t.me/vitaliy_klitschko/4877"
+  ],
+  "notes": "Telegram (офіційні канали)"
+ },
+ {
+  "date": "2025-06-23",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Солом'янський",
+  "place": "падіння уламків біля житлового будинку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/4877"
+  ],
+  "notes": "Telegram (офіційні канали)"
+ },
+ {
+  "date": "2025-07-04",
+  "weapon": "mixed",
+  "outcome": "unknown",
+  "district": "Солом'янський",
+  "place": "загоряння складських приміщень та адміністративної будівлі в зоні нежитлової забудови",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12675",
+   "https://t.me/vitaliy_klitschko/4956",
+   "https://t.me/VA_Kyiv/12702"
+  ],
+  "notes": "Telegram (офіційні канали)"
+ },
+ {
+  "date": "2025-07-04",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Святошинський",
+  "place": "пожежа в приватному секторі внаслідок падіння уламків",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/4956"
+  ],
+  "notes": "Telegram (офіційні канали)"
+ },
+ {
+  "date": "2025-07-04",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Дарницький",
+  "place": "падіння дрона без детонації та уламків на відкритій території (кілька місць)",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12682",
+   "https://t.me/vitaliy_klitschko/4956",
+   "https://t.me/VA_Kyiv/12702"
+  ],
+  "notes": "Telegram (офіційні канали): без пожежі"
+ },
+ {
+  "date": "2025-07-04",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Голосіївський",
+  "place": "пошкодження медичного закладу внаслідок падіння уламків",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/4958"
+  ],
+  "notes": "Telegram (офіційні канали)"
+ },
+ {
+  "date": "2025-07-04",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Голосіївський",
+  "place": "частини БпЛА поблизу житлових будинків (кілька місць)",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/12692",
+   "https://t.me/VA_Kyiv/12702"
+  ],
+  "notes": "Telegram (офіційні канали)"
+ },
+ {
+  "date": "2025-07-07",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Голосіївський",
+  "place": "уламки БпЛА пошкодили вікна в офісній будівлі",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/4971"
+  ],
+  "notes": "Telegram (офіційні канали): без постраждалих"
+ },
+ {
+  "date": "2025-07-21",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дніпровський",
+  "place": "займання на даху житлового будинку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/5037",
+   "https://t.me/vitaliy_klitschko/5038"
+  ],
+  "notes": "Telegram (офіційні канали): мер; постраждалих немає; у підсумку КМВА не згадано"
+ },
+ {
+  "date": "2025-07-21",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Оболонський",
+  "place": "пожежа в незаселеному котеджному комплексі",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/5042"
+  ],
+  "notes": "Telegram (офіційні канали): постраждалих немає"
+ },
+ {
+  "date": "2025-07-31",
+  "weapon": "mixed",
+  "outcome": "unknown",
+  "district": "Святошинський",
+  "place": "пожежі в кількох нежитлових будівлях",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/5079"
+  ],
+  "notes": "Telegram (офіційні канали)"
+ },
+ {
+  "date": "2025-07-31",
+  "weapon": "mixed",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "ударною хвилею вибито вікна в дитячому відділенні медзакладу",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/5077",
+   "https://t.me/vitaliy_klitschko/5079"
+  ],
+  "notes": "Telegram (офіційні канали): постраждалих немає"
+ },
+ {
+  "date": "2025-08-28",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Святошинський",
+  "place": "ворожий БпЛА впав у двір 9-поверхового житлового будинку без детонації",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/5176",
+   "https://t.me/VA_Kyiv/13758",
+   "https://t.me/vitaliy_klitschko/5193"
+  ],
+  "notes": "Telegram (офіційні канали): пошкоджень і потерпілих немає; впав увечері 27 серпня на початку атаки"
+ },
+ {
+  "date": "2025-08-28",
+  "weapon": "mixed",
+  "outcome": "debris",
+  "district": "Дніпровський",
+  "place": "падіння уламків на територію дитсадка, загоряння",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/5183",
+   "https://t.me/vitaliy_klitschko/5193"
+  ],
+  "notes": "Telegram (офіційні канали)"
+ },
+ {
+  "date": "2025-08-28",
+  "weapon": "mixed",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "пожежа в житловому будинку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/5185",
+   "https://t.me/vitaliy_klitschko/5193"
+  ],
+  "notes": "Telegram (офіційні канали)"
+ },
+ {
+  "date": "2025-08-28",
+  "weapon": "mixed",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "пошкоджено приміщення навчального закладу",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/5187",
+   "https://t.me/vitaliy_klitschko/5193"
+  ],
+  "notes": "Telegram (офіційні канали)"
+ },
+ {
+  "date": "2025-08-28",
+  "weapon": "mixed",
+  "outcome": "debris",
+  "district": "Шевченківський",
+  "place": "внаслідок падіння уламків палають 9 автівок, вогонь перекинувся на перші поверхи нежитлової будівлі поруч",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/5196"
+  ],
+  "notes": "Telegram (офіційні канали)"
+ },
+ {
+  "date": "2025-08-28",
+  "weapon": "mixed",
+  "outcome": "unknown",
+  "district": "Деснянський",
+  "place": "пожежа в житловому будинку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/5196"
+  ],
+  "notes": "Telegram (офіційні канали): мер; КМВА згадує лише нежитлову зону"
+ },
+ {
+  "date": "2025-09-02",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Дніпровський",
+  "place": "уламки збитого БпЛА в зеленій зоні на території дитячого садочка (зачинений на ремонт)",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/13925",
+   "https://t.me/vitaliy_klitschko/5238",
+   "https://t.me/VA_Kyiv/13927",
+   "https://t.me/vitaliy_klitschko/5239"
+  ],
+  "notes": "Telegram (офіційні канали): ніхто не постраждав"
+ },
+ {
+  "date": "2025-09-02",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Голосіївський",
+  "place": "уламок повітряної цілі на одній з вулиць у центрі міста",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/5240"
+  ],
+  "notes": "Telegram (офіційні канали): пошкоджень будівель немає"
+ },
+ {
+  "date": "2025-09-07",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Святошинський",
+  "place": "пожежа в 9-поверховому житловому будинку (ще одна локація)",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/5260",
+   "https://t.me/vitaliy_klitschko/5265"
+  ],
+  "notes": "Telegram (офіційні канали): мер: пожежі ще у двох 9-поверхівках, одна з них — б-р Руденка, 18"
+ },
+ {
+  "date": "2025-09-07",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "пошкоджено школу № 127",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/14116"
+  ],
+  "notes": "Telegram (офіційні канали): вибито вікна; поруч з пошкодженою 4-поверхівкою на Ялтинській"
+ },
+ {
+  "date": "2025-09-19",
+  "weapon": "drone",
+  "outcome": "hit",
+  "district": "Солом'янський",
+  "place": "падіння й вибух БпЛА",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/5330"
+  ],
+  "notes": "Telegram (офіційні канали): деталі не повідомлялися"
+ },
+ {
+  "date": "2025-09-28",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Солом'янський",
+  "place": "пошкодження нежитлової будівлі, пожежа в нежитловій забудові",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/5390",
+   "https://t.me/VA_Kyiv/14544",
+   "https://t.me/vitaliy_klitschko/5400",
+   "https://t.me/vitaliy_klitschko/5404"
+  ],
+  "notes": "Telegram (офіційні канали)"
+ },
+ {
+  "date": "2025-09-28",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Солом'янський",
+  "place": "пожежа на АЗС внаслідок падіння уламків",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/5405"
+  ],
+  "notes": "Telegram (офіційні канали): пожежу ліквідовано"
+ },
+ {
+  "date": "2025-09-28",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Святошинський",
+  "place": "уламки впали у двір житлового будинку, палали кілька авто",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/5401",
+   "https://t.me/vitaliy_klitschko/5402",
+   "https://t.me/vitaliy_klitschko/5404"
+  ],
+  "notes": "Telegram (офіційні канали)"
+ },
+ {
+  "date": "2025-09-28",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Дарницький",
+  "place": "уламки впали на територію приватної садиби",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/5393",
+   "https://t.me/vitaliy_klitschko/5404"
+  ],
+  "notes": "Telegram (офіційні канали)"
+ },
+ {
+  "date": "2025-09-28",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Оболонський",
+  "place": "падіння уламків на нежитлову забудову та, попередньо, біля житлових будинків (кілька локацій)",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/5403",
+   "https://t.me/vitaliy_klitschko/5404"
+  ],
+  "notes": "Telegram (офіційні канали)"
+ },
+ {
+  "date": "2025-10-10",
+  "weapon": "mixed",
+  "outcome": "debris",
+  "district": "Деснянський",
+  "place": "рештки збитої цілі (попередньо ракети) на відкритій території біля поліклініки / на території поліклініки",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/14778",
+   "https://t.me/vitaliy_klitschko/5492"
+  ],
+  "notes": "Telegram (офіційні канали): без пожежі"
+ },
+ {
+  "date": "2025-10-22",
+  "weapon": "mixed",
+  "outcome": "unknown",
+  "district": "Голосіївський",
+  "place": "пожежа після вибуху",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/5536",
+   "https://t.me/vitaliy_klitschko/5541"
+  ],
+  "notes": "Telegram (офіційні канали): об'єкт не названо"
+ },
+ {
+  "date": "2025-10-22",
+  "weapon": "mixed",
+  "outcome": "debris",
+  "district": "Печерський",
+  "place": "уламки впали на дах триповерхового житлового будинку: загоряння, часткове руйнування 2-3 поверхів",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": 1,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/5552",
+   "https://t.me/VA_Kyiv/14962"
+  ],
+  "notes": "Telegram (офіційні канали): одного постраждалого госпіталізовано"
+ },
+ {
+  "date": "2025-10-22",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Дніпровський",
+  "place": "падіння уламків у дворі житлового будинку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/5540",
+   "https://t.me/vitaliy_klitschko/5541",
+   "https://t.me/vitaliy_klitschko/5546"
+  ],
+  "notes": "Telegram (офіційні канали): без пожежі й потерпілих"
+ },
+ {
+  "date": "2025-10-22",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дніпровський",
+  "place": "вибуховою хвилею вибито скло у вікнах житлового будинку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/5540",
+   "https://t.me/VA_Kyiv/14948",
+   "https://t.me/vitaliy_klitschko/5541",
+   "https://t.me/vitaliy_klitschko/5546"
+  ],
+  "notes": "Telegram (офіційні канали): без займання і потерпілих"
+ },
+ {
+  "date": "2025-10-22",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дніпровський",
+  "place": "пошкоджено приміщення медзакладу, вибито частину вікон",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/5551"
+  ],
+  "notes": "Telegram (офіційні канали)"
+ },
+ {
+  "date": "2025-10-22",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Дарницький",
+  "place": "влучання уламків БпЛА на території підприємства: загоряння двоповерхової будівлі та ангару",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": 1,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/5542",
+   "https://t.me/vitaliy_klitschko/5546",
+   "https://t.me/vitaliy_klitschko/5548"
+  ],
+  "notes": "Telegram (офіційні канали): постраждала жінка"
+ },
+ {
+  "date": "2025-10-22",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Дарницький",
+  "place": "падіння уламків на недобудовану будівлю",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/5545"
+  ],
+  "notes": "Telegram (офіційні канали)"
+ },
+ {
+  "date": "2025-10-22",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Дарницький",
+  "place": "уламки БпЛА впали на будівлю гуртожитку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/5550"
+  ],
+  "notes": "Telegram (офіційні канали)"
+ },
+ {
+  "date": "2025-10-22",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Подільський",
+  "place": "загоряння ще у двох житлових будинках (уламки на дах та поблизу житлових будинків), палали автівки у дворах",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/5560",
+   "https://t.me/vitaliy_klitschko/5562"
+  ],
+  "notes": "Telegram (офіційні канали): мер: загоряння у трьох житлових будинках району, одна з адрес — вул. Волоська, 32/34 (окремий запис)"
+ },
+ {
+  "date": "2025-10-22",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Подільський",
+  "place": "у школі вибуховою хвилею вибито понад 40 вікон",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/5562"
+  ],
+  "notes": "Telegram (офіційні канали)"
+ },
+ {
+  "date": "2025-10-22",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Подільський",
+  "place": "у дитячому садочку пошкоджено частину вікон",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/14994",
+   "https://t.me/vitaliy_klitschko/5562"
+  ],
+  "notes": "Telegram (офіційні канали)"
+ },
+ {
+  "date": "2025-10-22",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Подільський",
+  "place": "уламки впали біля синагоги",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/5562"
+  ],
+  "notes": "Telegram (офіційні канали): синагогу не названо"
+ },
+ {
+  "date": "2025-10-22",
+  "weapon": "drone",
+  "outcome": "hit",
+  "district": "Оболонський",
+  "place": "дрон влетів у 15 поверх житлового будинку, вибуховою хвилею пошкоджено вікна",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/5562",
+   "https://t.me/VA_Kyiv/15000"
+  ],
+  "notes": "Telegram (офіційні канали)"
+ },
+ {
+  "date": "2025-10-25",
+  "weapon": "missile",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "пожежа в нежитловій забудові (друга локація)",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/5584"
+  ],
+  "notes": "Telegram (офіційні канали): мер: пожежі в нежитловій забудові на двох локаціях району"
+ },
+ {
+  "date": "2025-10-26",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Деснянський",
+  "place": "пошкоджено дитячий садок, понад 70 вибитих вікон",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/15066"
+  ],
+  "notes": "Telegram (офіційні канали)"
+ },
+ {
+  "date": "2025-10-26",
+  "weapon": "drone",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "пошкоджено територію приватної житлової забудови: огорожа та автомобіль",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/15063",
+   "https://t.me/VA_Kyiv/15066"
+  ],
+  "notes": "Telegram (офіційні канали): без постраждалих"
+ },
+ {
+  "date": "2025-11-14",
+  "weapon": "mixed",
+  "outcome": "unknown",
+  "district": "Дніпровський",
+  "place": "пошкоджено приватну садибу",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/5684"
+  ],
+  "notes": "Telegram (офіційні канали)"
+ },
+ {
+  "date": "2025-11-14",
+  "weapon": "mixed",
+  "outcome": "debris",
+  "district": "Дарницький",
+  "place": "уламки впали у двір житлового будинку, загорання автомобіля",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/5670",
+   "https://t.me/VA_Kyiv/15403",
+   "https://t.me/vitaliy_klitschko/5674",
+   "https://t.me/vitaliy_klitschko/5684"
+  ],
+  "notes": "Telegram (офіційні канали)"
+ },
+ {
+  "date": "2025-11-14",
+  "weapon": "mixed",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "пошкодження 5-поверхової адміністративної будівлі: руйнування даху, вибиті вікна",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/5681",
+   "https://t.me/vitaliy_klitschko/5684",
+   "https://t.me/VA_Kyiv/15425"
+  ],
+  "notes": "Telegram (офіційні канали): потерпілих немає"
+ },
+ {
+  "date": "2025-11-14",
+  "weapon": "mixed",
+  "outcome": "debris",
+  "district": "Святошинський",
+  "place": "пожежа в приватному будинку внаслідок падіння уламків",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/5682",
+   "https://t.me/vitaliy_klitschko/5684"
+  ],
+  "notes": "Telegram (офіційні канали)"
+ },
+ {
+  "date": "2025-11-29",
+  "weapon": "mixed",
+  "outcome": "unknown",
+  "district": "Дарницький",
+  "place": "горіли автомобілі на парковці біля торгового центру",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/15695"
+  ],
+  "notes": "Telegram (офіційні канали)"
+ },
+ {
+  "date": "2025-12-27",
+  "weapon": "drone",
+  "outcome": "hit",
+  "district": "Дарницький",
+  "place": "влучання БпЛА в багатоповерхівку на рівні 7 поверху",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/16182",
+   "https://t.me/vitaliy_klitschko/5933",
+   "https://t.me/vitaliy_klitschko/5934"
+  ],
+  "notes": "Telegram (офіційні канали)"
+ },
+ {
+  "date": "2025-12-27",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Солом'янський",
+  "place": "падіння БпЛА на відкриту територію в яру, вибуховою хвилею пошкоджено вікна квартир багатоповерхівки",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/16173",
+   "https://t.me/vitaliy_klitschko/5934"
+  ],
+  "notes": "Telegram (офіційні канали)"
+ },
+ {
+  "date": "2025-12-27",
+  "weapon": "mixed",
+  "outcome": "debris",
+  "district": "Дніпровський",
+  "place": "падіння решток повітряної цілі на дах 19-поверхового будинку, пошкоджено покрівлю",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/16173",
+   "https://t.me/vitaliy_klitschko/5934"
+  ],
+  "notes": "Telegram (офіційні канали)"
+ }
+]
