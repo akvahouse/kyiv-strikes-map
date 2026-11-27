@@ -11,3 +11,5 @@
 - src/ — the map page (index.html, app.js, style.css, config.example.js; config.js holds the key, gitignored)
 - data/kyiv_strikes.kml — generated KML for Google My Maps / Earth
 - data/kml/ — generated per-year KML files (only when a year has >2000 points)
+- index.html — redirect to src/ for GitHub Pages
+- .github/workflows/pages.yml — deploys to GitHub Pages, writes src/config.js from the GMAPS_KEY secret
