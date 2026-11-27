@@ -509,3 +509,10 @@ code {
 
   .key-card-backdrop { padding-bottom: 90px; }
 }
+
+/* Google InfoWindow: keep its text and close icon dark on the white card in both themes */
+.gm-style .gm-style-iw-c { color: #1f1f1d; }
+.gm-style .gm-style-iw-c button.gm-ui-hover-effect { opacity: 0.75; }
+.gm-style .gm-style-iw-c button.gm-ui-hover-effect > span { background-color: #3a3a37 !important; }
+.gm-style .gm-style-iw-c button.gm-ui-hover-effect:hover { opacity: 1; }
+.gm-style .gm-style-iw-c button.gm-ui-hover-effect:focus-visible { outline: 2px solid #c2410c; outline-offset: -4px; }

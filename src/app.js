@@ -501,7 +501,11 @@
   }
 
   function onDeckClick(info) {
-    if (!info || !info.layer || !info.object) return;
+    // A click on empty map or on a district closes the open card.
+    if (!info || !info.layer || !info.object || info.layer.id !== 'points') {
+      if (infoWindow) infoWindow.close();
+      return;
+    }
     if (info.layer.id === 'points') {
       const i = info.object;
       infoWindow.setContent(infoHtml(i));
@@ -596,6 +600,7 @@
         restriction: { latLngBounds: KYIV_BOUNDS, strictBounds: false },
       });
       infoWindow = new InfoWindow({ maxWidth: 300 });
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && infoWindow) infoWindow.close(); });
 
       overlay = new window.deck.GoogleMapsOverlay({
         interleaved: false, // raster map without mapId → overlaid canvas
