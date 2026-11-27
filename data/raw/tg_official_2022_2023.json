@@ -1,0 +1,419 @@
+[
+ {
+  "date": "2022-03-15",
+  "weapon": "missile",
+  "outcome": "hit",
+  "district": "Святошинський",
+  "place": "вул. Чорнобильська — 16-поверховий житловий будинок (126 кв., 64 вигоріли)",
+  "lat": 50.46477,
+  "lon": 30.34495,
+  "geo_precision": "neighborhood",
+  "killed": 4,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/1284",
+   "https://t.me/vitaliy_klitschko/1288",
+   "https://t.me/vitaliy_klitschko/1435",
+   "https://t.me/vitaliy_klitschko/1504",
+   "https://t.me/vitaliy_klitschko/1664"
+  ],
+  "notes": "номер будинку не названо — точка в центрі вулиці; ракета 15.03 (t.me/vitaliy_klitschko/1504); 4 загиблих за попередніми даними"
+ },
+ {
+  "date": "2022-03-16",
+  "weapon": "missile",
+  "outcome": "hit",
+  "district": "Шевченківський",
+  "place": "багатоповерховий житловий будинок — зруйновано верхні поверхи, евакуйовано 37 мешканців",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 2,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/1290"
+  ],
+  "notes": "ранкове влучання ракети; адресу не названо"
+ },
+ {
+  "date": "2022-12-19",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Шевченківський",
+  "place": "вікна багатоповерхівки, пошкоджені уламками",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/545"
+  ],
+  "notes": "атака «Шахедів»"
+ },
+ {
+  "date": "2022-12-30",
+  "weapon": "drone",
+  "outcome": "hit",
+  "district": "Голосіївський",
+  "place": "адміністративна будівля — часткове руйнування, вибиті вікна житлового будинку поруч",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/591",
+   "https://t.me/vitaliy_klitschko/1723"
+  ],
+  "notes": "«Шахед» (КМВА: влучання; мер: падіння уламків)"
+ },
+ {
+  "date": "2023-05-04",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Шевченківський",
+  "place": "уламки біля ~10 житлових будинків — пошкоджено припарковані авто та дорожнє покриття",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/1603",
+   "https://t.me/VA_Kyiv/1604"
+  ],
+  "notes": "нічна атака; КМВА об'єднує Шевченківський і Подільський райони"
+ },
+ {
+  "date": "2023-05-04",
+  "weapon": "unknown",
+  "outcome": "debris",
+  "district": "Подільський",
+  "place": "уламки на вулицях — пошкоджено припарковані авто та дорожнє покриття",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/1604"
+  ],
+  "notes": "нічна атака (дрони + балістика); адрес не названо"
+ },
+ {
+  "date": "2023-05-18",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Деснянський",
+  "place": "загоряння нежитлової будівлі",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/1738",
+   "https://t.me/vitaliy_klitschko/1965"
+  ],
+  "notes": "атака крилатими ракетами"
+ },
+ {
+  "date": "2023-05-20",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Дарницький",
+  "place": "будівля СТО, припарковані авто",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/1788"
+  ],
+  "notes": "падіння уламків «Шахедів»"
+ },
+ {
+  "date": "2023-05-20",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Печерський",
+  "place": "вікна житлового будинку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/1788"
+  ],
+  "notes": "падіння уламків «Шахедів»"
+ },
+ {
+  "date": "2023-05-20",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Солом'янський",
+  "place": "дорожнє покриття і автотранспорт",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/1786",
+   "https://t.me/VA_Kyiv/1788"
+  ],
+  "notes": "падіння уламків «Шахедів»"
+ },
+ {
+  "date": "2023-05-29",
+  "weapon": "mixed",
+  "outcome": "debris",
+  "district": "Святошинський",
+  "place": "відселена будівля — пожежа",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/1888",
+   "https://t.me/vitaliy_klitschko/1995"
+  ],
+  "notes": "нічна комбінована атака (дрони + крилаті ракети)"
+ },
+ {
+  "date": "2023-06-01",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Дарницький",
+  "place": "нежитлова будівля (руйнування 1-го поверху), вибиті вікна житлового будинку, трубопровід ГВП",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/1964"
+  ],
+  "notes": "уламки балістичних/крилатих ракет; постраждалих не зафіксовано"
+ },
+ {
+  "date": "2023-08-02",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Голосіївський",
+  "place": "загоряння нежитлового приміщення; частини дрона на дитячому майданчику",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/2611",
+   "https://t.me/VA_Kyiv/2612"
+  ],
+  "notes": "мер о 03:36 писав, що в Голосіївському інформація не підтвердилася; КМВА пізніше підтвердила пошкодження"
+ },
+ {
+  "date": "2023-08-11",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Оболонський",
+  "place": "вул. Богатирська — пошкоджено дах приватного будинку",
+  "lat": 50.52222,
+  "lon": 30.48316,
+  "geo_precision": "neighborhood",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/2254",
+   "https://t.me/VA_Kyiv/2734"
+  ],
+  "notes": "номер будинку не названо — точка в середині вулиці (довга вулиця)"
+ },
+ {
+  "date": "2023-09-10",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Шевченківський",
+  "place": "квартира в багатоповерховому будинку — загоряння (загасили мешканці)",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/2351",
+   "https://t.me/VA_Kyiv/2979",
+   "https://t.me/VA_Kyiv/2984",
+   "https://t.me/VA_Kyiv/2987"
+  ],
+  "notes": "без жертв"
+ },
+ {
+  "date": "2023-09-10",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Дарницький",
+  "place": "нежитлове приміщення",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/2985"
+  ],
+  "notes": "без постраждалих"
+ },
+ {
+  "date": "2023-09-21",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Голосіївський",
+  "place": "вікна в 5-поверховому будинку (частина району в центрі міста)",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": 0,
+  "injured": 0,
+  "sources": [
+   "https://t.me/VA_Kyiv/3036",
+   "https://t.me/VA_Kyiv/3037",
+   "https://t.me/vitaliy_klitschko/2405"
+  ],
+  "notes": "руйнувань і постраждалих немає"
+ },
+ {
+  "date": "2023-11-25",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Голосіївський",
+  "place": "4-поверховий житловий будинок — падіння уламку",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": 0,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/2547",
+   "https://t.me/VA_Kyiv/3550",
+   "https://t.me/vitaliy_klitschko/2549"
+  ],
+  "notes": "попередньо без постраждалих"
+ },
+ {
+  "date": "2023-11-25",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Солом'янський",
+  "place": "нежитлове приміщення — загоряння на площі 100 м²",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/2542",
+   "https://t.me/VA_Kyiv/3546",
+   "https://t.me/VA_Kyiv/3553"
+  ],
+  "notes": "окрема локація від дитсадка"
+ },
+ {
+  "date": "2023-11-25",
+  "weapon": "drone",
+  "outcome": "debris",
+  "district": "Дніпровський",
+  "place": "багатоповерхівка — уламок на сходовій клітині верхнього поверху, задимлення",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": 0,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/2545",
+   "https://t.me/VA_Kyiv/3547",
+   "https://t.me/vitaliy_klitschko/2546",
+   "https://t.me/VA_Kyiv/3553",
+   "https://t.me/vitaliy_klitschko/2549"
+  ],
+  "notes": "без загоряння і постраждалих"
+ },
+ {
+  "date": "2023-12-13",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Дніпровський",
+  "place": "приватні будинки — загоряння одного (2 м²), часткові руйнування ще трьох і допоміжних споруд",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/2635",
+   "https://t.me/vitaliy_klitschko/2644",
+   "https://t.me/VA_Kyiv/3779",
+   "https://t.me/VA_Kyiv/3780",
+   "https://t.me/VA_Kyiv/3797"
+  ],
+  "notes": "уламки балістичних ракет"
+ },
+ {
+  "date": "2023-12-13",
+  "weapon": "missile",
+  "outcome": "debris",
+  "district": "Дніпровський",
+  "place": "територія міської лікарні — пошкоджено будівлю моргу, вибиті вікна в кількох корпусах, вирва",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": 1,
+  "sources": [
+   "https://t.me/vitaliy_klitschko/2648",
+   "https://t.me/vitaliy_klitschko/2657"
+  ],
+  "notes": "окремо від дитячої лікарні"
+ },
+ {
+  "date": "2023-12-29",
+  "weapon": "missile",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "пошкоджено житловий будинок",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/3979",
+   "https://t.me/VA_Kyiv/3981",
+   "https://t.me/VA_Kyiv/3986"
+  ],
+  "notes": "масована ракетна атака; адресу не названо"
+ },
+ {
+  "date": "2023-12-29",
+  "weapon": "missile",
+  "outcome": "unknown",
+  "district": "Шевченківський",
+  "place": "загоряння на території гаражів",
+  "lat": null,
+  "lon": null,
+  "geo_precision": "district",
+  "killed": null,
+  "injured": null,
+  "sources": [
+   "https://t.me/VA_Kyiv/3979",
+   "https://t.me/VA_Kyiv/3981",
+   "https://t.me/VA_Kyiv/3986"
+  ],
+  "notes": "масована ракетна атака; пожежу ліквідовано"
+ }
+]
